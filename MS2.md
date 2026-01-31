@@ -100,6 +100,8 @@ Today we’re going to talk about the economic and logistical difficulties stude
 https://github.com/user-attachments/assets/157cb690-6690-4b6e-99f6-e4e859811ecb
 
 
+MARIA AUDIO
+
 https://github.com/user-attachments/assets/da007aee-81b8-4465-ad03-6ae78c1db9d0
 
 
