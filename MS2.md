@@ -112,7 +112,18 @@ https://github.com/user-attachments/assets/e10fd6ed-140b-4b86-b009-ebf254aa3a2f
 
 https://github.com/user-attachments/assets/5d5ee143-e26c-4dfc-bdd0-f39d72e73b80
 
+
 [isaac.pdf](https://github.com/user-attachments/files/24976822/isaac.pdf)
+
+[santiago.pdf](https://github.com/user-attachments/files/24976853/santiago.pdf)
+
+[louise.pdf](https://github.com/user-attachments/files/24976867/louise.pdf)
+
+[YESID.pdf](https://github.com/user-attachments/files/24976871/YESID.pdf)
+
+[diego.pdf](https://github.com/user-attachments/files/24976873/diego.pdf)
+
+[mariaCamila.pdf](https://github.com/user-attachments/files/24976875/mariaCamila.pdf)
 
 
 
@@ -499,3 +510,108 @@ A student who values simple and affordable options.
 5)
 ![MARKETINGPLACEjourneymap](https://github.com/user-attachments/assets/aafd2050-c102-4587-9c74-f7e410bf688e)
 ![FOODPLACEjourneymap](https://github.com/user-attachments/assets/10ed50a4-0677-4ed0-9211-fbbb6cca7c08)
+
+
+6)
+## **6. Brainstorming Process (C2) and Resulting Solutions**
+
+### **Brainstorming Objective**
+
+The objective of the brainstorming session was to generate solutions addressing the economic, logistical, and experiential difficulties identified through situations analysis, journey maps, and user interviews. Two main problem areas were explored in parallel:
+
+1. excessive spending and waste of academic materials in practice-based courses, and  
+2. inefficiencies and frustration related to finding suitable lunch options near the university.
+
+---
+
+### **Brainstorming Methodology**
+
+The brainstorming process followed a structured design thinking approach, combining divergent and convergent phases to ensure creativity while remaining grounded in user insights.
+
+#### **Step 1: Insight Consolidation**
+
+The team began by synthesizing the data collected from interviews, situations, and journey maps. Key recurring pain points were identified and grouped into thematic clusters, such as:
+
+- High financial burden from course materials  
+- Low reuse rate and material accumulation  
+- Difficulty accessing niche or specialized products  
+- Time loss, stress, and frustration in daily lunch routines  
+- Lack of centralized and reliable information  
+
+These insights were transformed into “How Might We” questions, for example:
+
+- How might we reduce waste and unnecessary spending on academic materials?  
+- How might we help students find affordable and suitable lunch options more efficiently?
+
+This step ensured that all ideas generated later were directly connected to real user needs observed during interviews.
+
+---
+
+#### **Step 2: Divergent Ideation**
+
+During the divergent phase, the team generated a wide range of ideas without evaluating feasibility. Techniques such as brainwriting, idea association, and user role-play were used to explore solutions from different perspectives, including engineering students, architecture students, biology students, and university workers.
+
+Ideas included:
+
+- Informal material-sharing groups  
+- Faculty-specific storage rooms  
+- Centralized student catalogs  
+- Collaborative purchasing systems  
+- Restaurant recommendation lists shared between students  
+- Meal subscription concepts  
+
+The goal of this phase was quantity and diversity of ideas rather than refinement.
+
+---
+
+#### **Step 3: Convergence and Selection**
+
+In the convergent phase, ideas were evaluated using three criteria:
+
+- Relevance to user pain points  
+- Feasibility within a university environment  
+- Potential impact on cost reduction, time savings, and sustainability  
+
+Ideas that did not solve multiple situations simultaneously or that lacked scalability were discarded. The team prioritized solutions that addressed several problems at once and aligned with insights from interviews, such as frustration with waste, lack of structure, and time constraints.
+
+---
+
+### **Resulting Solutions**
+
+#### **Solution 1: University Marketplace / Bartering App**
+
+A digital marketplace restricted to the university community, allowing students to sell, buy, or donate materials used in previous courses.
+
+This solution directly addresses excessive spending on materials, accumulation and waste of unused items, difficulty accessing niche products, and forced bulk purchasing by enabling redistribution among peers.
+
+The idea emerged as the most coherent response to multiple interview insights, particularly the lack of an organized and reliable channel to reuse materials.
+
+---
+
+#### **Solution 2: Collaborative Purchasing and Redistribution**
+
+The marketplace concept was expanded to include collaborative purchasing, allowing students to split bulk orders and redistribute excess components.
+
+This solution responds to forced bulk purchases, high shipping costs, long delivery times, and financial stress close to project deadlines. It leverages the fact that many students take similar courses across semesters and require comparable materials.
+
+---
+
+#### **Solution 3: University Gastronomic Offer Platform**
+
+A geolocalized digital platform that centralizes information about restaurants near the university, including menus and prices, opening hours, filters based on budget, dietary preferences, and time constraints, and user reviews from students and workers in the area.
+
+This solution emerged from repeated frustration related to time loss, lack of reliable recommendations, and unmet nutritional needs.
+
+---
+
+#### **Solution 4: Flexible Meal Subscription Option**
+
+An optional feature integrated into the gastronomic platform, offering flexible meal plans without fixed prices.
+
+This solution addresses budget variability throughout the month, desire for time optimization, and resistance to rigid subscription models identified in interviews.
+
+---
+
+### **Conclusion**
+
+The brainstorming process allowed the team to move from fragmented user frustrations to coherent, user-centered solutions. By grounding ideation in real situations, journey maps, and interview insights, the resulting concepts respond directly to economic constraints, logistical challenges, and daily stress experienced by students and university workers.
