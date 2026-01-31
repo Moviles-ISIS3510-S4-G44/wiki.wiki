@@ -105,7 +105,15 @@ https://github.com/user-attachments/assets/da007aee-81b8-4465-ad03-6ae78c1db9d0
 
 https://github.com/user-attachments/assets/36e070fd-b0b7-4ef1-a445-b180dcfd4001
 
-[ISAAC.mp3](https://github.com/user-attachments/files/24976696/ISAAC.mp3)
+
+
+https://github.com/user-attachments/assets/e10fd6ed-140b-4b86-b009-ebf254aa3a2f
+
+
+https://github.com/user-attachments/assets/5d5ee143-e26c-4dfc-bdd0-f39d72e73b80
+
+[isaac.pdf](https://github.com/user-attachments/files/24976822/isaac.pdf)
+
 
 
 
