@@ -628,6 +628,6 @@ The brainstorming process allowed the team to move from fragmented user frustrat
 
 ---
 
-#  solution prototype
+#  7) Solution prototype
 
 https://github.com/user-attachments/assets/442b3529-8cae-471d-85dd-0b859806655f
