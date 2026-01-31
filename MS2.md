@@ -513,7 +513,8 @@ A student who values simple and affordable options.
 
 
 6)
-## **6. Brainstorming Process (C2) and Resulting Solutions**
+
+## **Brainstorming Process (C2) and Resulting Solutions**
 
 ### **Brainstorming Objective**
 
