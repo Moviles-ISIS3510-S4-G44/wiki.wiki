@@ -94,10 +94,19 @@ Today we’re going to talk about the economic and logistical difficulties stude
 2. **Do you think the lack of information about lunch options near the university affects your daily life?**
    - If so, how does it affect your university experience?
 
+---
+Interview Summary
+
+Summary Marketplace
+https://github.com/user-attachments/assets/e22b632d-f8cc-4fdc-90ac-ccef3840250a
+
+
+Summary Restaurant Review
+https://github.com/user-attachments/assets/3b1cee71-b187-4bde-ace6-c9f5763dd187
 
 
 
-3)
+3) Full interview
 
 https://github.com/user-attachments/assets/157cb690-6690-4b6e-99f6-e4e859811ecb
 
@@ -137,7 +146,10 @@ https://github.com/user-attachments/assets/5d5ee143-e26c-4dfc-bdd0-f39d72e73b80
 
 
 
-4)
+# 4) You have to identify 4 complete situations for each interview. You
+should guide yourself in this process by the guidelines detailed on O1, which refer
+to: "What", "How", "Why" methodology
+
 MARIA CAMILLA
 
 ## Situation 1 :
@@ -516,12 +528,16 @@ They do not want to feel forced to pay the same amount when their budget changes
 **Who (Who they are):**  
 A student who values simple and affordable options.
 
-5)
+# 5) You should deliver at least 2 Journey maps following the
+observational methodologies described on O1.
+
 ![MARKETINGPLACEjourneymap](https://github.com/user-attachments/assets/aafd2050-c102-4587-9c74-f7e410bf688e)
 ![FOODPLACEjourneymap](https://github.com/user-attachments/assets/10ed50a4-0677-4ed0-9211-fbbb6cca7c08)
 
 
-6)
+# 6) Describe the performed brainstorming process (C2) and the
+solution(s) that came from it. Please, detail the procedure followed in order to derive
+the mentioned solutions.
 
 ## **Brainstorming Process (C2) and Resulting Solutions**
 
@@ -623,6 +639,8 @@ This solution addresses budget variability throughout the month, desire for time
 ---
 
 ### **Conclusion**
+
+https://padlet.com/uniandes/brainstorming-tfwskx01ippx8cvh
 
 The brainstorming process allowed the team to move from fragmented user frustrations to coherent, user-centered solutions. By grounding ideation in real situations, journey maps, and interview insights, the resulting concepts respond directly to economic constraints, logistical challenges, and daily stress experienced by students and university workers.
 
