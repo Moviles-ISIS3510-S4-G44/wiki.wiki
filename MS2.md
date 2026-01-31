@@ -1,4 +1,5 @@
-1) - University Gastronomic Offer
+1) You have to list the 4 problems that you selected, in O1, in the wiki.
+- University Gastronomic Offer
 - University MarketPlace / battering App
 
  # 2a) Interview Structure : University Marketplace / Bartering App
