@@ -624,3 +624,8 @@ This solution addresses budget variability throughout the month, desire for time
 ### **Conclusion**
 
 The brainstorming process allowed the team to move from fragmented user frustrations to coherent, user-centered solutions. By grounding ideation in real situations, journey maps, and interview insights, the resulting concepts respond directly to economic constraints, logistical challenges, and daily stress experienced by students and university workers.
+
+---
+
+#  solution prototype
+
