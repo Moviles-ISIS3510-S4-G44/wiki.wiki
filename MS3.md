@@ -54,7 +54,7 @@ What happens if the problem is not solved.
 
 ---
 
-## 🧠 4. Empathy Maps (XY)
+## 🧠 3. Empathy Maps (XY)
 
 > Each empathy map represents a different potential user.
 
@@ -62,95 +62,33 @@ What happens if the problem is not solved.
 
 ### 👤 Empathy Map 1 – User Type
 
-| THINKS | FEELS |
-|-------|------|
-| | |
-
-| SAYS | DOES |
-|------|------|
-| | |
-
-| PAINS | GAINS |
-|-------|-------|
-| | |
 
 ---
 
 ### 👤 Empathy Map 2 – User Type
 
-| THINKS | FEELS |
-|-------|------|
-| | |
-
-| SAYS | DOES |
-|------|------|
-| | |
-
-| PAINS | GAINS |
-|-------|-------|
-| | |
 
 ---
 
 ### 👤 Empathy Map 3 – User Type
 
-| THINKS | FEELS |
-|-------|------|
-| | |
 
-| SAYS | DOES |
-|------|------|
-| | |
-
-| PAINS | GAINS |
-|-------|-------|
-| | |
 
 ---
 
-## 🧍 5. Personas (YX)
+## 🧍 4. Personas (YX)
 
 ---
 
 ### 🎭 Persona 1 – Name
 
-**Age:**  
-**Context:**  
-
-#### 🎯 Goals
--  
--  
-
-#### 😣 Frustrations
--  
--  
-
-#### 📱 Needs
--  
--  
-
 ---
 
 ### 🎭 Persona 2 – Name
 
-**Age:**  
-**Context:**  
-
-#### 🎯 Goals
--  
--  
-
-#### 😣 Frustrations
--  
--  
-
-#### 📱 Needs
--  
--  
-
 ---
 
-## 💡 6. Solution Description
+## 💡 5. Solution Description
 
 ### 🧩 General Approach
 Explain how the application solves the problem.
