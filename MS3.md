@@ -39,9 +39,7 @@ Describe how you selected the final idea (voting, matrix, impact vs effort, etc)
 ### 🏆 Final Selected Idea
 Short justification of why it was chosen.
 
----
-
-## 🚨 3. Problem Description
+Problem Description
 
 ### 📍 Context
 Who is affected and in what situations.
@@ -56,23 +54,7 @@ What happens if the problem is not solved.
 
 ---
 
-## 💡 4. Solution Description
-
-### 🧩 General Approach
-Explain how the application solves the problem.
-
-### ⚙️ Core Features
--  
--  
--  
--  
-
-### 🎯 Expected Impact
-How users’ lives improve.
-
----
-
-## 🧠 5. Empathy Maps (XY)
+## 🧠 4. Empathy Maps (XY)
 
 > Each empathy map represents a different potential user.
 
@@ -126,7 +108,7 @@ How users’ lives improve.
 
 ---
 
-## 🧍 6. Personas (YX)
+## 🧍 5. Personas (YX)
 
 ---
 
@@ -168,24 +150,16 @@ How users’ lives improve.
 
 ---
 
-## 📌 7. Conclusion
+## 💡 6. Solution Description
 
-Brief summary linking:
+### 🧩 General Approach
+Explain how the application solves the problem.
 
-- Identified problem  
-- Selected solution  
-- User-centered approach  
+### ⚙️ Core Features
+-  
+-  
+-  
+-  
 
----
-
-## 📎 8. Appendix (Optional)
-
-- Additional images  
-- Notes  
-- References  
-
----
-
-> ✔ Organized following course methodology  
-> ✔ Clear structure and professional presentation  
-> ✔ Consistent formatting for all sections  
+### 🎯 Expected Impact
+How users’ lives improve.
