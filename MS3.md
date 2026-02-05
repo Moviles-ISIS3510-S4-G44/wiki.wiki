@@ -82,7 +82,9 @@ What happens if the problem is not solved.
 
 ---
 
-### 🎭 Persona 1 – Name
+### 🎭 Persona 1 – Emma Rodriguez (Isaac)
+
+[Click to see the persona diagram](https://www.canva.com/design/DAHAfPl_sxI/kfzlEsGWmBy_twoVfQMW_A/edit?utm_content=DAHAfPl_sxI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
 
