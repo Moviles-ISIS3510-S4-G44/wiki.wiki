@@ -60,7 +60,7 @@ What happens if the problem is not solved.
 
 ---
 
-### 👤 Empathy Map 1 – Restaurant recomender
+### 👤 Empathy Map 1 – Restaurant recomender (Isaac)
 
 [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
