@@ -95,30 +95,30 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🍽️ App 1 – Gastronomic Recommendation Platform
 
-- **👤 Empathy Map 1 – Restaurant Recommender User (Isaac)**  
+- **👤 Empathy Map 1 – Busy, Budget-Conscious Student (Isaac)**  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- **👤 Empathy Map 2 – Busy Student Looking for Quick Food Options**  
+- **👤 Empathy Map 2 – (Santiago) **  
   *(Insert link or image here)*
 
 ---
 
 ## 🛒 App 2 – University Marketplace
 
-- **👤 Empathy Map 3 –   
+- **👤 Empathy Map 3 –  (Diego) 
   *(Insert link or image here)*
 
-- **👤 Empathy Map 4 –  
+- **👤 Empathy Map 4 –  (Louise)
   *(Insert link or image here)*
 
 ---
 
 ## 🤝 App 3 – Parchandes
 
-- **👤 Empathy Map 5 – Shy Student Looking for Social Plans**  
+- **👤 Empathy Map 5 – Shy Student Looking for Social Plans (Maria Camila) **  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfbPkG80/BX_iilG9U6Vp_Wg09O9Iyg/edit?utm_content=DAHAfbPkG80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- **👤 Empathy Map 6 – Social but Busy Student**  
+- **👤 Empathy Map 6 – Social but Busy Student (Yesid Piñeros) **  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfbPkG80/BX_iilG9U6Vp_Wg09O9Iyg/edit?utm_content=DAHAfbPkG80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
