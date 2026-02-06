@@ -1,3 +1,7 @@
+### 🤖 Use of AI Support
+
+To improve clarity, structure, and visual presentation of the content, we used AI tools as support during the writing process. The AI helped format sections in Markdown, organize ideas more clearly, and enhance the overall readability of the wiki, while all core ideas and decisions were defined by the team.
+
 ## 🧠 1. Brainstorming Process
 
 ### 🎯 Objective
