@@ -45,10 +45,9 @@ The brainstorming process produced a wide range of app concepts focused on impro
 After evaluating these proposals, the team converged on the ideas presented in the **Convergence** stage as the most valuable and viable for further development.
 
 ### 📸 Evidence
-Divergence stage
-<img width="1557" height="747" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
-Convergence stage
-<img width="1118" height="792" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
+<center>
+![0](https://github.com/user-attachments/assets/9caed179-5789-4659-a636-cc4d2e6d1ab0)
+</center>
 
 ---
 ## ✅ 2. Decision Process (Divergence & Convergence)
@@ -57,11 +56,14 @@ Convergence stage
 
 During the divergence phase, the team generated a wide variety of ideas using the “Yes, and…” brainstorming technique. Each member freely proposed app concepts related to student life, including social interaction, food services, academic support, campus communities, and digital marketplaces. This process encouraged creativity and allowed the exploration of multiple potential problems without early filtering or judgment.
 
+<img width="1557" height="747" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
 ---
 
 ### 🎯 Convergence Phase
 
 After generating a large number of ideas, the team applied a **post-it voting method**, where each member was allowed to vote multiple times for the ideas they considered most valuable, impactful, and relevant for university students. The ideas with the highest number of votes were selected as finalists.
+
+<img width="1118" height="792" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
 
 These finalist ideas were then classified using the four-category evaluation technique taught in class:
 
@@ -73,6 +75,7 @@ These finalist ideas were then classified using the four-category evaluation tec
 
 - **The Darling – Parchandes (Social Planning App):**  
   A social platform that allows students to create and join spontaneous or planned activities such as studying, sports, food outings, and social events, helping students connect and make plans more easily.
+<img width="818" height="676" alt="3" src="https://github.com/user-attachments/assets/54bcc929-c23e-4b89-af3e-2f3f841b8837" />
 
 ---
 
