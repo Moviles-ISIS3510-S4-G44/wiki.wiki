@@ -88,24 +88,38 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🧠 3. Empathy Maps (XY)
 
-> Each empathy map represents a different potential user.
+> Each empathy map represents a different potential user.  
+> For each app, we developed **two empathy maps** to capture different user perspectives.
 
 ---
 
-### 👤 Empathy Map 1 – Restaurant recomender (Isaac)
+## 🍽️ App 1 – Gastronomic Recommendation Platform
 
-[Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- **👤 Empathy Map 1 – Restaurant Recommender User (Isaac)**  
+  [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-
----
-
-### 👤 Empathy Map 2 – User Type
-
+- **👤 Empathy Map 2 – Busy Student Looking for Quick Food Options**  
+  *(Insert link or image here)*
 
 ---
 
-### 👤 Empathy Map 3 – User Type
+## 🛒 App 2 – University Marketplace
 
+- **👤 Empathy Map 3 – Student Seller**  
+  *(Insert link or image here)*
+
+- **👤 Empathy Map 4 – Student Buyer**  
+  *(Insert link or image here)*
+
+---
+
+## 🤝 App 3 – Parchandes
+
+- **👤 Empathy Map 5 – Shy Student Looking for Social Plans**  
+  *(Insert link or image here)*
+
+- **👤 Empathy Map 6 – Social but Busy Student**  
+  *(Insert link or image here)*
 
 
 ---
