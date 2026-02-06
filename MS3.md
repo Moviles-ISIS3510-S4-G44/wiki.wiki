@@ -40,11 +40,15 @@ The brainstorming process produced a wide range of app concepts focused on impro
 - Academic support through mentoring and peer review  
 - Campus-only social networks and real-time activity discovery  
 - Student freelance work and errand assistance  
+- A university marketplace where students can buy, sell, and review products and services such as books, supplies, food, and second-hand items within the campus community.
 
 After evaluating these proposals, the team converged on the ideas presented in the **Convergence** stage as the most valuable and viable for further development.
 
 ### 📸 Evidence
-
+Divergence stage
+<img width="1557" height="747" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
+Convergence stage
+<img width="1118" height="792" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
 
 ---
 
