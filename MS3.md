@@ -120,16 +120,41 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ---
 
-## 💡 5. Solution Description
+## 🚀 5. Solution Description
 
-### 🧩 General Approach
-Explain how the application solves the problem.
+Based on the convergence process, the team identified three key problems faced by university students and proposed corresponding mobile solutions to address them.
 
-### ⚙️ Core Features
--  
--  
--  
--  
+---
 
-### 🎯 Expected Impact
-How users’ lives improve.
+### 📌 Problem 1: Difficulty organizing and joining social activities
+
+Many students find it hard to coordinate plans with friends or meet new people for activities such as studying, sports, or social events. Plans are often disorganized, depend on messaging apps, and are limited to existing social circles.
+
+#### ✅ Proposed Solution: Parchandes – Social Planning Platform
+
+Parchandes allows students to create public or private plans within the university community, such as study sessions, workouts, food outings, or events. Other students can discover these activities and join based on interests, time, and location. This simplifies coordination, encourages participation, and helps students connect more easily.
+
+---
+
+### 📌 Problem 2: Limited visibility of trusted buying and selling options on campus
+
+Students frequently need to buy or sell books, materials, food, and second-hand items, but current options are scattered across group chats and informal platforms, making transactions inefficient and unreliable.
+
+#### ✅ Proposed Solution: University Marketplace
+
+The marketplace provides a centralized space where students can list products and services available within the campus community. Users can browse categories, contact sellers, and leave ratings or reviews to build trust. This makes buying and selling faster, safer, and more organized.
+
+---
+
+### 📌 Problem 3: Difficulty choosing food options near campus under time constraints
+
+Students often struggle to decide where to eat due to limited time between classes, lack of information about nearby restaurants, and uncertainty about prices or quality.
+
+#### ✅ Proposed Solution: Gastronomic Recommendation Platform
+
+This solution offers personalized food recommendations based on location, preferences, schedule, and peer reviews. Students can quickly discover nearby options, compare menus, and choose affordable and convenient places to eat, saving time and improving daily decision-making.
+
+---
+
+These three solutions address common and recurring student challenges by improving social coordination, access to campus services, and everyday convenience through simple and user-centered mobile applications.
+
