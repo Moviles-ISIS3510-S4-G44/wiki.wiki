@@ -63,7 +63,7 @@ During the divergence phase, the team generated a wide variety of ideas using th
 
 After generating a large number of ideas, the team applied a **post-it voting method**, where each member was allowed to vote multiple times for the ideas they considered most valuable, impactful, and relevant for university students. The ideas with the highest number of votes were selected as finalists.
 
-<img width="818" height="400" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
+<img width="1000" height="400" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
 
 These finalist ideas were then classified using the four-category evaluation technique taught in class:
 
@@ -75,7 +75,7 @@ These finalist ideas were then classified using the four-category evaluation tec
 
 - **The Darling – Parchandes (Social Planning App):**  
   A social platform that allows students to create and join spontaneous or planned activities such as studying, sports, food outings, and social events, helping students connect and make plans more easily.
-<img width="818" height="400" alt="3" src="https://github.com/user-attachments/assets/54bcc929-c23e-4b89-af3e-2f3f841b8837" />
+<img width="1000" height="400" alt="3" src="https://github.com/user-attachments/assets/54bcc929-c23e-4b89-af3e-2f3f841b8837" />
 
 ---
 
