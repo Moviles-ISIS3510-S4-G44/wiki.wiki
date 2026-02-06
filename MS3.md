@@ -56,7 +56,7 @@ After evaluating these proposals, the team converged on the ideas presented in t
 
 During the divergence phase, the team generated a wide variety of ideas using the “Yes, and…” brainstorming technique. Each member freely proposed app concepts related to student life, including social interaction, food services, academic support, campus communities, and digital marketplaces. This process encouraged creativity and allowed the exploration of multiple potential problems without early filtering or judgment.
 
-<img width="1557" height="747" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
+<img width="800" height="350" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
 ---
 
 ### 🎯 Convergence Phase
