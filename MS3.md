@@ -32,17 +32,33 @@ After discussing these ideas, the team moved forward with the most promising one
 
 ---
 
+### 📸 Evidence (Zoom meeting)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/eb093bed-5b80-4997-98c8-32afd15f47a2" width="700">
+</p>
+
+---
+
 ## ✅ 2. Decision Process (Divergence & Convergence)
 
 ### 🔀 Divergence Phase
 
 In the divergence phase, the team explored many different app ideas using the “Yes, and…” method. This allowed everyone to contribute freely and consider multiple problems related to student life without limiting creativity.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" width="900">
+</p>
+
 ---
 
 ### 🎯 Convergence Phase
 
 Once all ideas were generated, we applied a **post-it voting technique**, where each member voted for the ideas they considered most valuable and realistic. The most voted ideas were selected as finalists.
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" width="900">
+</p>
 
 These ideas were then grouped using the four categories learned in class:
 
@@ -52,6 +68,10 @@ These ideas were then grouped using the four categories learned in class:
 
 - **The Darling – Parchandes:** a social app that helps students create and join plans such as studying, sports, or social activities.
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/54bcc929-c23e-4b89-af3e-2f3f841b8837" width="900">
+</p>
+
 ---
 
 ### 🏆 Current Outcome
@@ -59,6 +79,7 @@ These ideas were then grouped using the four categories learned in class:
 Instead of choosing one final idea at this stage, the team decided to keep these three options as a shortlist. The final decision will be made in the next micro sprint after deeper user analysis and evaluation.
 
 This process ensured that the selected ideas were chosen based on structured techniques and team consensus.
+
 
 
 ## 🧠 3. Empathy Maps (XY)
