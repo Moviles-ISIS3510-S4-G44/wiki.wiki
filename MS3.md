@@ -51,7 +51,6 @@ Convergence stage
 <img width="1118" height="792" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
 
 ---
-
 ## ✅ 2. Decision Process (Divergence & Convergence)
 
 ### 🔀 Divergence Phase
@@ -77,25 +76,12 @@ These finalist ideas were then classified using the four-category evaluation tec
 
 ---
 
-### 🏆 Final Selected Idea
+### 🏆 Current Outcome
 
-After analyzing feasibility, potential impact, and student value, the team selected **Parchandes**, the social planning platform, as the main solution for the semester. This idea directly addresses common challenges students face when organizing activities, meeting new people, and making efficient use of their free time. It also showed strong engagement potential while remaining technically feasible to prototype within the course.
+Instead of selecting a single final solution at this stage, the team decided to keep these three high-potential ideas as the final shortlist. The definitive decision will be made in the next micro sprint after further user analysis, empathy mapping, and feasibility evaluation.
 
-The structured use of divergence, convergence, post-it voting, and idea classification ensured a systematic and informed decision-making process.
+This structured use of divergence, convergence, post-it voting, and idea classification ensured a systematic and informed decision-making process.
 
-
-Problem Description
-
-### 📍 Context
-Who is affected and in what situations.
-
-### ❗ Main Pain Points
--  
--  
--  
-
-### 📉 Consequences
-What happens if the problem is not solved.
 
 ---
 
