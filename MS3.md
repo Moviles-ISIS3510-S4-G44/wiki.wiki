@@ -44,10 +44,10 @@ The brainstorming process produced a wide range of app concepts focused on impro
 
 After evaluating these proposals, the team converged on the ideas presented in the **Convergence** stage as the most valuable and viable for further development.
 
-### 📸 Evidence
-<center>
-![0](https://github.com/user-attachments/assets/9caed179-5789-4659-a636-cc4d2e6d1ab0)
-</center>
+### 📸 Evidence ( Zoom meeting)
+
+![0](https://github.com/user-attachments/assets/eb093bed-5b80-4997-98c8-32afd15f47a2)
+
 
 ---
 ## ✅ 2. Decision Process (Divergence & Convergence)
