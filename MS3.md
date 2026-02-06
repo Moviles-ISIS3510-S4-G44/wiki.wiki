@@ -55,13 +55,34 @@ Convergence stage
 ## ✅ 2. Decision Process (Divergence & Convergence)
 
 ### 🔀 Divergence Phase
-Explain how ideas were explored broadly.
+
+During the divergence phase, the team generated a wide variety of ideas using the “Yes, and…” brainstorming technique. Each member freely proposed app concepts related to student life, including social interaction, food services, academic support, campus communities, and digital marketplaces. This process encouraged creativity and allowed the exploration of multiple potential problems without early filtering or judgment.
+
+---
 
 ### 🎯 Convergence Phase
-Describe how you selected the final idea (voting, matrix, impact vs effort, etc).
+
+After generating a large number of ideas, the team applied a **post-it voting method**, where each member was allowed to vote multiple times for the ideas they considered most valuable, impactful, and relevant for university students. The ideas with the highest number of votes were selected as finalists.
+
+These finalist ideas were then classified using the four-category evaluation technique taught in class:
+
+- **The Rational Choice – University Marketplace:**  
+  A campus-based marketplace where students can buy, sell, and review academic materials, second-hand products, and services within the university community. This idea was considered highly feasible and addressed frequent student needs.
+
+- **The Most Likely to Delight – Gastronomic Recommendation Platform:**  
+  An app that helps students discover nearby food options on and around campus, with personalized suggestions based on location, preferences, and schedules. This idea was seen as highly engaging and immediately useful for daily student life.
+
+- **The Darling – Parchandes (Social Planning App):**  
+  A social platform that allows students to create and join spontaneous or planned activities such as studying, sports, food outings, and social events, helping students connect and make plans more easily.
+
+---
 
 ### 🏆 Final Selected Idea
-Short justification of why it was chosen.
+
+After analyzing feasibility, potential impact, and student value, the team selected **Parchandes**, the social planning platform, as the main solution for the semester. This idea directly addresses common challenges students face when organizing activities, meeting new people, and making efficient use of their free time. It also showed strong engagement potential while remaining technically feasible to prototype within the course.
+
+The structured use of divergence, convergence, post-it voting, and idea classification ensured a systematic and informed decision-making process.
+
 
 Problem Description
 
