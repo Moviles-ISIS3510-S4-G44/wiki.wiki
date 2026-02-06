@@ -1,92 +1,65 @@
-# 📱 Micro Sprint 3 – Defining the Solution (MS3)
-
-> **Course:** ISIS-3510 – Construcción de Aplicaciones Móviles  
-> **Deliverable:** MS3 Wiki Report  
-> **Objective:** Define the problem, solution, empathy maps and personas following structured ideation methods.
-
----
-
 ## 🧠 1. Brainstorming Process
 
 ### 🎯 Objective
 
-The objective of this brainstorming session was to explore and debate multiple real problems and opportunities within the university context in order to identify a solution with high value for students. The focus was on understanding daily student needs related to social life, academics, time management, food, community, and access to services, while encouraging creativity and openness to diverse ideas before selecting a final direction for the project.
+The goal of the brainstorming session was to explore different problems that university students face in their daily life and to identify opportunities where a mobile application could create real value. We focused on topics such as social life, academics, food, time management, and campus services, allowing everyone to freely propose ideas before narrowing them down.
 
 ---
 
 ### 🛠 Methodology Used
 
-We applied a **Divergence–Convergence brainstorming approach** combined with the **“Yes, and…” technique**.
+We used a **divergence–convergence approach** together with the **“Yes, and…” technique**.
 
-- During the **divergence phase**, each team member freely proposed app ideas by building upon others’ suggestions using the “Yes, and…” format. This allowed the group to generate a wide variety of concepts without early judgment or filtering.
-- The ideas covered different domains such as social planning, food recommendations, academic support, campus life, communities, delivery services, and personalized suggestions.
+During the divergence phase, each team member built on others’ ideas by proposing new app concepts without judging or filtering them. This helped generate many different solutions related to student needs.
 
-- In the **convergence phase**, the team analyzed the generated ideas and discussed:
-  - Feasibility  
-  - Potential impact on student life  
-  - Relevance to common university problems  
-
-From this discussion, a smaller set of high-value ideas was selected as the most promising solutions, which are shown in the convergence section.
+In the convergence phase, we discussed the ideas based on feasibility, usefulness, and impact on student life. From this process, we selected a smaller group of ideas with the highest potential.
 
 ---
 
 ### 💡 Ideas Generated
 
-The brainstorming process produced a wide range of app concepts focused on improving different aspects of student life. Some of the key themes included:
+The brainstorming session produced multiple ideas focused on improving student life, including:
 
-- Social planning and spontaneous activities among students  
-- Interest-based communities and group formation  
-- Personalized food and study recommendations on campus  
-- Academic support through mentoring and peer review  
-- Campus-only social networks and real-time activity discovery  
-- Student freelance work and errand assistance  
-- A university marketplace where students can buy, sell, and review products and services such as books, supplies, food, and second-hand items within the campus community.
+- Tools for organizing social plans and spontaneous activities  
+- Communities based on shared interests  
+- Food and study recommendations near campus  
+- Academic support through mentoring and peer feedback  
+- Campus-only social networks  
+- Student services and freelance work  
+- A university marketplace for buying and selling products and academic materials  
 
-After evaluating these proposals, the team converged on the ideas presented in the **Convergence** stage as the most valuable and viable for further development.
-
-### 📸 Evidence ( Zoom meeting)
-
-![0](https://github.com/user-attachments/assets/eb093bed-5b80-4997-98c8-32afd15f47a2)
-
+After discussing these ideas, the team moved forward with the most promising ones in the convergence phase.
 
 ---
+
 ## ✅ 2. Decision Process (Divergence & Convergence)
 
 ### 🔀 Divergence Phase
 
-During the divergence phase, the team generated a wide variety of ideas using the “Yes, and…” brainstorming technique. Each member freely proposed app concepts related to student life, including social interaction, food services, academic support, campus communities, and digital marketplaces. This process encouraged creativity and allowed the exploration of multiple potential problems without early filtering or judgment.
+In the divergence phase, the team explored many different app ideas using the “Yes, and…” method. This allowed everyone to contribute freely and consider multiple problems related to student life without limiting creativity.
 
-<img width="1000" height="400" alt="1" src="https://github.com/user-attachments/assets/6ca613da-95b7-454b-b57a-88e8b9ed1518" />
 ---
 
 ### 🎯 Convergence Phase
 
-After generating a large number of ideas, the team applied a **post-it voting method**, where each member was allowed to vote multiple times for the ideas they considered most valuable, impactful, and relevant for university students. The ideas with the highest number of votes were selected as finalists.
+Once all ideas were generated, we applied a **post-it voting technique**, where each member voted for the ideas they considered most valuable and realistic. The most voted ideas were selected as finalists.
 
-<img width="1000" height="400" alt="2" src="https://github.com/user-attachments/assets/53c84b1f-d03a-44a5-beeb-8be3c3982fb5" />
+These ideas were then grouped using the four categories learned in class:
 
-These finalist ideas were then classified using the four-category evaluation technique taught in class:
+- **The Rational Choice – University Marketplace:** a practical solution that solves common student needs related to buying and selling products.
 
-- **The Rational Choice – University Marketplace:**  
-  A campus-based marketplace where students can buy, sell, and review academic materials, second-hand products, and services within the university community. This idea was considered highly feasible and addressed frequent student needs.
+- **The Most Likely to Delight – Gastronomic Recommendation Platform:** a fun and useful tool to help students choose food options near campus.
 
-- **The Most Likely to Delight – Gastronomic Recommendation Platform:**  
-  An app that helps students discover nearby food options on and around campus, with personalized suggestions based on location, preferences, and schedules. This idea was seen as highly engaging and immediately useful for daily student life.
-
-- **The Darling – Parchandes (Social Planning App):**  
-  A social platform that allows students to create and join spontaneous or planned activities such as studying, sports, food outings, and social events, helping students connect and make plans more easily.
-<img width="1000" height="400" alt="3" src="https://github.com/user-attachments/assets/54bcc929-c23e-4b89-af3e-2f3f841b8837" />
+- **The Darling – Parchandes:** a social app that helps students create and join plans such as studying, sports, or social activities.
 
 ---
 
 ### 🏆 Current Outcome
 
-Instead of selecting a single final solution at this stage, the team decided to keep these three high-potential ideas as the final shortlist. The definitive decision will be made in the next micro sprint after further user analysis, empathy mapping, and feasibility evaluation.
+Instead of choosing one final idea at this stage, the team decided to keep these three options as a shortlist. The final decision will be made in the next micro sprint after deeper user analysis and evaluation.
 
-This structured use of divergence, convergence, post-it voting, and idea classification ensured a systematic and informed decision-making process.
+This process ensured that the selected ideas were chosen based on structured techniques and team consensus.
 
-
----
 
 ## 🧠 3. Empathy Maps (XY)
 
