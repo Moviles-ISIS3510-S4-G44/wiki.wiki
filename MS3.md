@@ -98,8 +98,8 @@ This process ensured that the selected ideas were chosen based on structured tec
 - 👤 Empathy Map 1 – Busy, Budget-Conscious Student (Isaac)  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- 👤 Empathy Map 2 – (Santiago)   
-  *(Insert link or image here)*
+- 👤 Empathy Map 2 – (Santiago)   Health-Conscious Budget-Aware Student
+  [Click to see the empathy map](https://www.canva.com/design/DAHAMAAN2J8/EofU8uxwuyU256NvTN4veQ/edit?utm_content=DAHAMAAN2J8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
 
@@ -148,8 +148,9 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🤝 App 3 – Parchandes
 
-### 🎭 Persona 3 – Name  
-*(Insert link to persona diagram)*
+### 🎭 Persona 3 – Jairo Galindo (Yesid Y Maria Camila) 
+  [Click to see the persona diagram](https://drive.google.com/file/d/1ClXqQEfkSP3NXw8U-RsRn0QzIgrZQE4D/view?usp=sharing)
+
 
 
 ---
