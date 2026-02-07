@@ -95,21 +95,21 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🍽️ App 1 – Gastronomic Recommendation Platform
 
-- **👤 Empathy Map 1 – Busy, Budget-Conscious Student (Isaac)**  
+- 👤 Empathy Map 1 – Busy, Budget-Conscious Student (Isaac)  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- **👤 Empathy Map 2 – (Santiago) **  
+- 👤 Empathy Map 2 – (Santiago)   
   *(Insert link or image here)*
 
 ---
 
 ## 🛒 App 2 – University Marketplace
 
-- **👤 Empathy Map 3 – Budget-Conscious Student Buyer (Diego)**
+- 👤 Empathy Map 3 – Budget-Conscious Student Buyer (Diego)
 
   [Click to see the empathy map](https://drive.google.com/file/d/1r3g2eX01Zlk6Bko7sZRik0GuG1mNDQDq/view?usp=sharing)
 
-- **👤 Empathy Map 4 – Student Seller with Unused Materials (Louise)**
+- 👤 Empathy Map 4 – Student Seller with Unused Materials (Louise)
 
   [Click to see the empathy map](https://drive.google.com/file/d/114MWTndaFkYn0Pft_t13Xztth5XTwkfp/view?usp=sharing)
 
@@ -117,26 +117,40 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🤝 App 3 – Parchandes
 
-- **👤 Empathy Map 5 – Shy Student Looking for Social Plans (Maria Camila) **  
+- 👤 Empathy Map 5 – Shy Student Looking for Social Plans (Maria Camila) 
   [Click to see the empathy map](https://www.canva.com/design/DAHAfbPkG80/BX_iilG9U6Vp_Wg09O9Iyg/edit?utm_content=DAHAfbPkG80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- **👤 Empathy Map 6 – Social but Busy Student (Yesid Piñeros) **  
+- 👤 Empathy Map 6 – Social but Busy Student (Yesid Piñeros) 
   [Click to see the empathy map](https://www.canva.com/design/DAHAl3HAN9E/yJuMdi9z_uT9WrKeFNGCzQ/edit?utm_content=DAHAl3HAN9E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
 ---
-
 ## 🧍 4. Personas (YX)
+
+> Each persona represents a consolidated user profile derived from the empathy maps.  
+> For each app, we defined **one main persona**.
 
 ---
 
-### 🎭 Persona 1 – Emma Rodriguez (Isaac)
+## 🍽️ App 1 – Gastronomic Recommendation Platform
 
+### 🎭 Persona 1 – Emma Rodriguez (Isaac y Santiago)  
 [Click to see the persona diagram](https://www.canva.com/design/DAHAfPl_sxI/kfzlEsGWmBy_twoVfQMW_A/edit?utm_content=DAHAfPl_sxI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
 
-### 🎭 Persona 2 – Name
+## 🛒 App 2 – University Marketplace
+
+### 🎭 Persona 2 – Luisa Suarez (Diego y Louise) 
+ [Click to see the persona diagram](https://drive.google.com/file/d/1bc7mNpU7XnNwjnTN9fED3SgKDcsF52uB/view?usp=sharing)
+
+---
+
+## 🤝 App 3 – Parchandes
+
+### 🎭 Persona 3 – Name  
+*(Insert link to persona diagram)*
+
 
 ---
 
