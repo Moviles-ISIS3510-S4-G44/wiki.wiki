@@ -138,7 +138,7 @@ This process ensured that the selected ideas were chosen based on structured tec
 ## 🍽️ App 1 – Gastronomic Recommendation Platform
 
 ### 🎭 Persona 1 – Emma Rodriguez (Isaac y Santiago)  
-[Click to see the persona diagram](https://www.canva.com/design/DAHAfPl_sxI/kfzlEsGWmBy_twoVfQMW_A/edit?utm_content=DAHAfPl_sxI&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+[Click to see the persona diagram](https://drive.google.com/file/d/1Hf4xrBjznePkZEeyRlurRMtuT-dzG0BJ/view?usp=sharing)
 
 ---
 
