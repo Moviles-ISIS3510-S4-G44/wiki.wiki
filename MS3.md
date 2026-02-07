@@ -98,7 +98,8 @@ This process ensured that the selected ideas were chosen based on structured tec
 - 👤 Empathy Map 1 – Busy, Budget-Conscious Student (Isaac)  
   [Click to see the empathy map](https://www.canva.com/design/DAHAfKlZHSo/OGk-6T7tc-mh8bMM_jDgXw/edit?utm_content=DAHAfKlZHSo&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
-- 👤 Empathy Map 2 – (Santiago)   Health-Conscious Budget-Aware Student
+- 👤 Empathy Map 2 – Health-Conscious Budget-Aware Student (Santiago) 
+
   [Click to see the empathy map](https://www.canva.com/design/DAHAMAAN2J8/EofU8uxwuyU256NvTN4veQ/edit?utm_content=DAHAMAAN2J8&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ---
@@ -118,9 +119,11 @@ This process ensured that the selected ideas were chosen based on structured tec
 ## 🤝 App 3 – Parchandes
 
 - 👤 Empathy Map 5 – Shy Student Looking for Social Plans (Maria Camila) 
+
   [Click to see the empathy map](https://www.canva.com/design/DAHAfbPkG80/BX_iilG9U6Vp_Wg09O9Iyg/edit?utm_content=DAHAfbPkG80&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 - 👤 Empathy Map 6 – Social but Busy Student (Yesid Piñeros) 
+
   [Click to see the empathy map](https://www.canva.com/design/DAHAl3HAN9E/yJuMdi9z_uT9WrKeFNGCzQ/edit?utm_content=DAHAl3HAN9E&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
@@ -157,39 +160,37 @@ This process ensured that the selected ideas were chosen based on structured tec
 
 ## 🚀 5. Solution Description
 
-Based on the convergence process, the team identified three key problems faced by university students and proposed corresponding mobile solutions to address them.
+Based on the convergence process, the team identified three key problems faced by university students and proposed corresponding **mobile applications** to address them.
 
 ---
 
 ### 📌 Problem 1: Difficulty organizing and joining social activities
 
-Many students find it hard to coordinate plans with friends or meet new people for activities such as studying, sports, or social events. Plans are often disorganized, depend on messaging apps, and are limited to existing social circles.
+Students often struggle to organize plans, find people to join activities, or move beyond their existing social circles.
 
-#### ✅ Proposed Solution: Parchandes – Social Planning Platform
+#### ✅ Proposed Solution: **Parchandes – Mobile Social Planning App**
 
-Parchandes allows students to create public or private plans within the university community, such as study sessions, workouts, food outings, or events. Other students can discover these activities and join based on interests, time, and location. This simplifies coordination, encourages participation, and helps students connect more easily.
+Parchandes is a **mobile application** that allows students to **create, discover, and join social plans** within the university community. The app enables users to publish activities (such as studying, sports, or social events), browse plans based on interests, time, or location, and confirm attendance. Core features include plan creation, participant lists, interest-based discovery, and clear confirmation of attendance.
 
 ---
 
 ### 📌 Problem 2: Limited visibility of trusted buying and selling options on campus
 
-Students frequently need to buy or sell books, materials, food, and second-hand items, but current options are scattered across group chats and informal platforms, making transactions inefficient and unreliable.
+Buying and selling products within the university is often fragmented and unreliable.
 
-#### ✅ Proposed Solution: University Marketplace
+#### ✅ Proposed Solution: **University Marketplace – Mobile Buying & Selling App**
 
-The marketplace provides a centralized space where students can list products and services available within the campus community. Users can browse categories, contact sellers, and leave ratings or reviews to build trust. This makes buying and selling faster, safer, and more organized.
+The University Marketplace is a **mobile application** designed to **facilitate buying and selling within the campus community**. Students can list products or services, browse available items by category, and contact other users directly. Key features include product listings, search and filtering, user profiles, and basic rating or review mechanisms to improve trust.
 
 ---
 
 ### 📌 Problem 3: Difficulty choosing food options near campus under time constraints
 
-Students often struggle to decide where to eat due to limited time between classes, lack of information about nearby restaurants, and uncertainty about prices or quality.
+Students frequently lack clear and quick information to decide where to eat near campus.
 
-#### ✅ Proposed Solution: Gastronomic Recommendation Platform
+#### ✅ Proposed Solution: **Gastronomic Recommendation Platform – Mobile Food Discovery App**
 
-This solution offers personalized food recommendations based on location, preferences, schedule, and peer reviews. Students can quickly discover nearby options, compare menus, and choose affordable and convenient places to eat, saving time and improving daily decision-making.
+This solution is a **mobile application** that helps students **quickly identify nearby food options**. The app provides recommendations based on location, preferences, time availability, and reviews. Core features include restaurant discovery, menu and price comparison, filtering by preferences, and peer ratings to support fast decision-making.
 
 ---
-
-These three solutions address common and recurring student challenges by improving social coordination, access to campus services, and everyday convenience through simple and user-centered mobile applications.
 
