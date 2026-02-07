@@ -108,7 +108,7 @@ This process ensured that the selected ideas were chosen based on structured tec
 - **👤 Empathy Map 3 – Budget-Conscious Student Buyer (Diego) **
   [Click to see the empathy map](https://drive.google.com/file/d/1r3g2eX01Zlk6Bko7sZRik0GuG1mNDQDq/view?usp=sharing)
 
-- **👤 Empathy Map 4 – Student Seller with Unused Materials (Louise)**
+- **👤 Empathy Map 4 – Student Seller with Unused Materials (Louise) **
   [Click to see the empathy map](https://drive.google.com/file/d/114MWTndaFkYn0Pft_t13Xztth5XTwkfp/view?usp=sharing)
 
 ---
