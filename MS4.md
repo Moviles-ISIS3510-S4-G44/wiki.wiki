@@ -76,7 +76,7 @@
 - Q1: Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
 ### 🔹 Type 2 (4 questions)
-- Q2: What are the best qualified vendors?
+- Q2: What are the students with the best reputation?
 - Q3: How many steps and how much time do users need to complete checkout?
 - Q4: What are the most viewed products of the week?
 - Q5: How many times do the user take finding the product they want to buy?
