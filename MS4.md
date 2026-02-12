@@ -76,21 +76,21 @@
 - Q1:
 
 ### 🔹 Type 2 (4 questions)
-- Q2:
-- Q3:
-- Q4:
-- Q5:
+- Q2: How long does it typically take users to find and open a listing after entering the app?
+- Q3: How would you describe the checkout experience? Do you consider it takes too many steps/clicks or you are comfortable with the experience?
+- Q4: Which filters or search tools are frequently used versus ignored?
+- Q5: Where do users abandon the process when posting an item for sale?
 
 ### 🔹 Type 3 (3 questions)
-- Q6:
-- Q7:
-- Q8:
+- Q6: In what materials sections do the user spend more time in the App?
+- Q7: What's the time of transactions with predefined pickup locations faster/slower than those without?
+- Q8: What was the least used feature in the last month?
 
 ### 🔹 Type 4 (1 question)
-- Q9:
+- Q9: What are the most buyed products each month?
 
 ### 🔹 Type 5 (1 question)
-- Q10:
+- Q10: What is the average time required to upload products for sale on the homepage?
 
 ---
 
