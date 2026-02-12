@@ -76,21 +76,21 @@
 - Q1: Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
 ### 🔹 Type 2 (4 questions)
-- Q2: How long does it typically take users to find and open a listing after entering the app?
-- Q3: How would you describe the checkout experience? Do you consider it takes too many steps/clicks or you are comfortable with the experience?
-- Q4: Which filters or search tools are frequently used versus ignored?
-- Q5: Where do users abandon the process when posting an item for sale?
+- Q2: What are the best qualified vendors?
+- Q3: How many steps and how much time do users need to complete checkout?
+- Q4: What are the most viewed products of the week?
+- Q5: How many times do the user take finding the product they want to buy?
 
 ### 🔹 Type 3 (3 questions)
 - Q6: In what materials sections do the user spend more time in the App?
-- Q7: What's the time of transactions with predefined pickup locations faster/slower than those without?
+- Q7: Is the transaction completion time faster for listings with predefined pickup locations compared to those without?
 - Q8: What was the least used feature in the last month?
 
 ### 🔹 Type 4 (1 question)
-- Q9: What are the most buyed products each month?
+- Q9: What are the most bought products each month?
 
 ### 🔹 Type 5 (1 question)
-- Q10: What is the average time required to upload products for sale on the homepage?
+- Q10: What is the average time required for a seller to create and publish a listing?
 
 ---
 
