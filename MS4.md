@@ -73,7 +73,7 @@
 > A total of **10 business questions**, distributed as follows:
 
 ### 🔹 Type 1 (1 question)
-- Q1:
+- Q1: Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
 ### 🔹 Type 2 (4 questions)
 - Q2: How long does it typically take users to find and open a listing after entering the app?
