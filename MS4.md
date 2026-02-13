@@ -76,22 +76,53 @@
 ### 🔹 Type 1 (1 question)
 - Q1: Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
+Justification: It is Type 1 because it monitors the technical stability and performance of the backend (API) and frontend (crashes), focusing on bugs rather than user behavior.
+
 ### 🔹 Type 2 (4 questions)
 - Q2: What are the students with the best reputation?
+
+Justification: It is Type 2 because it identifies trustworthy peers to improve the safety and reliability of daily interactions between students.
+
 - Q3: How many steps and how much time do users need to complete checkout?
+
+Justification: It is Type 2 because it measures friction in the daily buying process, aiming to make the core interaction as fast and simple as possible.
+
 - Q4: What are the most viewed products of the week?
+
+Justification: It is Type 2 because it helps surface popular items to the user immediately, improving the daily browsing experience by making discovery more relevant.
+
 - Q5: How many times do the user take finding the product they want to buy?
+
+Justification: It is Type 2 because it evaluates the efficiency of the search and navigation tools to ensure students can find items with minimal effort.
 
 ### 🔹 Type 3 (3 questions)
 - Q6: In what materials sections do the user spend more time in the App?
+
+Justification: It is Type 3 because it helps the business decide which category features (e.g., Textbooks vs. Electronics) should be prioritized, expanded, or updated.
+
 - Q7: Is the transaction completion time faster for listings with predefined pickup locations compared to those without?
+
+Justification: It is Type 3 because it analyzes the effectiveness of a specific functionality (Predefined Pickup) to decide if that feature should be modified or made a standard.
+
 - Q8: What was the least used feature in the last month?
+
+Justification: It is Type 3 because it provides a direct signal for the potential removal or overhaul of a feature that is not providing value to the app.
 
 ### 🔹 Type 4 (1 question)
 - Q9: What are the most bought products each month?
 
+Justification: It is Type 4 because identifying high-volume sales trends allows the business to collaborate with third-party vendors or advertisers to generate profit from market insights.
+
 ### 🔹 Type 5 (1 question)
 - Q10: What is the average time required for a seller to create and publish a listing?
+I understand. You are identifying Question 10 as a Type 5 (Multipurpose/Hybrid) question.
+
+Here is the justification for Q10 using your specific "is type x because" format:
+
+🔹 Type 5 (1 question)
+Q10: What is the average time required for a seller to create and publish a listing?
+
+Justification: It is Type 5 because it answers more than one topic; it addresses Type 2 (Direct User Experience) by measuring the friction a seller faces in their daily interaction, while also addressing Type 3 (Features Analysis) by providing data on whether the "Create Listing" feature is efficient or needs a functional redesign to prevent user drop-off.
 
 ---
 
