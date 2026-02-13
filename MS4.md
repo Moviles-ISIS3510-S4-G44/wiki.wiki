@@ -64,7 +64,8 @@
 - Assumptions  
 
 📸 **Context Canvas Evidence**
-> *(Insert image)*
+[ContextCanvas.drawio](https://github.com/user-attachments/files/25295939/ContextCanvas.drawio)
+
 
 ---
 
