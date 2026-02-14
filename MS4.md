@@ -38,65 +38,26 @@ The solution centralizes buying and selling within the campus community, increas
 
 # 🔁 4. PAS – Problems, Alternatives & Solutions
 
-## PAS 1 – Fragmented Selling Channels
+# 🔁 4. PAS – Problems, Alternatives & Solutions
 
-**Problem:** Students use scattered and unreliable channels to buy/sell.
-
-**Alternatives:**
-- Improve WhatsApp group organization.
-- Use Facebook Marketplace.
-- Create a university-only digital marketplace.
-
-**Selected Solution:**
-Develop a verified university-only mobile marketplace app.
-
----
-
-## PAS 2 – Lack of Trust Between Students
-
-**Problem:** Buyers cannot verify seller credibility.
-
-**Alternatives:**
-- Manual verification through admin.
-- Public seller ratings.
-- SSO login + rating system.
-
-**Selected Solution:**
-University SSO authentication + peer rating mechanism.
-
----
-
-## PAS 3 – Difficulty Finding Correct Materials
-
-**Problem:** Students struggle to locate correct editions or relevant products.
-
-**Alternatives:**
-- Simple keyword search.
-- Course-based filters.
-- Category + edition + course-based filtering.
-
-**Selected Solution:**
-Advanced filtering by course, category, and edition.
-
----
-
-## PAS 4 – Slow Transaction Coordination
-
-**Problem:** Transactions take too long due to unclear pickup logistics.
-
-**Alternatives:**
-- In-app payments.
-- Messaging only.
-- Predefined pickup locations.
-
-**Selected Solution:**
-Messaging + optional predefined pickup locations.
-
----
+| # | Problem | Current Alternatives | Proposed Solution |
+| - | ------- | ------------------- | ----------------- |
+| 1 | Buying and selling is fragmented across informal channels (WhatsApp, Instagram, word-of-mouth). | Use scattered groups / Ask friends / Facebook Marketplace | Centralized university-only marketplace app |
+| 2 | Students cannot verify if sellers are trustworthy. | Personal judgment / Ask mutual contacts | University SSO authentication + reputation system |
+| 3 | Difficulty finding the correct edition or specific product. | Manual browsing / Basic keyword search | Advanced filtering by course, category, and edition |
+| 4 | Sellers have low visibility of their listings. | Post repeatedly in groups / Promote via stories | Searchable and categorized listing feed |
+| 5 | Students feel unsafe meeting unknown buyers/sellers. | Meet in public spaces / Bring a friend | Reputation system + predefined campus pickup locations |
+| 6 | Coordinating pickup logistics takes too long. | External chat apps / Phone calls | Integrated in-app messaging |
+| 7 | Listings remain active after items are sold. | Manual deletion by seller | Sold-status tagging + reporting mechanism |
+| 8 | Users need multiple search attempts to find desired products. | Scroll through listings / Refine search manually | Optimized search engine + sorting options |
+| 9 | Sellers abandon the listing process before publishing. | Long detailed forms / Minimal info listings | Simplified structured multi-step listing flow |
+| 10 | Platform engagement decreases after semester peak demand. | No retention strategy | Trending products + personalized recommendations |
+| 11 | Buyers cannot easily compare seller reliability. | Read individual comments | Numerical reputation score + review history |
+| 12 | System overload during semester start affects performance. | Static infrastructure | Scalable backend architecture + monitoring alerts |
 
 📸 **PAS Diagram Evidence**
-
 *(Insert PAS diagram image here)*
+
 
 ---
 
@@ -115,56 +76,73 @@ Messaging + optional predefined pickup locations.
 
 ---
 
-## 🔹 Type 1 (Technical Monitoring)
+## 🔹 Type 1 (1 question)
 
-**Q1:** Is there an abnormal increase in API error rates or app crashes when users upload listing photos?  
+- **Q1:** Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
-**Why Type 1:**  
-Monitors technical stability and backend performance issues.
-
----
-
-## 🔹 Type 2 (User Experience Optimization)
-
-**Q2:** What are the students with the best reputation?  
-→ Helps surface trusted sellers.
-
-**Q3:** How many steps and how much time do users need to complete checkout?  
-→ Measures friction in buying flow.
-
-**Q4:** What are the most viewed products of the week?  
-→ Improves product visibility and discovery.
-
-**Q5:** How many search attempts does a user make before finding a product?  
-→ Measures search efficiency.
+**Justification:**  
+It is Type 1 because it monitors the technical stability and performance of the backend (API) and frontend (crashes), focusing on identifying system failures rather than analyzing user behavior. It helps ensure platform reliability.
 
 ---
 
-## 🔹 Type 3 (Feature & Product Decisions)
+## 🔹 Type 2 (4 questions)
 
-**Q6:** In which material categories do users spend the most time in the app?  
-→ Helps prioritize feature improvements.
+- **Q2:** What are the students with the best reputation?
 
-**Q7:** Is transaction completion faster when predefined pickup locations are used?  
-→ Evaluates effectiveness of a feature.
+**Justification:**  
+It is Type 2 because it identifies trustworthy peers to improve the safety and reliability of daily interactions between students, directly impacting the user experience.
 
-**Q8:** What was the least used feature in the last month?  
-→ Identifies removal or redesign opportunities.
+- **Q3:** How many steps and how much time do users need to complete checkout?
+
+**Justification:**  
+It is Type 2 because it measures friction in the core buying process, aiming to optimize the daily interaction and make transactions faster and simpler.
+
+- **Q4:** What are the most viewed products of the week?
+
+**Justification:**  
+It is Type 2 because it helps surface popular items to users immediately, improving product discovery and engagement in everyday app usage.
+
+- **Q5:** How many search attempts does a user make before successfully finding the product they want?
+
+**Justification:**  
+It is Type 2 because it evaluates the efficiency of the search and navigation tools, ensuring students can locate products with minimal effort and reduced frustration.
 
 ---
 
-## 🔹 Type 4 (Business Growth & Strategy)
+## 🔹 Type 3 (3 questions)
 
-**Q9:** What are the most purchased product categories each month?  
-→ Enables strategic partnerships or monetization.
+- **Q6:** In what material categories do users spend the most time in the app?
+
+**Justification:**  
+It is Type 3 because it informs strategic product decisions by identifying which categories generate more engagement, allowing prioritization of features and improvements.
+
+- **Q7:** Is the transaction completion time faster for listings with predefined pickup locations compared to those without?
+
+**Justification:**  
+It is Type 3 because it analyzes the effectiveness of a specific feature (predefined pickup locations) and provides insight into whether it should be enhanced, standardized, or redesigned.
+
+- **Q8:** What was the least used feature in the last month?
+
+**Justification:**  
+It is Type 3 because it signals potential removal, redesign, or repositioning of features that are not delivering value to users.
 
 ---
 
-## 🔹 Type 5 (Cross-Impact Question)
+## 🔹 Type 4 (1 question)
 
-**Q10:** What is the average time required for a seller to create and publish a listing?  
+- **Q9:** What are the most bought product categories each month?
 
-→ Impacts UX (Type 2) and Feature efficiency (Type 3).
+**Justification:**  
+It is Type 4 because identifying high-demand categories enables long-term strategic decisions such as partnerships, monetization opportunities, or targeted promotions.
+
+---
+
+## 🔹 Type 5 (1 question)
+
+- **Q10:** What is the average time required for a seller to create and publish a listing?
+
+**Justification:**  
+It is Type 5 because it intersects multiple analytical dimensions. It addresses Type 2 by measuring friction in the seller’s daily experience, and Type 3 by evaluating the efficiency and design quality of the listing creation feature to prevent abandonment and improve engagement.
 
 ---
 
