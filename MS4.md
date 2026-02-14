@@ -115,12 +115,7 @@ Justification: It is Type 4 because identifying high-volume sales trends allows 
 
 ### 🔹 Type 5 (1 question)
 - Q10: What is the average time required for a seller to create and publish a listing?
-I understand. You are identifying Question 10 as a Type 5 (Multipurpose/Hybrid) question.
 
-Here is the justification for Q10 using your specific "is type x because" format:
-
-🔹 Type 5 (1 question)
-Q10: What is the average time required for a seller to create and publish a listing?
 
 Justification: It is Type 5 because it answers more than one topic; it addresses Type 2 (Direct User Experience) by measuring the friction a seller faces in their daily interaction, while also addressing Type 3 (Features Analysis) by providing data on whether the "Create Listing" feature is efficient or needs a functional redesign to prevent user drop-off.
 
