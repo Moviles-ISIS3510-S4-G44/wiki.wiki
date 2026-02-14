@@ -33,8 +33,9 @@ The solution centralizes buying and selling within the campus community, increas
 # 🧍 3. Personas (New analytics persona)
 
 ## 👤 3.1 Andrés Molina
-
 [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing)
+
+
 ---
 
 # 🔁 4. PAS – Problems, Alternatives & Solutions
