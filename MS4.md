@@ -3,9 +3,7 @@
 ---
 
 ## 🤖 Use of AI Support
-
-> *(Optional but recommended – same style as MS3)*  
-> Brief explanation of how AI tools were used to support formatting, clarity, and structure, while all decisions and ideas were defined by the team.
+To improve clarity, structure, and visual presentation of the content, we used AI tools as support during the writing process. The AI helped format sections in Markdown, organize ideas more clearly, and enhance the overall readability of the wiki, while all core ideas and decisions were defined by the team.
 
 ---
 
