@@ -8,13 +8,13 @@ To improve clarity, structure, and visual presentation of the content, we used A
 
 ---
 
-# 🧠 1. Problem Description (MUST)
+# 🧠 1. Problem Description 
 
 Buying and selling products within the university campus is fragmented, informal, and unreliable. Students lack a centralized and trusted platform exclusively for the campus community. As a result, transactions are often conducted through scattered channels (WhatsApp groups, Instagram, informal networks), creating limited visibility, low trust, inefficiencies in search, and safety concerns.
 
 ---
 
-# 💡 2. Solution Description (MUST)
+# 💡 2. Solution Description
 
 The **University Marketplace** is a mobile application designed exclusively for verified university students. It enables students to list products or services, browse available items by category or course, and directly contact other users.  
 
