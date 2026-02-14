@@ -178,24 +178,3 @@ The VD Map connects each business question with:
 
   [Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
 
----
-
-# ✅ 8. Current Status & Next Steps
-
-## Defined in MS4
-- Problem & Solution statements
-- Personas (including analytics persona)
-- PAS structure
-- Context Canvas
-- 10 Business Questions
-- VD Map
-
-## Next Steps (MS5)
-- Validate personas with real students
-- Define metrics tracking events
-- Prototype UI flows
-- Define backend endpoints
-- Conduct usability testing
-- Refine feature prioritization based on data
-
----
