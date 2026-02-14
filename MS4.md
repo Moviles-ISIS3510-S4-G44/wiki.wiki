@@ -34,58 +34,6 @@ The solution centralizes buying and selling within the campus community, increas
 
 ## 👤 3.1 Main User Persona – Budget-Conscious Student Buyer
 
-**Name:** Laura Gómez  
-**Age:** 20  
-**Program:** Industrial Engineering  
-**Year:** 3rd semester  
-
-### Goals
-- Find affordable course materials.
-- Locate the correct edition quickly.
-- Buy safely from trusted students.
-- Minimize time spent searching.
-
-### Frustrations
-- New books are expensive.
-- Hard to verify if sellers are trustworthy.
-- Difficult to find specific editions.
-- Time wasted navigating different informal groups.
-
-### Behaviors
-- Uses mobile apps daily.
-- Prefers quick search and filtering.
-- Values peer reviews before buying.
-- Often searches at semester start.
-
----
-
-## 📊 3.2 Analytics Persona – Product & Growth Analyst
-
-**Name:** Daniel Martínez  
-**Age:** 26  
-**Role:** Product Analyst  
-**Objective:** Optimize marketplace performance and growth.
-
-### Responsibilities
-- Monitor user engagement and feature adoption.
-- Analyze friction points in listing and checkout flows.
-- Identify high-demand categories.
-- Detect technical stability issues.
-
-### Key Metrics
-- Conversion rate (view → purchase)
-- Average time to publish listing
-- Search success rate
-- Monthly active users
-- Crash rate & API errors
-- Reputation distribution
-
-### Decisions He Supports
-- Feature redesign or removal
-- Prioritization of product improvements
-- Scaling infrastructure at semester start
-- Monetization opportunities
-
 ---
 
 # 🔁 4. PAS – Problems, Alternatives & Solutions
@@ -154,47 +102,12 @@ Messaging + optional predefined pickup locations.
 
 # 🌍 5. Context Canvas
 
-## Users
-- Student Buyers
-- Student Sellers
-- Product & Analytics Team
-
-## Environment
-- High activity at semester start
-- Mobile-first usage
-- Campus Wi-Fi usage
-- Time-sensitive purchases
-
-## Constraints
-- Must work on iOS and Android
-- Must integrate university authentication
-- Must handle peak semester loads
-- Limited student time
-- Privacy and data protection requirements
-
-## Opportunities
-- Centralized trusted marketplace
-- High recurring semester demand
-- Data-driven feature optimization
-- Potential future monetization
-
-## Risks
-- Low adoption
-- Fake or inactive listings
-- Technical failures during peak
-- Privacy breaches
-
-## Assumptions
-- Students prefer verified-only environments
-- Search efficiency impacts retention
-- Reputation systems increase trust
-- Semester cycles influence demand spikes
 
 ---
 
 📸 **Context Canvas Evidence**
 
-*(Insert Context Canvas image here)*
+  [Click to see the Context Canvas](https://drive.google.com/file/d/1y4Mporib-G52cwmSZ7ZQga0knJqWwBmp/view?usp=drive_link)
 
 ---
 
@@ -263,9 +176,7 @@ The VD Map connects each business question with:
 - Data source (Users Data, Products Data, Logs & Crashes, Reviews Data)
 - Visualization type (bar chart, numeric alert, rating, etc.)
 
-📸 **VD Map Evidence**
-
-*(Insert your VD Map image here)*
+  [Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
 
 ---
 
