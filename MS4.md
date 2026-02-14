@@ -38,8 +38,6 @@ The solution centralizes buying and selling within the campus community, increas
 
 # 🔁 4. PAS – Problems, Alternatives & Solutions
 
-# 🔁 4. PAS – Problems, Alternatives & Solutions
-
 | # | Problem | Current Alternatives | Proposed Solution |
 | - | ------- | ------------------- | ----------------- |
 | 1 | Buying and selling is fragmented across informal channels (WhatsApp, Instagram, word-of-mouth). | Use scattered groups / Ask friends / Facebook Marketplace | Centralized university-only marketplace app |
@@ -55,8 +53,6 @@ The solution centralizes buying and selling within the campus community, increas
 | 11 | Buyers cannot easily compare seller reliability. | Read individual comments | Numerical reputation score + review history |
 | 12 | System overload during semester start affects performance. | Static infrastructure | Scalable backend architecture + monitoring alerts |
 
-📸 **PAS Diagram Evidence**
-*(Insert PAS diagram image here)*
 
 
 ---
