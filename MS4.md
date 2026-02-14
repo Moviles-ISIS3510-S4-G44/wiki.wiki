@@ -3,141 +3,288 @@
 ---
 
 ## 🤖 Use of AI Support
-To improve clarity, structure, and visual presentation of the content, we used AI tools as support during the writing process. The AI helped format sections in Markdown, organize ideas more clearly, and enhance the overall readability of the wiki, while all core ideas and decisions were defined by the team.
+
+To improve clarity, structure, and visual presentation of the content, we used AI tools as support during the writing process. The AI helped format sections in Markdown, organize ideas more clearly, and enhance overall readability. All core ideas, decisions, and definitions were created and validated by the team.
 
 ---
 
-## 🧠 1. Problem Description (MUST)
+# 🧠 1. Problem Description (MUST)
 
-> Short and clear description of the **selected problem**.  
-> This section must be placed at the **beginning of the page**.
-
----
-
-## 💡 2. Solution Description (MUST)
-
-> Short and clear description of the **proposed solution** addressing the selected problem.  
-> This section must be placed at the **beginning of the page**.
+Buying and selling products within the university campus is fragmented, informal, and unreliable. Students lack a centralized and trusted platform exclusively for the campus community. As a result, transactions are often conducted through scattered channels (WhatsApp groups, Instagram, informal networks), creating limited visibility, low trust, inefficiencies in search, and safety concerns.
 
 ---
 
-## 🧍 3. Personas
+# 💡 2. Solution Description (MUST)
 
-### 👤 3.1 Main User Persona
-> Persona previously defined (refined if needed).
+The **University Marketplace** is a mobile application designed exclusively for verified university students. It enables students to list products or services, browse available items by category or course, and directly contact other users.  
 
-### 📊 3.2 Analytics Persona (NEW)
-> Analytics-focused persona following **Chapter 3 of the book** guidelines.
+Key features include:
+- Verified university login (SSO integration)
+- Product listings with category filters
+- Search and sorting mechanisms
+- Seller profiles and reputation system
+- Messaging between buyers and sellers
+- Optional predefined pickup locations
+
+The solution centralizes buying and selling within the campus community, increasing visibility, trust, and efficiency.
 
 ---
 
-## 🔁 4. PAS – Problems, Alternatives & Solutions
+# 🧍 3. Personas
 
-> PAS diagram(s) following course guidelines.
+## 👤 3.1 Main User Persona – Budget-Conscious Student Buyer
 
-- Problem 1  
-  - Alternatives  
-  - Selected Solution  
+**Name:** Laura Gómez  
+**Age:** 20  
+**Program:** Industrial Engineering  
+**Year:** 3rd semester  
 
-- Problem 2  
-  - Alternatives  
-  - Selected Solution  
+### Goals
+- Find affordable course materials.
+- Locate the correct edition quickly.
+- Buy safely from trusted students.
+- Minimize time spent searching.
 
-*(Include at least the required number of PAS according to team size)*
+### Frustrations
+- New books are expensive.
+- Hard to verify if sellers are trustworthy.
+- Difficult to find specific editions.
+- Time wasted navigating different informal groups.
+
+### Behaviors
+- Uses mobile apps daily.
+- Prefers quick search and filtering.
+- Values peer reviews before buying.
+- Often searches at semester start.
+
+---
+
+## 📊 3.2 Analytics Persona – Product & Growth Analyst
+
+**Name:** Daniel Martínez  
+**Age:** 26  
+**Role:** Product Analyst  
+**Objective:** Optimize marketplace performance and growth.
+
+### Responsibilities
+- Monitor user engagement and feature adoption.
+- Analyze friction points in listing and checkout flows.
+- Identify high-demand categories.
+- Detect technical stability issues.
+
+### Key Metrics
+- Conversion rate (view → purchase)
+- Average time to publish listing
+- Search success rate
+- Monthly active users
+- Crash rate & API errors
+- Reputation distribution
+
+### Decisions He Supports
+- Feature redesign or removal
+- Prioritization of product improvements
+- Scaling infrastructure at semester start
+- Monetization opportunities
+
+---
+
+# 🔁 4. PAS – Problems, Alternatives & Solutions
+
+## PAS 1 – Fragmented Selling Channels
+
+**Problem:** Students use scattered and unreliable channels to buy/sell.
+
+**Alternatives:**
+- Improve WhatsApp group organization.
+- Use Facebook Marketplace.
+- Create a university-only digital marketplace.
+
+**Selected Solution:**
+Develop a verified university-only mobile marketplace app.
+
+---
+
+## PAS 2 – Lack of Trust Between Students
+
+**Problem:** Buyers cannot verify seller credibility.
+
+**Alternatives:**
+- Manual verification through admin.
+- Public seller ratings.
+- SSO login + rating system.
+
+**Selected Solution:**
+University SSO authentication + peer rating mechanism.
+
+---
+
+## PAS 3 – Difficulty Finding Correct Materials
+
+**Problem:** Students struggle to locate correct editions or relevant products.
+
+**Alternatives:**
+- Simple keyword search.
+- Course-based filters.
+- Category + edition + course-based filtering.
+
+**Selected Solution:**
+Advanced filtering by course, category, and edition.
+
+---
+
+## PAS 4 – Slow Transaction Coordination
+
+**Problem:** Transactions take too long due to unclear pickup logistics.
+
+**Alternatives:**
+- In-app payments.
+- Messaging only.
+- Predefined pickup locations.
+
+**Selected Solution:**
+Messaging + optional predefined pickup locations.
+
+---
 
 📸 **PAS Diagram Evidence**
-> *(Insert image or diagram)*
+
+*(Insert PAS diagram image here)*
 
 ---
 
-## 🌍 5. Context Canvas
+# 🌍 5. Context Canvas
 
-> Context Canvas for the selected problem, following the structure seen in class/slides/book.
+## Users
+- Student Buyers
+- Student Sellers
+- Product & Analytics Team
 
-- Users  
-- Environment  
-- Constraints  
-- Opportunities  
-- Risks  
-- Assumptions  
+## Environment
+- High activity at semester start
+- Mobile-first usage
+- Campus Wi-Fi usage
+- Time-sensitive purchases
+
+## Constraints
+- Must work on iOS and Android
+- Must integrate university authentication
+- Must handle peak semester loads
+- Limited student time
+- Privacy and data protection requirements
+
+## Opportunities
+- Centralized trusted marketplace
+- High recurring semester demand
+- Data-driven feature optimization
+- Potential future monetization
+
+## Risks
+- Low adoption
+- Fake or inactive listings
+- Technical failures during peak
+- Privacy breaches
+
+## Assumptions
+- Students prefer verified-only environments
+- Search efficiency impacts retention
+- Reputation systems increase trust
+- Semester cycles influence demand spikes
+
+---
 
 📸 **Context Canvas Evidence**
-[ContextCanvas.drawio](https://github.com/user-attachments/files/25295939/ContextCanvas.drawio)
 
-
----
-
-## ❓ 6. Business Questions
-
-> A total of **10 business questions**, distributed as follows:
-
-### 🔹 Type 1 (1 question)
-- Q1: Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
-
-Justification: It is Type 1 because it monitors the technical stability and performance of the backend (API) and frontend (crashes), focusing on bugs rather than user behavior.
-
-### 🔹 Type 2 (4 questions)
-- Q2: What are the students with the best reputation?
-
-Justification: It is Type 2 because it identifies trustworthy peers to improve the safety and reliability of daily interactions between students.
-
-- Q3: How many steps and how much time do users need to complete checkout?
-
-Justification: It is Type 2 because it measures friction in the daily buying process, aiming to make the core interaction as fast and simple as possible.
-
-- Q4: What are the most viewed products of the week?
-
-Justification: It is Type 2 because it helps surface popular items to the user immediately, improving the daily browsing experience by making discovery more relevant.
-
-- Q5: How many times do the user take finding the product they want to buy?
-
-Justification: It is Type 2 because it evaluates the efficiency of the search and navigation tools to ensure students can find items with minimal effort.
-
-### 🔹 Type 3 (3 questions)
-- Q6: In what materials sections do the user spend more time in the App?
-
-Justification: It is Type 3 because it helps the business decide which category features (e.g., Textbooks vs. Electronics) should be prioritized, expanded, or updated.
-
-- Q7: Is the transaction completion time faster for listings with predefined pickup locations compared to those without?
-
-Justification: It is Type 3 because it analyzes the effectiveness of a specific functionality (Predefined Pickup) to decide if that feature should be modified or made a standard.
-
-- Q8: What was the least used feature in the last month?
-
-Justification: It is Type 3 because it provides a direct signal for the potential removal or overhaul of a feature that is not providing value to the app.
-
-### 🔹 Type 4 (1 question)
-- Q9: What are the most bought products each month?
-
-Justification: It is Type 4 because identifying high-volume sales trends allows the business to collaborate with third-party vendors or advertisers to generate profit from market insights.
-
-### 🔹 Type 5 (1 question)
-- Q10: What is the average time required for a seller to create and publish a listing?
-
-
-Justification: It is Type 5 because it answers more than one topic; it addresses Type 2 (Direct User Experience) by measuring the friction a seller faces in their daily interaction, while also addressing Type 3 (Features Analysis) by providing data on whether the "Create Listing" feature is efficient or needs a functional redesign to prevent user drop-off.
+*(Insert Context Canvas image here)*
 
 ---
 
-## 📊 7. VD Map (Value–Data Map)
+# ❓ 6. Business Questions
 
-> VD Map connecting **all 10 business questions** with:
+---
+
+## 🔹 Type 1 (Technical Monitoring)
+
+**Q1:** Is there an abnormal increase in API error rates or app crashes when users upload listing photos?  
+
+**Why Type 1:**  
+Monitors technical stability and backend performance issues.
+
+---
+
+## 🔹 Type 2 (User Experience Optimization)
+
+**Q2:** What are the students with the best reputation?  
+→ Helps surface trusted sellers.
+
+**Q3:** How many steps and how much time do users need to complete checkout?  
+→ Measures friction in buying flow.
+
+**Q4:** What are the most viewed products of the week?  
+→ Improves product visibility and discovery.
+
+**Q5:** How many search attempts does a user make before finding a product?  
+→ Measures search efficiency.
+
+---
+
+## 🔹 Type 3 (Feature & Product Decisions)
+
+**Q6:** In which material categories do users spend the most time in the app?  
+→ Helps prioritize feature improvements.
+
+**Q7:** Is transaction completion faster when predefined pickup locations are used?  
+→ Evaluates effectiveness of a feature.
+
+**Q8:** What was the least used feature in the last month?  
+→ Identifies removal or redesign opportunities.
+
+---
+
+## 🔹 Type 4 (Business Growth & Strategy)
+
+**Q9:** What are the most purchased product categories each month?  
+→ Enables strategic partnerships or monetization.
+
+---
+
+## 🔹 Type 5 (Cross-Impact Question)
+
+**Q10:** What is the average time required for a seller to create and publish a listing?  
+
+→ Impacts UX (Type 2) and Feature efficiency (Type 3).
+
+---
+
+# 📊 7. VD Map (Value–Data Map)
+
+The VD Map connects each business question with:
+
 - Required data
-- Data sources
-- How the solution or public data can provide them
+- Data source (Users Data, Products Data, Logs & Crashes, Reviews Data)
+- Visualization type (bar chart, numeric alert, rating, etc.)
 
 📸 **VD Map Evidence**
 
+*(Insert your VD Map image here)*
 
-
-![map](https://github.com/user-attachments/assets/4e968ad4-faf8-43da-99c9-dba4d1d3a1a1)
 ---
 
+# ✅ 8. Current Status & Next Steps
 
-## ✅ 8. Current Status & Next Steps
+## Defined in MS4
+- Problem & Solution statements
+- Personas (including analytics persona)
+- PAS structure
+- Context Canvas
+- 10 Business Questions
+- VD Map
 
-> Brief summary of:
-- What has been defined in MS4  
-- What will be validated or developed in the next Micro Sprint
+## Next Steps (MS5)
+- Validate personas with real students
+- Define metrics tracking events
+- Prototype UI flows
+- Define backend endpoints
+- Conduct usability testing
+- Refine feature prioritization based on data
 
 ---
