@@ -9,7 +9,7 @@
 * Maria Camila Martinez.
 # Deliverables>
 ## Sprint 1:
-* [Sprint 1 Report](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS2)
+* [Sprint 1– Solution context and design](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/Sprint-1%E2%80%93-Solution-context-and-design)
 * [MS2](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS2)
 * [MS3](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS3)
 * [MS4](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS4)
