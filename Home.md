@@ -1,9 +1,12 @@
 # Members
 ## Jetpack Compose
-* Isaac David - 202014146 - i.bermudezl
+* Isaac David Bermudez.
+* Santiago Tenjo.
+* Diego Rodriguez.
 ## Flutter
-* Yesid Piñeros - 202013148 - y.pineros
-- XXX
+* Yesid Piñeros.
+* Louise Fussien.
+* Maria Camila Martinez.
 # Deliverable
 * [MS2](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS2)
 * [MS3](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS3)
