@@ -93,19 +93,20 @@ For the university:
 # 🔁 5. PAS – Problems, Alternatives and Solutions (YX PAS)
 
 | # | Problem | Current Alternatives | Proposed Solution |
-|---|--------|--------------------|------------------|
-| 1 | Fragmented buying channels | WhatsApp, Instagram | Centralized marketplace |
-| 2 | Lack of trust | Ask friends | SSO authentication |
-| 3 | Hard to find products | Manual search | Filters |
-| 4 | Low visibility | Posting repeatedly | Listing feed |
-| 5 | Safety concerns | Public meetings | Verified users |
-| 6 | Pickup coordination difficulty | External chat | In-app messaging |
-| 7 | Sold products remain listed | Manual deletion | Sold status |
-| 8 | Multiple search attempts | Scrolling | Optimized search |
-| 9 | Sellers abandon listings | Long forms | Simplified flow |
-| 10 | Low engagement | None | Recommendations |
-| 11 | Hard to compare sellers | Comments | Reputation score |
-| 12 | Performance overload | Static backend | Scalable backend |
+| - | ------- | ------------------- | ----------------- |
+| 1 | Buying and selling is fragmented across informal channels (WhatsApp, Instagram, word-of-mouth). | Use scattered groups / Ask friends / Facebook Marketplace | Centralized university-only marketplace app |
+| 2 | Students cannot verify if sellers are trustworthy. | Personal judgment / Ask mutual contacts | University SSO authentication + reputation system |
+| 3 | Difficulty finding the correct edition or specific product. | Manual browsing / Basic keyword search | Advanced filtering by course, category, and edition |
+| 4 | Sellers have low visibility of their listings. | Post repeatedly in groups / Promote via stories | Searchable and categorized listing feed |
+| 5 | Students feel unsafe meeting unknown buyers/sellers. | Meet in public spaces / Bring a friend | Reputation system + predefined campus pickup locations |
+| 6 | Coordinating pickup logistics takes too long. | External chat apps / Phone calls | Integrated in-app messaging |
+| 7 | Listings remain active after items are sold. | Manual deletion by seller | Sold-status tagging + reporting mechanism |
+| 8 | Users need multiple search attempts to find desired products. | Scroll through listings / Refine search manually | Optimized search engine + sorting options |
+| 9 | Sellers abandon the listing process before publishing. | Long detailed forms / Minimal info listings | Simplified structured multi-step listing flow |
+| 10 | Platform engagement decreases after semester peak demand. | No retention strategy | Trending products + personalized recommendations |
+| 11 | Buyers cannot easily compare seller reliability. | Read individual comments | Numerical reputation score + review history |
+| 12 | System overload during semester start affects performance. | Static infrastructure | Scalable backend architecture + monitoring alerts |
+
 
 ---
 
