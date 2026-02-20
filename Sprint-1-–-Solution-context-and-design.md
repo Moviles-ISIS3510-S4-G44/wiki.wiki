@@ -160,12 +160,19 @@ The following empathy maps were defined:
 
 ---
 
-## 🔹 Type 1 (1 question)
+## 🔹 Type 1 (2 questions)
 
 - **Q1:** Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
 
 **Justification:**  
 It is Type 1 because it monitors the technical stability and performance of the backend (API) and frontend (crashes), focusing on identifying system failures rather than analyzing user behavior. It helps ensure platform reliability.
+
+---
+
+- **Q12:** Is there an abnormal increase in authentication failures during university SSO login?
+
+**Justification:**  
+It is Type 1 because it monitors system reliability and technical health related to authentication services. It helps detect infrastructure issues, integration failures, or security problems affecting user access.
 
 ---
 
@@ -213,7 +220,7 @@ It is Type 3 because it signals potential removal, redesign, or repositioning of
 - **Q9:** What proportion of users use role-switching (buyer ↔ seller) within a semester?
 
 **Justification:**
-This is Type 3 because it evaluates the relevance of a core product functionality: the dual-role interaction model. The answer informs product decisions about whether features supporting role switching, should be maintained, expanded, simplified, or redesigned. The data can directly influence feature implementation and evolution.
+This is Type 3 because it evaluates the relevance of a core product functionality: the dual-role interaction model. The answer informs product decisions about whether features supporting role switching should be maintained, expanded, simplified, or redesigned.
 
 ---
 
@@ -227,15 +234,23 @@ It is Type 4 because identifying high-demand categories enables long-term strate
 - **Q11:** Which academic departments generate the highest material reuse volume?
 
 **Justification:**  
-This is Type 4 because it produces strategic knowledge derived from aggregated user activity that can support external opportunities such as institutional partnerships, targeted outreach, or service positioning. 
+This is Type 4 because it produces strategic knowledge derived from aggregated user activity that can support external opportunities such as institutional partnerships, targeted outreach, or service positioning.
 
 ---
 
-## 🔹 Type 5 (1 question)
+## 🔹 Type 5 (2 questions)
 
-- **Q10:** What is the average time required for a seller to create and publish a listing?
+- **Q13:** What is the average time required for a seller to create and publish a listing?
+
+**Justification:**  
+It is Type 5 because it evaluates internal operational efficiency of the platform workflow. It helps identify process bottlenecks and optimize system performance and usability.
 
 ---
+
+- **Q14:** What percentage of listing creation attempts fail due to system errors?
+
+**Justification:**  
+It is Type 5 because it monitors internal process execution quality and system reliability, helping detect operational inefficiencies and technical problems in the listing creation pipeline.
 
 # 7. VD Map
 The VD Map connects each business question with:
