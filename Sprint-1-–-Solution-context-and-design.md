@@ -235,41 +235,6 @@ This is Type 4 because it produces strategic knowledge derived from aggregated u
 
 - **Q10:** What is the average time required for a seller to create and publish a listing?
 
-**Justification:**  
-It is Type 5 because it intersects multiple analytical dimensions. It addresses Type 2 by measuring friction in the seller’s daily experience, and Type 3 by evaluating the efficiency and design quality of the listing creation feature to prevent abandonment and improve engagement.
-
-
-Provide 14 business questions:
-
-### Type 1 Questions
-
-- Question 1  
-- Question 2  
-
-### Type 2 Questions
-
-- Question 3  
-- Question 4  
-- Question 5  
-- Question 6  
-
-### Type 3 Questions
-
-- Question 7  
-- Question 8  
-- Question 9  
-- Question 10  
-
-### Type 4 Questions
-
-- Question 11  
-- Question 12  
-
-### Type 5 Questions
-
-- Question 13  
-- Question 14  
-
 ---
 
 # 7. VD Map
