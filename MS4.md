@@ -107,7 +107,7 @@ It is Type 2 because it evaluates the efficiency of the search and navigation to
 
 ---
 
-## 🔹 Type 3 (3 questions)
+## 🔹 Type 3 (4 questions)
 
 - **Q6:** In what material categories do users spend the most time in the app?
 
@@ -124,20 +124,30 @@ It is Type 3 because it analyzes the effectiveness of a specific feature (predef
 **Justification:**  
 It is Type 3 because it signals potential removal, redesign, or repositioning of features that are not delivering value to users.
 
+- **Q9:** What proportion of users use role-switching (buyer ↔ seller) within a semester?
+
+**Justification:**
+This is Type 3 because it evaluates the relevance of a core product functionality: the dual-role interaction model. The answer informs product decisions about whether features supporting role switching, should be maintained, expanded, simplified, or redesigned. The data can directly influence feature implementation and evolution.
+
 ---
 
-## 🔹 Type 4 (1 question)
+## 🔹 Type 4 (2 questions)
 
-- **Q9:** What are the most bought product categories each month?
+- **Q10:** What are the most bought product categories each month?
 
 **Justification:**  
 It is Type 4 because identifying high-demand categories enables long-term strategic decisions such as partnerships, monetization opportunities, or targeted promotions.
+
+- **Q11:** Which academic departments generate the highest material reuse volume?
+
+**Justification:**  
+This is Type 4 because it produces strategic knowledge derived from aggregated user activity that can support external opportunities such as institutional partnerships, targeted outreach, or service positioning. 
 
 ---
 
 ## 🔹 Type 5 (1 question)
 
-- **Q10:** What is the average time required for a seller to create and publish a listing?
+- **Q12:** What is the average time required for a seller to create and publish a listing?
 
 **Justification:**  
 It is Type 5 because it intersects multiple analytical dimensions. It addresses Type 2 by measuring friction in the seller’s daily experience, and Type 3 by evaluating the efficiency and design quality of the listing creation feature to prevent abandonment and improve engagement.
