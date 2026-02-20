@@ -164,3 +164,31 @@ The VD Map connects each business question with:
 
   [Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
 
+---
+
+# [EXTRA] Requested for Professor Mario Linares – Final UI Design
+
+📱 **Final UI Prototype (Corrected with peer feedback)**
+
+[Click to see the final prototype](PUT_YOUR_PROTOTYPE_LINK_HERE)
+
+The final UI design was improved based on feedback received during the Friday class session. The goal was to enhance usability, visual clarity, and communication between buyers and sellers.
+
+---
+
+## Feedback Received and Applied
+
+The following feedback was collected and used to refine the prototype:
+
+- **Add chat functionality to communicate with the seller**  
+  → A direct in-app messaging interface was added to allow buyers and sellers to communicate safely and efficiently.
+
+- **Improve separation and contrast between listed items**  
+  → Visual cards were redesigned with clearer borders, spacing, and shadows to better distinguish each product.
+
+- **Product prices were difficult to see; increase contrast**  
+  → Price labels were redesigned using higher contrast colors, larger font size, and stronger visual hierarchy to improve readability.
+
+---
+
+These changes improved the overall usability, accessibility, and user experience of the University Marketplace prototype.
