@@ -102,24 +102,28 @@ The University Marketplace provides value for three main stakeholders:
 
 | # | Problem | Current Alternatives | Proposed Solution |
 | - | ------- | ------------------- | ----------------- |
-| 1 | Buying and selling is fragmented across informal channels | WhatsApp groups / Instagram / Word-of-mouth | Centralized university marketplace |
-| 2 | Students cannot verify seller trustworthiness | Personal judgment / Mutual contacts | SSO authentication + reputation |
-| 3 | Difficulty finding specific product editions | Manual browsing | Advanced filtering |
-| 4 | Sellers have low listing visibility | Reposting repeatedly | Categorized listing feed |
-| 5 | Students feel unsafe meeting unknown users | Meet in public / Bring friends | Reputation + campus pickup locations |
-| 6 | Pickup coordination is inefficient | External messaging apps | Integrated messaging |
-| 7 | Listings remain active after sale | Manual deletion | Sold-status tagging |
-| 8 | Multiple search attempts required | Scrolling endlessly | Optimized search |
-| 9 | Sellers abandon listing process | Long forms | Simplified listing flow |
-| 10 | Platform engagement drops after semester peak | No retention tools | Recommendations |
-| 11 | Difficult to compare seller reliability | Reading individual reviews | Reputation score |
-| 12 | System overload during semester start | Static infrastructure | Scalable backend |
+| 1 | Buying and selling is fragmented across informal channels (WhatsApp, Instagram, word-of-mouth). | Use scattered groups / Ask friends / Facebook Marketplace | Centralized university-only marketplace app |
+| 2 | Students cannot verify if sellers are trustworthy. | Personal judgment / Ask mutual contacts | University SSO authentication + reputation system |
+| 3 | Difficulty finding the correct edition or specific product. | Manual browsing / Basic keyword search | Advanced filtering by course, category, and edition |
+| 4 | Sellers have low visibility of their listings. | Post repeatedly in groups / Promote via stories | Searchable and categorized listing feed |
+| 5 | Students feel unsafe meeting unknown buyers/sellers. | Meet in public spaces / Bring a friend | Reputation system + predefined campus pickup locations |
+| 6 | Coordinating pickup logistics takes too long. | External chat apps / Phone calls | Integrated in-app messaging |
+| 7 | Listings remain active after items are sold. | Manual deletion by seller | Sold-status tagging + reporting mechanism |
+| 8 | Users need multiple search attempts to find desired products. | Scroll through listings / Refine search manually | Optimized search engine + sorting options |
+| 9 | Sellers abandon the listing process before publishing. | Long detailed forms / Minimal info listings | Simplified structured multi-step listing flow |
+| 10 | Platform engagement decreases after semester peak demand. | No retention strategy | Trending products + personalized recommendations |
+| 11 | Buyers cannot easily compare seller reliability. | Read individual comments | Numerical reputation score + review history |
+| 12 | System overload during semester start affects performance. | Static infrastructure | Scalable backend architecture + monitoring alerts |
+
 
 ---
 
-# 3. Context Canvas
+# 3. 🌍 Context Canvas
 
-📸 Insert Context Canvas Image Here
+📸 **Context Canvas Evidence**
+
+  [Click to see the Context Canvas](https://drive.google.com/file/d/1y4Mporib-G52cwmSZ7ZQga0knJqWwBmp/view?usp=drive_link)
+
 
 ---
 
@@ -129,12 +133,11 @@ The University Marketplace provides value for three main stakeholders:
 
 The solution includes:
 
-- Prospective Persona 1 – Buyer Student  
-- Prospective Persona 2 – Seller Student  
-- Prospective Persona 3 – Frequent Marketplace User  
-- Analytics Persona – Product Manager / Admin  
+- Prospective Persona 1 –  Luisa Suarez [Click to see the persona diagram](https://drive.google.com/file/d/1bc7mNpU7XnNwjnTN9fED3SgKDcsF52uB/view?usp=sharing) 
+- Prospective Persona 2 – .. 
+- Prospective Persona 3 – ... 
+- Analytics Persona – Andrés Molina [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
 
-📸 Insert Persona Templates Here
 
 ---
 
@@ -142,23 +145,88 @@ The solution includes:
 
 The following empathy maps were defined:
 
-- Empathy Map – Buyer Student  
-- Empathy Map – Seller Student  
-- Empathy Map – Active Marketplace User  
-- Empathy Map – Analytics Persona  
-
-Each empathy map includes:
-
-- Thinks  
-- Sees  
-- Feels  
-- Does  
-
-📸 Insert Empathy Maps Here
+- Empathy Map – Budget-Conscious Student Buyer 
+ [Click to see the empathy map](https://drive.google.com/file/d/1r3g2eX01Zlk6Bko7sZRik0GuG1mNDQDq/view?usp=sharing)
+- Student Seller with Unused Materials
+[Click to see the empathy map](https://drive.google.com/file/d/114MWTndaFkYn0Pft_t13Xztth5XTwkfp/view?usp=sharing) 
+- Empathy Map – ..  
+- Empathy Map – .. 
+ 
 
 ---
 
-# 6. Business Questions
+# ❓ 6. Business Questions
+
+---
+
+## 🔹 Type 1 (1 question)
+
+- **Q1:** Is there an abnormal increase in API error rates or app crashes when users upload listing photos?
+
+**Justification:**  
+It is Type 1 because it monitors the technical stability and performance of the backend (API) and frontend (crashes), focusing on identifying system failures rather than analyzing user behavior. It helps ensure platform reliability.
+
+---
+
+## 🔹 Type 2 (4 questions)
+
+- **Q2:** What are the students with the best reputation?
+
+**Justification:**  
+It is Type 2 because it identifies trustworthy peers to improve the safety and reliability of daily interactions between students, directly impacting the user experience.
+
+- **Q3:** How many steps and how much time do users need to complete checkout?
+
+**Justification:**  
+It is Type 2 because it measures friction in the core buying process, aiming to optimize the daily interaction and make transactions faster and simpler.
+
+- **Q4:** What are the most viewed products of the week?
+
+**Justification:**  
+It is Type 2 because it helps surface popular items to users immediately, improving product discovery and engagement in everyday app usage.
+
+- **Q5:** How many search attempts does a user make before successfully finding the product they want?
+
+**Justification:**  
+It is Type 2 because it evaluates the efficiency of the search and navigation tools, ensuring students can locate products with minimal effort and reduced frustration.
+
+---
+
+## 🔹 Type 3 (3 questions)
+
+- **Q6:** In what material categories do users spend the most time in the app?
+
+**Justification:**  
+It is Type 3 because it informs strategic product decisions by identifying which categories generate more engagement, allowing prioritization of features and improvements.
+
+- **Q7:** Is the transaction completion time faster for listings with predefined pickup locations compared to those without?
+
+**Justification:**  
+It is Type 3 because it analyzes the effectiveness of a specific feature (predefined pickup locations) and provides insight into whether it should be enhanced, standardized, or redesigned.
+
+- **Q8:** What was the least used feature in the last month?
+
+**Justification:**  
+It is Type 3 because it signals potential removal, redesign, or repositioning of features that are not delivering value to users.
+
+---
+
+## 🔹 Type 4 (1 question)
+
+- **Q9:** What are the most bought product categories each month?
+
+**Justification:**  
+It is Type 4 because identifying high-demand categories enables long-term strategic decisions such as partnerships, monetization opportunities, or targeted promotions.
+
+---
+
+## 🔹 Type 5 (1 question)
+
+- **Q10:** What is the average time required for a seller to create and publish a listing?
+
+**Justification:**  
+It is Type 5 because it intersects multiple analytical dimensions. It addresses Type 2 by measuring friction in the seller’s daily experience, and Type 3 by evaluating the efficiency and design quality of the listing creation feature to prevent abandonment and improve engagement.
+
 
 Provide 14 business questions:
 
@@ -194,13 +262,13 @@ Provide 14 business questions:
 ---
 
 # 7. VD Map
+The VD Map connects each business question with:
 
-📸 Insert VD Map Image Here
+- Required data
+- Data source (Users Data, Products Data, Logs & Crashes, Reviews Data)
+- Visualization type (bar chart, numeric alert, rating, etc.)
 
-The VD Map includes:
-
-- All 14 business questions  
-- Corresponding data sources  
+  [Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
 
 ---
 
@@ -214,15 +282,8 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
-Example:
 
 ## FS-1 Publish Product
-
-User Action: Student publishes a product  
-System Response: System stores listing and makes it visible  
-Context: Authenticated user  
-
-📸 Insert All Functional Scenarios Here
 
 ---
 
@@ -236,15 +297,10 @@ Each scenario includes:
 - Context Change  
 - System Reaction  
 
-Example:
 
-## QS-1 High Load Performance
 
-Quality Attribute: Performance  
-System State: High user load  
-Change: Multiple simultaneous users  
-Reaction: System maintains response time below threshold  
+## QS-1 H
 
-📸 Insert All Quality Scenarios Here
+
 
 ---
