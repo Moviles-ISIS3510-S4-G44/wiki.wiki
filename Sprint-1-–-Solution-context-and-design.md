@@ -421,3 +421,25 @@ Each scenario includes:
 | **System reaction** | The system applies end-to-end encryption. Only the buyer and seller can decrypt the message content; the database stores only hashed/encrypted strings. |
 
 ---
+
+## Quality Scenario 7 - University SSO Service Degradation
+
+| Field | Description |
+|---|---|
+| **Scenario name** | University SSO latency or partial outage|
+| **Quality attributes** | Availability, Reliability|
+| **App status and context** | Multiple users attempt to authenticate simultaneously through university Single Sign-On (SSO). |
+| **Changes in the context** | The SSO service experiences high latency, intermittent failures, or temporary unavailability. |
+| **System reaction** | The system implements controlled retries with exponential backoff, prevents infinite loading states, preserves valid existing sessions, and displays a clear error message if authentication fails. |
+
+---
+
+## Quality Scenario 8 - Data Backup and Recovery After System Failure
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Data recovery after unexpected system failure|
+| **Quality attributes** | Availability, Reliability|
+| **App status and context** | The system is operating normally with active listings, ongoing chats, and pending transactions. |
+| **Changes in the context** | A critical infrastructure failure occurs, resulting in a temporary service interruption. |
+| **System reaction** | The system restores the latest consistent backup, ensures no committed transactions are lost, maintains data integrity, and resumes service within a predefined recovery time objective (RTO). |
