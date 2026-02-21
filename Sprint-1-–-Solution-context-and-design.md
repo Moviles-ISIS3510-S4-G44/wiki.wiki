@@ -273,8 +273,25 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
+## Functional Scenario 1 — Role Transition with Inventory Continuity
 
-## FS-1 Publish Product
+| Field | Description |
+|---|---|
+| **Name** | Role transition with inventory continuity |
+| **User Action** | The user initiates a role change from buyer to seller and selects previously acquired materials to make them available for resale. |
+| **System Response** | The system associates the selected materials with the user’s seller inventory and creates sellable records with defined quantities and attributes. |
+| **Execution Context** | The user has prior completed transactions and the system maintains historical ownership and quantity data. |
+
+---
+
+## Functional Scenario 2 — Material Matching for Demand Satisfaction
+
+| Field | Description |
+|---|---|
+| **Name** | Material matching for demand satisfaction |
+| **User Action** | The user submits a request specifying required material characteristics and quantity. |
+| **System Response** | The system evaluates existing listings against the request criteria and identifies compatible materials available for transaction. |
+| **Execution Context** | Multiple active listings exist with structured metadata describing material type, condition, and availability. |
 
 ---
 
@@ -289,8 +306,30 @@ Each scenario includes:
 - System Reaction  
 
 
+# Quality Scenarios
 
-## QS-1 H
+## Quality Scenario 1 — Concurrent Listing Updates
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Concurrent modification of a material listing |
+| **Quality attributes** | Consistency, integrity, reliability |
+| **App status and context** | Two users interact with the same listing. One initiates a purchase while the seller updates available quantity. |
+| **Changes in the context** | The system receives near-simultaneous write operations affecting inventory state. |
+| **System reaction** | The system enforces atomic transaction handling. Only one state transition is committed. The final inventory reflects a single consistent outcome and all parties retrieve synchronized data on the next state request. |
+
+---
+
+## Quality Scenario 2 — Deferred Synchronization After Offline Activity
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Deferred synchronization after offline activity |
+| **Quality attributes** | Availability, resilience, data integrity |
+| **App status and context** | A user performs operations on material listings while the system has no network connectivity. |
+| **Changes in the context** | Connectivity is restored after a period of offline activity. |
+| **System reaction** | The system synchronizes locally stored operations with the server using ordered reconciliation, resolves conflicts deterministically, and ensures that remote and local states converge to a consistent result without data loss or duplication. |
+
 
 
 
