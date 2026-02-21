@@ -19,86 +19,11 @@ The AI did not generate the product concept, problem definition, or analytical d
 
 # 1. Selected Problem, Proposed Solution, Revenue Model and Value Proposition
 
-## 1.1 Selected Problem
-
-Buying and selling products within the university campus is fragmented, informal, and unreliable.
-
-Students currently use scattered channels such as:
-
-- WhatsApp groups  
-- Instagram stories  
-- Informal networks  
-
-This creates several issues:
-
-- Lack of trust between buyers and sellers  
-- Limited visibility of available products  
-- Inefficient search process  
-- Safety concerns when meeting unknown people  
-- Difficulty verifying student identity  
-
-There is no centralized and trusted platform designed specifically for university students.
-
----
-
-## 1.2 Proposed Solution
-
-The **University Marketplace** is a mobile application designed exclusively for verified university students.
-
-The application allows students to:
-
-- Publish products and services  
-- Browse listings by category or course  
-- Search and filter products  
-- Contact sellers through in-app messaging  
-- View seller reputation  
-- Coordinate safe pickup locations  
-
-Authentication is done using university Single Sign-On (SSO), ensuring all users belong to the campus community.
-
-This creates a trusted, centralized, and efficient marketplace.
-
 ---
 
 ## Business model
 
 <img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/88c65a01-ff73-4ec4-9a3f-eb18973d99e7" />
-
-## 1.3 Revenue Model
-
-The University Marketplace uses a freemium and commission-based model.
-
-Revenue sources include:
-
-- Featured listings (paid promotion)  
-- Transaction commission (optional)  
-- Advertising from student-relevant services  
-- Partnerships with campus services  
-
----
-
-## 1.4 Value Proposition
-
-The University Marketplace provides value for three main stakeholders:
-
-### Buyers
-
-- Trusted environment  
-- Easy search  
-- Verified sellers  
-- Safer transactions  
-
-### Sellers
-
-- High visibility  
-- Targeted audience  
-- Easy listing process  
-
-### University
-
-- Improved student ecosystem  
-- Increased safety  
-- Organized commerce  
 
 ---
 
