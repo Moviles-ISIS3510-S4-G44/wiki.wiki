@@ -328,16 +328,27 @@ Each scenario includes:
 
 
 
-<html><head></head><body>
-Field | Description
--- | --
-Scenario name | Unauthorized payment attempt during transaction
-Quality attributes | Security, integrity, confidentiality, reliability
-App status and context | A buyer initiates a payment for a material through the in-app payment system.
-Changes in the context | An attacker attempts to intercept, replay, or manipulate the payment request, or an unauthorized user tries to access the transaction endpoint.
-System reaction | The system enforces encrypted communication (HTTPS/TLS), validates authentication tokens server-side, verifies transaction integrity, and rejects any tampered or unauthorized request. The event is logged and flagged for monitoring. No payment is processed without full verification.
+## Quality Scenario 3 - Secure Payment and Fraud Prevention
 
-</body></html>
+| Field | Description |
+|------|------------|
+| **Scenario name** | Unauthorized payment attempt during transaction |
+| **Quality attributes** | Security, integrity, confidentiality, reliability |
+| **App status and context** | A buyer initiates a payment for a material through the in-app payment system. |
+| **Changes in the context** | An attacker attempts to intercept, replay, or manipulate the payment request, or an unauthorized user tries to access the transaction endpoint. |
+| **System reaction** | The system enforces encrypted communication (HTTPS/TLS), validates authentication tokens server-side, verifies transaction integrity, and rejects any tampered or unauthorized request. Suspicious activity is logged and monitored. No payment is processed without full verification. |
+
+---
+
+## Quality Scenario 4 - High Traffic Spike at Semester Start
+
+| Field | Description |
+|------|------------|
+| **Scenario name** | High traffic spike at semester start |
+| **Quality attributes** | Performance, scalability, availability |
+| **App status and context** | At the beginning of the semester, a large number of students simultaneously browse listings, upload materials, and initiate purchases. |
+| **Changes in the context** | The number of concurrent users increases significantly within a short period of time, creating heavy server and database load. |
+| **System reaction** | The system automatically scales horizontally using cloud auto-scaling and load balancing. Caching mechanisms reduce repeated database queries, and optimized queries maintain response times below an acceptable threshold (e.g., under 2 seconds for listing retrieval). |
 
 
 ---
