@@ -366,6 +366,24 @@ Each scenario includes:
 | System Response | The system retrieves and displays listings tagged with the selected course code, sorted by relevance and availability. |
 | Execution Context | Listings are structured with course metadata and the system has an indexed database of course tags. |
 
+## Functional Scenario 9 – Concurrent Reservation Conflict
+
+| Field | Description |
+|---|---|
+| **Name** | Handle concurrent reservation request |
+| **User Action** | Two buyers attempt to reserve the last available quantity of the same material at nearly the same time. |
+| **System Response** | The system processes requests atomically, confirms the reservation for the first successful request, and notifies the second user that the item is no longer available or that insufficient quantity remains. |
+| **Execution Context** | The listing has limited remaining stock, both users are authenticated, and the system database supports transaction locking or concurrency control mechanisms. |
+
+## Functional Scenario 10 – Verified University Authentication (SSO Login)
+
+| Field | Description |
+|---|---|
+| **Name** | University SSO authentication |
+| **User Action** | A new user attempts to register or log in using their university email through the institution’s Single Sign-On (SSO) system. |
+| **System Response** | The system redirects the user to the university authentication portal, verifies credentials, creates (or retrieves) the user account, and grants access with a verified university badge displayed on their profile. |
+| **Execution Context** | The university SSO service is available, the user provides valid institutional credentials, and secure HTTPS communication is established. |
+
 # 9. Quality Scenarios (QS)
 
 Each scenario includes:
