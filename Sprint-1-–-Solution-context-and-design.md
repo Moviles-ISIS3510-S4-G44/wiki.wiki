@@ -294,6 +294,28 @@ Each scenario includes:
 
 ---
 
+## Functional Scenario 3 - In-App Negotiation & Offer
+
+| Field | Description |
+|---|---|
+| **Name** | Negotiate price via Chat |
+| **User Action** | A buyer initiates a chat from a listing and sends a "Counter-Offer" for a lower price. |
+| **System Response** | The system generates a structured "Offer Card" within the chat UI with "Accept/Decline" buttons for the seller. |
+| **Execution Context** | Both users have active accounts and the item is currently "Available" for sale.|
+
+--- 
+
+## Functional Scenario 4 - Price Alert for "Watched" Items
+
+| Field | Description |
+|---|---|
+| **Name** | Real-time Price Drop Notification|
+| **User Action** | A user "watches" a high-value item and the seller lowers the price by at least 10%. |
+| **System Response** | The system pushes a high-priority notification to the buyer and highlights the item in their "Watchlist" with a yellow "Sale" badge |
+| **Execution Context** | The app is running in the background or the user is active in a different section of the app. |
+
+
+
 # 9. Quality Scenarios (QS)
 
 Each scenario includes:
@@ -355,7 +377,7 @@ Each scenario includes:
 ---
 
 
-## QS 5: Image Scaling
+## Quality Scenario 5 - Image Scaling
 
 | Field | Description |
 |---|---|
@@ -367,7 +389,7 @@ Each scenario includes:
 
 ---
 
-## QS 6: Chat Encryption
+## Quality Scenario 6 - Chat Encryption
 
 | Field | Description |
 |---|---|
