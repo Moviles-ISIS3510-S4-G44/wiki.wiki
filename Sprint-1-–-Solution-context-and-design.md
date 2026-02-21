@@ -60,6 +60,10 @@ This creates a trusted, centralized, and efficient marketplace.
 
 ---
 
+## Business model
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/88c65a01-ff73-4ec4-9a3f-eb18973d99e7" />
+
 ## 1.3 Revenue Model
 
 The University Marketplace uses a freemium and commission-based model.
