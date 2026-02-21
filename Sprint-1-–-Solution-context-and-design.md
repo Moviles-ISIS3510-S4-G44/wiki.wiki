@@ -495,3 +495,23 @@ Each scenario includes:
 | **App status and context** | Users are allowed to rate each other after transactions. |
 | **Changes in the context** | A malicious user attempts to create fake accounts to artificially increase their reputation score. |
 | **System reaction** | The system detects suspicious patterns (e.g., abnormal rating behavior and suspicious account clusters), blocks fraudulent reviews, and flags accounts for investigation. |
+---
+
+# ⭐ Extra – Final Prototype (Requested by Prof. Mario Linares-Vásquez)
+
+As requested by Prof. Mario Linares-Vásquez, the team developed and refined the final interactive prototype of the University Marketplace.
+
+During the Friday class session, our classmates tested the prototype and provided valuable feedback regarding usability, navigation clarity, and feature discoverability. Based on this feedback, we implemented improvements to:
+
+- Simplify the listing creation flow  
+- Improve visual hierarchy and navigation clarity  
+- Enhance product discovery and filtering experience  
+- Improve overall interaction consistency  
+
+These refinements resulted in the **final validated prototype**, which represents the current intended user experience of the system.
+
+📱 **Final Prototype Evidence**
+
+[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/[Untitled](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)?node-id=1-2&t=PsNGxGGnM6B06edb-1)
+
+---
