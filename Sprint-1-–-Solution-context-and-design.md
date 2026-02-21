@@ -322,7 +322,7 @@ Each scenario includes:
 
 ---
 
-## ✅ Functional Scenario 11 – Escrow-Based Transaction Protection (NEW)
+##  Functional Scenario 11 – Escrow-Based Transaction Protection (NEW)
 
 | Field | Description |
 |---|---|
@@ -333,7 +333,7 @@ Each scenario includes:
 
 ---
 
-## ✅ Functional Scenario 12 – Intelligent Duplicate Listing Detection (NEW)
+## Functional Scenario 12 – Intelligent Duplicate Listing Detection (NEW)
 
 | Field | Description |
 |---|---|
@@ -474,7 +474,7 @@ Each scenario includes:
 
 ---
 
-## ✅ Quality Scenario 11 – Recommendation System Performance Under Load (NEW)
+## Quality Scenario 11 – Recommendation System Performance Under Load (NEW)
 
 | Field | Description |
 |---|---|
@@ -486,7 +486,7 @@ Each scenario includes:
 
 ---
 
-## ✅ Quality Scenario 12 – Protection Against Fraudulent Reputation Manipulation (NEW)
+## Quality Scenario 12 – Protection Against Fraudulent Reputation Manipulation (NEW)
 
 | Field | Description |
 |---|---|
