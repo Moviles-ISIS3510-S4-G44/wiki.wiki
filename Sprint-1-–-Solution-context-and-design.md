@@ -355,7 +355,7 @@ Each scenario includes:
 ---
 
 
-##QS 5: Image Scaling
+## QS 5: Image Scaling
 
 | Field | Description |
 |---|---|
@@ -367,7 +367,7 @@ Each scenario includes:
 
 ---
 
-##QS 6: Chat Encryption
+## QS 6: Chat Encryption
 
 | Field | Description |
 |---|---|
