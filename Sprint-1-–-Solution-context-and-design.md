@@ -336,6 +336,25 @@ Each scenario includes:
 | **System Response** | The system records the proposed pickup details, notifies the seller for confirmation, and stores the agreed location and time once both parties approve. |
 | **Execution Context** | Both users have an active conversation related to the listing, and predefined campus pickup locations are available in the system. |
 
+---
+## Functional Scenario 7 - Seller Performance Dashboard
+
+| Field | Description |
+|------|------------|
+| Name | Seller analytics dashboard |
+| User Action | A seller opens their profile dashboard to track listing performance and sales activity. |
+| System Response | The system displays metrics including number of views, number of watchers, active listings, completed sales, and average response time. |
+| Execution Context | The seller is authenticated and has at least one active or past listing in the system. |
+
+---
+## Functional Scenario 8 - Course-Based Listing Filter
+
+| Field | Description |
+|------|------------|
+| Name | Filter listings by course code |
+| User Action | A buyer selects a specific course (e.g., ENG101) to view only materials relevant to that course. |
+| System Response | The system retrieves and displays listings tagged with the selected course code, sorted by relevance and availability. |
+| Execution Context | Listings are structured with course metadata and the system has an indexed database of course tags. |
 
 # 9. Quality Scenarios (QS)
 
