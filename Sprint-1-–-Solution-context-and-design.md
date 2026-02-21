@@ -273,7 +273,7 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
-## Functional Scenario — Reserve Quantity for Later Pickup
+## Functional Scenario - Reserve Quantity for Later Pickup
 
 | Field | Description |
 |---|---|
