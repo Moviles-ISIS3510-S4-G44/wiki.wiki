@@ -143,7 +143,7 @@ The solution includes:
 
 - Prospective Persona 3 – Jacobo Murillo
 
-<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/a5a2e901-f8f9-43dc-8420-971c2c03c7fb" />
+<img width="9132" height="9816" alt="Persona" src="https://github.com/user-attachments/assets/9b02cc26-4d25-4f58-a797-bf382ad3af50" />
 
 
 - Analytics Persona – Andrés Molina [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
