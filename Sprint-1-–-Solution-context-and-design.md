@@ -328,5 +328,16 @@ Each scenario includes:
 
 
 
+<html><head></head><body>
+Field | Description
+-- | --
+Scenario name | Unauthorized payment attempt during transaction
+Quality attributes | Security, integrity, confidentiality, reliability
+App status and context | A buyer initiates a payment for a material through the in-app payment system.
+Changes in the context | An attacker attempts to intercept, replay, or manipulate the payment request, or an unauthorized user tries to access the transaction endpoint.
+System reaction | The system enforces encrypted communication (HTTPS/TLS), validates authentication tokens server-side, verifies transaction integrity, and rejects any tampered or unauthorized request. The event is logged and flagged for monitoring. No payment is processed without full verification.
+
+</body></html>
+
 
 ---
