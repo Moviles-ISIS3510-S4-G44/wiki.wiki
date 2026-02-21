@@ -273,7 +273,7 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
-## Functional Scenario 1 — Role Transition with Inventory Continuity
+## Functional Scenario 1 - Role Transition with Inventory Continuity
 
 | Field | Description |
 |---|---|
@@ -284,7 +284,7 @@ Each scenario includes:
 
 ---
 
-## Functional Scenario 2 — Material Matching for Demand Satisfaction
+## Functional Scenario 2 - Material Matching for Demand Satisfaction
 
 | Field | Description |
 |---|---|
@@ -305,10 +305,7 @@ Each scenario includes:
 - Context Change  
 - System Reaction  
 
-
-# Quality Scenarios
-
-## Quality Scenario 1 — Concurrent Listing Updates
+## Quality Scenario 1 - Concurrent Listing Updates
 
 | Field | Description |
 |---|---|
@@ -320,7 +317,7 @@ Each scenario includes:
 
 ---
 
-## Quality Scenario 2 — Deferred Synchronization After Offline Activity
+## Quality Scenario 2 - Deferred Synchronization After Offline Activity
 
 | Field | Description |
 |---|---|
