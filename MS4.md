@@ -128,8 +128,8 @@ Quality scenarios describe how the system reacts to environmental or technical c
 
 ## QS-2 – High load during semester start
 
-
 [Click to see the Quality Scenario 2](https://drive.google.com/file/d/11PY42I6LA_1l65dzaVm7c76pyZsl8gzj/view?usp=sharing)
+
 ---
 
 # [EXTRA] Requested for Professor Mario Linares – Final UI Design
