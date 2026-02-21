@@ -314,6 +314,27 @@ Each scenario includes:
 | **System Response** | The system pushes a high-priority notification to the buyer and highlights the item in their "Watchlist" with a yellow "Sale" badge |
 | **Execution Context** | The app is running in the background or the user is active in a different section of the app. |
 
+--- 
+
+## Functional Scenario 5 - Report Listing and Trigger Moderation
+
+| Field | Description |
+|---|---|
+| **Name** | Report listing and trigger moderation. |
+| **User Action** | A user reports an active listing by selecting a reason (e.g., scam, misleading description, prohibited item) and optionally attaching supporting information. |
+| **System Response** | The system stores the report, flags the listing for review, and applies automated moderation rules (e.g., temporary visibility restriction if multiple reports are received). Administrators are notified for further evaluation. |
+| **Execution Context** |  The listing is active, the reporting user is authenticated via university SSO, and the report is submitted under normal network conditions. |
+
+--- 
+
+## Functional Scenario 6 - Coordinate Safe Campus Pickup
+
+| Field | Description |
+|---|---|
+| **Name** | Coordinate safe campus pickup |
+| **User Action** | The buyer selects a predefined campus pickup location and proposes a date and time through the in-app messaging interface.|
+| **System Response** | The system records the proposed pickup details, notifies the seller for confirmation, and stores the agreed location and time once both parties approve. |
+| **Execution Context** | Both users have an active conversation related to the listing, and predefined campus pickup locations are available in the system. |
 
 
 # 9. Quality Scenarios (QS)
