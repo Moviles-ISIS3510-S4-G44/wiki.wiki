@@ -141,7 +141,11 @@ The solution includes:
 - Prospective Persona 2 – Mateo Rodriguez 
 ![persona1](https://github.com/user-attachments/assets/eef6ed26-8c79-4e08-af68-6345313967c9)
 
-- Prospective Persona 3 – ... 
+- Prospective Persona 3 – Jacobo Murillo
+
+<img width="1024" height="768" alt="image" src="https://github.com/user-attachments/assets/a5a2e901-f8f9-43dc-8420-971c2c03c7fb" />
+
+
 - Analytics Persona – Andrés Molina [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
 
 
