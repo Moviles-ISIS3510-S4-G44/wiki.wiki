@@ -44,15 +44,13 @@ The AI did not generate the product concept, problem definition, or analytical d
 | 11 | Buyers cannot easily compare seller reliability. | Read individual comments | Numerical reputation score + review history |
 | 12 | System overload during semester start affects performance. | Static infrastructure | Scalable backend architecture + monitoring alerts |
 
-
 ---
 
 # 3. 🌍 Context Canvas
 
 📸 **Context Canvas Evidence**
 
-  [Click to see the Context Canvas](https://drive.google.com/file/d/1y4Mporib-G52cwmSZ7ZQga0knJqWwBmp/view?usp=drive_link)
-
+[Click to see the Context Canvas](https://drive.google.com/file/d/1y4Mporib-G52cwmSZ7ZQga0knJqWwBmp/view?usp=drive_link)
 
 ---
 
@@ -62,14 +60,17 @@ The AI did not generate the product concept, problem definition, or analytical d
 
 The solution includes:
 
-- Prospective Persona 1 –  Luisa Suarez [Click to see the persona diagram](https://drive.google.com/file/d/1bc7mNpU7XnNwjnTN9fED3SgKDcsF52uB/view?usp=sharing) 
-- Prospective Persona 2 – Mateo Rodriguez [Click to see the persona diagram](https://drive.google.com/file/d/1l9E8jZhEUWWq7U28NaPjB7frWCn0puBU/view?usp=sharing)
+- Prospective Persona 1 – Luisa Suarez  
+  [Click to see the persona diagram](https://drive.google.com/file/d/1bc7mNpU7XnNwjnTN9fED3SgKDcsF52uB/view?usp=sharing) 
 
-- Prospective Persona 3 – Jacobo Murillo [Click to see the persona diagram](https://drive.google.com/file/d/1K9sOZPxozjFn_lx5lg4wFxvjrYKieC0z/view?usp=sharing)
+- Prospective Persona 2 – Mateo Rodriguez  
+  [Click to see the persona diagram](https://drive.google.com/file/d/1l9E8jZhEUWWq7U28NaPjB7frWCn0puBU/view?usp=sharing)
 
+- Prospective Persona 3 – Jacobo Murillo  
+  [Click to see the persona diagram](https://drive.google.com/file/d/1K9sOZPxozjFn_lx5lg4wFxvjrYKieC0z/view?usp=sharing)
 
-- Analytics Persona – Andrés Molina [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
-
+- Analytics Persona – Andrés Molina  
+  [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
 
 ---
 
@@ -77,13 +78,16 @@ The solution includes:
 
 The following empathy maps were defined:
 
-- Empathy Map – Budget-Conscious Student Buyer 
- [Click to see the empathy map](https://drive.google.com/file/d/1r3g2eX01Zlk6Bko7sZRik0GuG1mNDQDq/view?usp=sharing)
-- Student Seller with Unused Materials
-[Click to see the empathy map](https://drive.google.com/file/d/114MWTndaFkYn0Pft_t13Xztth5XTwkfp/view?usp=sharing) 
-- Student Resource Locator 
-[Click to see the empathy map](https://drive.google.com/file/d/1OlsJgwUUX47Kg-mGL5xbG16p54KXPmG1/view?usp=sharing)
-- Empathy Map – University Professor
+- Empathy Map – Budget-Conscious Student Buyer  
+  [Click to see the empathy map](https://drive.google.com/file/d/1r3g2eX01Zlk6Bko7sZRik0GuG1mNDQDq/view?usp=sharing)
+
+- Student Seller with Unused Materials  
+  [Click to see the empathy map](https://drive.google.com/file/d/114MWTndaFkYn0Pft_t13Xztth5XTwkfp/view?usp=sharing)
+
+- Student Resource Locator  
+  [Click to see the empathy map](https://drive.google.com/file/d/1OlsJgwUUX47Kg-mGL5xbG16p54KXPmG1/view?usp=sharing)
+
+- Empathy Map – University Professor  
   [Click to see the empathy map](https://drive.google.com/file/d/1f93ok4IesutnBBJbuwjindqH-lPiH79r/view?usp=sharing)
 
 ---
@@ -151,7 +155,7 @@ It is Type 3 because it signals potential removal, redesign, or repositioning of
 
 - **Q9:** What proportion of users use role-switching (buyer ↔ seller) within a semester?
 
-**Justification:**
+**Justification:**  
 This is Type 3 because it evaluates the relevance of a core product functionality: the dual-role interaction model. The answer informs product decisions about whether features supporting role switching should be maintained, expanded, simplified, or redesigned.
 
 ---
@@ -184,14 +188,17 @@ It is Type 5 because it evaluates internal operational efficiency of the platfor
 **Justification:**  
 It is Type 5 because it monitors internal process execution quality and system reliability, helping detect operational inefficiencies and technical problems in the listing creation pipeline.
 
+---
+
 # 7. VD Map
+
 The VD Map connects each business question with:
 
-- Required data
-- Data source (Users Data, Products Data, Logs & Crashes, Reviews Data)
+- Required data  
+- Data source (Users Data, Products Data, Logs & Crashes, Reviews Data)  
 - Visualization type (bar chart, numeric alert, rating, etc.)
 
-  [Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
+[Click to see the VD Map](https://drive.google.com/file/d/1leXZ3n0sHqCD9FbEF61dnYkOFeGO4NpE/view?usp=sharing)
 
 ---
 
@@ -205,7 +212,7 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
-## Functional Scenario - Reserve Quantity for Later Pickup
+## Functional Scenario 1 - Reserve Quantity for Later Pickup
 
 | Field | Description |
 |---|---|
@@ -213,6 +220,7 @@ Each scenario includes:
 | **User Action** | A buyer reserves a specific quantity of a listed material for later pickup without completing immediate payment. |
 | **System Response** | The system temporarily deducts the reserved quantity from available inventory, records the reservation with an expiration time, and prevents other users from purchasing the reserved units during the reservation window. |
 | **Execution Context** | The material listing has sufficient available quantity and the reservation request occurs under normal network connectivity. |
+
 ---
 
 ## Functional Scenario 2 - Material Matching for Demand Satisfaction
@@ -233,7 +241,7 @@ Each scenario includes:
 | **Name** | Negotiate price via Chat |
 | **User Action** | A buyer initiates a chat from a listing and sends a "Counter-Offer" for a lower price. |
 | **System Response** | The system generates a structured "Offer Card" within the chat UI with "Accept/Decline" buttons for the seller. |
-| **Execution Context** | Both users have active accounts and the item is currently "Available" for sale.|
+| **Execution Context** | Both users have active accounts and the item is currently "Available" for sale. |
 
 --- 
 
@@ -241,9 +249,9 @@ Each scenario includes:
 
 | Field | Description |
 |---|---|
-| **Name** | Real-time Price Drop Notification|
+| **Name** | Real-time Price Drop Notification |
 | **User Action** | A user "watches" a high-value item and the seller lowers the price by at least 10%. |
-| **System Response** | The system pushes a high-priority notification to the buyer and highlights the item in their "Watchlist" with a yellow "Sale" badge |
+| **System Response** | The system pushes a high-priority notification to the buyer and highlights the item in their "Watchlist" with a yellow "Sale" badge. |
 | **Execution Context** | The app is running in the background or the user is active in a different section of the app. |
 
 --- 
@@ -252,10 +260,10 @@ Each scenario includes:
 
 | Field | Description |
 |---|---|
-| **Name** | Report listing and trigger moderation. |
+| **Name** | Report listing and trigger moderation |
 | **User Action** | A user reports an active listing by selecting a reason (e.g., scam, misleading description, prohibited item) and optionally attaching supporting information. |
 | **System Response** | The system stores the report, flags the listing for review, and applies automated moderation rules (e.g., temporary visibility restriction if multiple reports are received). Administrators are notified for further evaluation. |
-| **Execution Context** |  The listing is active, the reporting user is authenticated via university SSO, and the report is submitted under normal network conditions. |
+| **Execution Context** | The listing is active, the reporting user is authenticated via university SSO, and the report is submitted under normal network conditions. |
 
 --- 
 
@@ -264,29 +272,33 @@ Each scenario includes:
 | Field | Description |
 |---|---|
 | **Name** | Coordinate safe campus pickup |
-| **User Action** | The buyer selects a predefined campus pickup location and proposes a date and time through the in-app messaging interface.|
+| **User Action** | The buyer selects a predefined campus pickup location and proposes a date and time through the in-app messaging interface. |
 | **System Response** | The system records the proposed pickup details, notifies the seller for confirmation, and stores the agreed location and time once both parties approve. |
 | **Execution Context** | Both users have an active conversation related to the listing, and predefined campus pickup locations are available in the system. |
 
 ---
+
 ## Functional Scenario 7 - Seller Performance Dashboard
 
 | Field | Description |
 |------|------------|
-| Name | Seller analytics dashboard |
-| User Action | A seller opens their profile dashboard to track listing performance and sales activity. |
-| System Response | The system displays metrics including number of views, number of watchers, active listings, completed sales, and average response time. |
-| Execution Context | The seller is authenticated and has at least one active or past listing in the system. |
+| **Name** | Seller analytics dashboard |
+| **User Action** | A seller opens their profile dashboard to track listing performance and sales activity. |
+| **System Response** | The system displays metrics including number of views, number of watchers, active listings, completed sales, and average response time. |
+| **Execution Context** | The seller is authenticated and has at least one active or past listing in the system. |
 
 ---
+
 ## Functional Scenario 8 - Course-Based Listing Filter
 
 | Field | Description |
 |------|------------|
-| Name | Filter listings by course code |
-| User Action | A buyer selects a specific course (e.g., ENG101) to view only materials relevant to that course. |
-| System Response | The system retrieves and displays listings tagged with the selected course code, sorted by relevance and availability. |
-| Execution Context | Listings are structured with course metadata and the system has an indexed database of course tags. |
+| **Name** | Filter listings by course code |
+| **User Action** | A buyer selects a specific course (e.g., ENG101) to view only materials relevant to that course. |
+| **System Response** | The system retrieves and displays listings tagged with the selected course code, sorted by relevance and availability. |
+| **Execution Context** | Listings are structured with course metadata and the system has an indexed database of course tags. |
+
+---
 
 ## Functional Scenario 9 – Concurrent Reservation Conflict
 
@@ -297,6 +309,8 @@ Each scenario includes:
 | **System Response** | The system processes requests atomically, confirms the reservation for the first successful request, and notifies the second user that the item is no longer available or that insufficient quantity remains. |
 | **Execution Context** | The listing has limited remaining stock, both users are authenticated, and the system database supports transaction locking or concurrency control mechanisms. |
 
+---
+
 ## Functional Scenario 10 – Verified University Authentication (SSO Login)
 
 | Field | Description |
@@ -305,6 +319,30 @@ Each scenario includes:
 | **User Action** | A new user attempts to register or log in using their university email through the institution’s Single Sign-On (SSO) system. |
 | **System Response** | The system redirects the user to the university authentication portal, verifies credentials, creates (or retrieves) the user account, and grants access with a verified university badge displayed on their profile. |
 | **Execution Context** | The university SSO service is available, the user provides valid institutional credentials, and secure HTTPS communication is established. |
+
+---
+
+## ✅ Functional Scenario 11 – Escrow-Based Transaction Protection (NEW)
+
+| Field | Description |
+|---|---|
+| **Name** | Secure transaction using escrow |
+| **User Action** | The buyer confirms purchase and submits payment through the in-app payment system. |
+| **System Response** | The system holds the payment in escrow and marks the transaction as "Pending Pickup Confirmation." Once the buyer confirms successful pickup, the system releases the funds to the seller and records the completed transaction. |
+| **Execution Context** | Both users are authenticated, payment method is valid, and the listing is marked as available for purchase. |
+
+---
+
+## ✅ Functional Scenario 12 – Intelligent Duplicate Listing Detection (NEW)
+
+| Field | Description |
+|---|---|
+| **Name** | Duplicate listing prevention |
+| **User Action** | A seller attempts to publish a listing for a material. |
+| **System Response** | The system analyzes the listing title, images, and metadata. If a similar listing from the same user already exists, the system alerts the user and suggests editing the existing listing instead of creating a duplicate. |
+| **Execution Context** | The seller is authenticated and submits listing data under normal system operation. |
+
+---
 
 # 9. Quality Scenarios (QS)
 
@@ -338,7 +376,6 @@ Each scenario includes:
 | **Changes in the context** | Connectivity is restored after a period of offline activity. |
 | **System reaction** | The system synchronizes locally stored operations with the server using ordered reconciliation, resolves conflicts deterministically, and ensures that remote and local states converge to a consistent result without data loss or duplication. |
 
-
 ---
 
 ## Quality Scenario 3 - Secure Payment and Fraud Prevention
@@ -363,9 +400,7 @@ Each scenario includes:
 | **Changes in the context** | The number of concurrent users increases significantly within a short period of time, creating heavy server and database load. |
 | **System reaction** | The system automatically scales horizontally using cloud auto-scaling and load balancing. Caching mechanisms reduce repeated database queries, and optimized queries maintain response times below an acceptable threshold (e.g., under 2 seconds for listing retrieval). |
 
-
 ---
-
 
 ## Quality Scenario 5 - Image Scaling
 
@@ -383,7 +418,7 @@ Each scenario includes:
 
 | Field | Description |
 |---|---|
-| **Scenario name** | Secure Peer-to-Peer Communication|
+| **Scenario name** | Secure Peer-to-Peer Communication |
 | **Quality attributes** | Security, Privacy |
 | **App status and context** | Two users are exchanging contact/pickup details via the in-app chat. |
 | **Changes in the context** | A third party attempts to intercept the data packet or access the database directly. |
@@ -395,8 +430,8 @@ Each scenario includes:
 
 | Field | Description |
 |---|---|
-| **Scenario name** | University SSO latency or partial outage|
-| **Quality attributes** | Availability, Reliability|
+| **Scenario name** | University SSO latency or partial outage |
+| **Quality attributes** | Availability, Reliability |
 | **App status and context** | Multiple users attempt to authenticate simultaneously through university Single Sign-On (SSO). |
 | **Changes in the context** | The SSO service experiences high latency, intermittent failures, or temporary unavailability. |
 | **System reaction** | The system implements controlled retries with exponential backoff, prevents infinite loading states, preserves valid existing sessions, and displays a clear error message if authentication fails. |
@@ -407,11 +442,13 @@ Each scenario includes:
 
 | Field | Description |
 |---|---|
-| **Scenario name** | Data recovery after unexpected system failure|
-| **Quality attributes** | Availability, Reliability|
+| **Scenario name** | Data recovery after unexpected system failure |
+| **Quality attributes** | Availability, Reliability |
 | **App status and context** | The system is operating normally with active listings, ongoing chats, and pending transactions. |
 | **Changes in the context** | A critical infrastructure failure occurs, resulting in a temporary service interruption. |
 | **System reaction** | The system restores the latest consistent backup, ensures no committed transactions are lost, maintains data integrity, and resumes service within a predefined recovery time objective (RTO). |
+
+---
 
 ## Quality Scenario 9 - Audit Logging for Transaction Traceability
 
@@ -423,7 +460,9 @@ Each scenario includes:
 | **Changes in the context** | A dispute is raised claiming incorrect quantity or unauthorized modification of listing details. |
 | **System reaction** | The system retrieves immutable audit logs containing timestamps, user IDs, state transitions, and transaction records. Logs cannot be altered by regular users. Administrators can reconstruct the sequence of events to determine accountability. |
 
-## Quality Scenario 10- Session Timeout and Reauthentication
+---
+
+## Quality Scenario 10 - Session Timeout and Reauthentication
 
 | Field | Description |
 |---|---|
@@ -432,3 +471,27 @@ Each scenario includes:
 | **App status and context** | A logged-in user is preparing to confirm a purchase after a long period of inactivity. |
 | **Changes in the context** | The user session expires due to inactivity timeout. |
 | **System reaction** | The system invalidates the session token server-side and prompts the user to reauthenticate before completing the transaction. Unsaved non-sensitive form data is preserved locally to improve user experience. |
+
+---
+
+## ✅ Quality Scenario 11 – Recommendation System Performance Under Load (NEW)
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Personalized recommendation generation under high load |
+| **Quality attributes** | Performance, Scalability |
+| **App status and context** | Multiple users simultaneously access their personalized homepage feed. |
+| **Changes in the context** | The recommendation engine must generate personalized suggestions for thousands of users concurrently. |
+| **System reaction** | The system uses precomputed recommendation caches and asynchronous processing to ensure feed loading time remains below acceptable threshold (e.g., under 2 seconds). |
+
+---
+
+## ✅ Quality Scenario 12 – Protection Against Fraudulent Reputation Manipulation (NEW)
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Fake review and reputation fraud attempt |
+| **Quality attributes** | Security, Integrity, Trustworthiness |
+| **App status and context** | Users are allowed to rate each other after transactions. |
+| **Changes in the context** | A malicious user attempts to create fake accounts to artificially increase their reputation score. |
+| **System reaction** | The system detects suspicious patterns (e.g., abnormal rating behavior and suspicious account clusters), blocks fraudulent reviews, and flags accounts for investigation. |
