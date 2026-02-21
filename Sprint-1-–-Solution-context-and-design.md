@@ -490,3 +490,23 @@ Each scenario includes:
 | **App status and context** | The system is operating normally with active listings, ongoing chats, and pending transactions. |
 | **Changes in the context** | A critical infrastructure failure occurs, resulting in a temporary service interruption. |
 | **System reaction** | The system restores the latest consistent backup, ensures no committed transactions are lost, maintains data integrity, and resumes service within a predefined recovery time objective (RTO). |
+
+## Quality Scenario 9 - Audit Logging for Transaction Traceability
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Post-transaction dispute investigation |
+| **Quality attributes** | Auditability, Integrity, Accountability |
+| **App status and context** | A completed transaction between buyer and seller is recorded in the system. |
+| **Changes in the context** | A dispute is raised claiming incorrect quantity or unauthorized modification of listing details. |
+| **System reaction** | The system retrieves immutable audit logs containing timestamps, user IDs, state transitions, and transaction records. Logs cannot be altered by regular users. Administrators can reconstruct the sequence of events to determine accountability. |
+
+## Quality Scenario 10- Session Timeout and Reauthentication
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Expired session during sensitive action |
+| **Quality attributes** | Security, Usability |
+| **App status and context** | A logged-in user is preparing to confirm a purchase after a long period of inactivity. |
+| **Changes in the context** | The user session expires due to inactivity timeout. |
+| **System reaction** | The system invalidates the session token server-side and prompts the user to reauthenticate before completing the transaction. Unsaved non-sensitive form data is preserved locally to improve user experience. |
