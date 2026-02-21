@@ -273,15 +273,14 @@ Each scenario includes:
 - System Response  
 - Execution Context  
 
-## Functional Scenario 1 - Role Transition with Inventory Continuity
+## Functional Scenario — Reserve Quantity for Later Pickup
 
 | Field | Description |
 |---|---|
-| **Name** | Role transition with inventory continuity |
-| **User Action** | The user initiates a role change from buyer to seller and selects previously acquired materials to make them available for resale. |
-| **System Response** | The system associates the selected materials with the user’s seller inventory and creates sellable records with defined quantities and attributes. |
-| **Execution Context** | The user has prior completed transactions and the system maintains historical ownership and quantity data. |
-
+| **Name** | Reserve material quantity |
+| **User Action** | A buyer reserves a specific quantity of a listed material for later pickup without completing immediate payment. |
+| **System Response** | The system temporarily deducts the reserved quantity from available inventory, records the reservation with an expiration time, and prevents other users from purchasing the reserved units during the reservation window. |
+| **Execution Context** | The material listing has sufficient available quantity and the reservation request occurs under normal network connectivity. |
 ---
 
 ## Functional Scenario 2 - Material Matching for Demand Satisfaction
