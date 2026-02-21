@@ -63,12 +63,9 @@ The AI did not generate the product concept, problem definition, or analytical d
 The solution includes:
 
 - Prospective Persona 1 –  Luisa Suarez [Click to see the persona diagram](https://drive.google.com/file/d/1bc7mNpU7XnNwjnTN9fED3SgKDcsF52uB/view?usp=sharing) 
-- Prospective Persona 2 – Mateo Rodriguez 
-![persona1](https://github.com/user-attachments/assets/eef6ed26-8c79-4e08-af68-6345313967c9)
+- Prospective Persona 2 – Mateo Rodriguez [Click to see the persona diagram](https://drive.google.com/file/d/1l9E8jZhEUWWq7U28NaPjB7frWCn0puBU/view?usp=sharing)
 
-- Prospective Persona 3 – Jacobo Murillo
-
-![persona 3](https://github.com/user-attachments/assets/9b02cc26-4d25-4f58-a797-bf382ad3af50)
+- Prospective Persona 3 – Jacobo Murillo [Click to see the persona diagram](https://drive.google.com/file/d/1K9sOZPxozjFn_lx5lg4wFxvjrYKieC0z/view?usp=sharing)
 
 
 - Analytics Persona – Andrés Molina [Click to see the Persona Map](https://drive.google.com/file/d/1o6RakQ5iKxZ9z6oSsAMioB1vv_ZpiiBC/view?usp=sharing) 
