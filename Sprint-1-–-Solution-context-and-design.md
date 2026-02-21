@@ -353,3 +353,28 @@ Each scenario includes:
 
 
 ---
+
+
+##QS 5: Image Scaling
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Adaptive Image Rendering for Contrast |
+| **Quality attributes** | Usability, Efficiency |
+| **App status and context** | A seller uploads a raw 12MB photo of a metal beam from a construction site. |
+| **Changes in the context** | The buyer views the listing on a low-bandwidth mobile connection. |
+| **System reaction** | The system automatically compresses the image and generates a high-contrast "thumbnail" version that preserves detail even on small screens. |
+
+---
+
+##QS 6: Chat Encryption
+
+| Field | Description |
+|---|---|
+| **Scenario name** | Secure Peer-to-Peer Communication|
+| **Quality attributes** | Security, Privacy |
+| **App status and context** | Two users are exchanging contact/pickup details via the in-app chat. |
+| **Changes in the context** | A third party attempts to intercept the data packet or access the database directly. |
+| **System reaction** | The system applies end-to-end encryption. Only the buyer and seller can decrypt the message content; the database stores only hashed/encrypted strings. |
+
+---
