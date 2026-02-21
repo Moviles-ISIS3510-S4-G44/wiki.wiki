@@ -512,6 +512,6 @@ These refinements resulted in the **final validated prototype**, which represent
 
 📱 **Final Prototype Evidence**
 
-[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/[Untitled](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)?node-id=1-2&t=PsNGxGGnM6B06edb-1)
+[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)
 
 ---
