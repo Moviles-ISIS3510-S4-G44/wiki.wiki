@@ -327,6 +327,7 @@ Each scenario includes:
 | **System reaction** | The system synchronizes locally stored operations with the server using ordered reconciliation, resolves conflicts deterministically, and ensures that remote and local states converge to a consistent result without data loss or duplication. |
 
 
+---
 
 ## Quality Scenario 3 - Secure Payment and Fraud Prevention
 
