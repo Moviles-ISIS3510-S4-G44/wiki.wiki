@@ -116,12 +116,12 @@ Using recognizable icons helps users **navigate the application quickly without 
 
 ---
 
-## 🧭 (v) Navigational Patterns
+## 📱 (v) UI Prototype
+[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)
 
 ---
 
-
-## 📱 (vi) UI Prototype
+## 🧭 (vi) Navigational Patterns
 
 
 ---
@@ -222,6 +222,7 @@ Each view applies the previously defined design system including **color palette
 ---
 
 ## 📱 (v) UI Prototype
+[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)
 
 ---
 
