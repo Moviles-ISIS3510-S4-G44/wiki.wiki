@@ -119,6 +119,7 @@ The navigation includes five main sections: **Home, Search, Sell, Messages, and 
 Each section is represented by an icon and label, while the active section is highlighted using a **rounded background indicator**.
 
 This navigation pattern provides **fast access to the main marketplace functions** and maintains a consistent navigation experience across all screens.
+
 ---
 # 📱 Views
 
