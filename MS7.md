@@ -124,33 +124,35 @@ Each view applies the previously defined design system including **color palette
 ## 📦 View 2 — Product Detail
 
 ### Flutter Prototype
-![Flutter Prototype](https://drive.google.com/file/d/1BzWnQe3r4gcKhDFW45hfvu9yY53g1zzJ/view?usp=sharing)
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1BzWnQe3r4gcKhDFW45hfvu9yY53g1zzJ)
 
 ---
 
 ## ➕ View 3 — Create Listing
 
 ### Flutter Prototype
-![Flutter Prototype](https://drive.google.com/file/d/1RxINU3i3llvUxbzfigLLjZBqysZydWpp/view?usp=sharing)
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1RxINU3i3llvUxbzfigLLjZBqysZydWpp)
 
 ---
 
 ## 🔍 View 4 — Search and Filters
 
-![Flutter Prototype](https://drive.google.com/file/d/1wU-vClu4oeWpj_yDF1ru9Rk7ZNE9iMov/view?usp=sharing)
+### Flutter Prototype
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1wU-vClu4oeWpj_yDF1ru9Rk7ZNE9iMov)
 
 ---
 
 ## 💬 View 5 — Messaging / Chat
 
 ### Flutter Prototype
-[![Flutter Prototype]()](https://drive.google.com/file/d/1_0JiRBl4UITZHrurejmAIYpTW-pwe2pA/view?usp=sharing)
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1_0JiRBl4UITZHrurejmAIYpTW-pwe2pA)
 
 ---
 
 ## 👤 View 6 — User Profile
 
-[![Flutter Prototype]()](https://drive.google.com/file/d/1WjiM3q8Q-yuZgQv-J_pyUijbVcqludkU/view?usp=sharing)
+### Flutter Prototype
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1WjiM3q8Q-yuZgQv-J_pyUijbVcqludkU)
 
 ---
 
