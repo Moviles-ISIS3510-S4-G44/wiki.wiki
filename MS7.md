@@ -124,50 +124,33 @@ Each view applies the previously defined design system including **color palette
 ## 📦 View 2 — Product Detail
 
 ### Flutter Prototype
-*(Insert Flutter screenshot)*
-
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+![Flutter Prototype](https://drive.google.com/file/d/1BzWnQe3r4gcKhDFW45hfvu9yY53g1zzJ/view?usp=sharing)
 
 ---
 
 ## ➕ View 3 — Create Listing
 
 ### Flutter Prototype
-*(Insert Flutter screenshot)*
-
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+![Flutter Prototype](https://drive.google.com/file/d/1RxINU3i3llvUxbzfigLLjZBqysZydWpp/view?usp=sharing)
 
 ---
 
 ## 🔍 View 4 — Search and Filters
 
-### Flutter Prototype
-*(Insert Flutter screenshot)*
-
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+![Flutter Prototype](https://drive.google.com/file/d/1wU-vClu4oeWpj_yDF1ru9Rk7ZNE9iMov/view?usp=sharing)
 
 ---
 
 ## 💬 View 5 — Messaging / Chat
 
 ### Flutter Prototype
-*(Insert Flutter screenshot)*
-
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+[![Flutter Prototype]()](https://drive.google.com/file/d/1_0JiRBl4UITZHrurejmAIYpTW-pwe2pA/view?usp=sharing)
 
 ---
 
 ## 👤 View 6 — User Profile
 
-### Flutter Prototype
-*(Insert Flutter screenshot)*
-
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+[![Flutter Prototype]()](https://drive.google.com/file/d/1WjiM3q8Q-yuZgQv-J_pyUijbVcqludkU/view?usp=sharing)
 
 ---
 
