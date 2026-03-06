@@ -75,25 +75,34 @@ This palette improves **contrast, usability, and visual consistency across the a
 
 ## 🔤 (ii) Fonts
 
-The application uses **clean and modern typography optimized for mobile interfaces**.
+The interface uses a **clean sans-serif font optimized for mobile readability**.  
+A clear hierarchy is applied with **bold titles for sections and product names**, **highlighted prices**, and **regular text for descriptions and secondary information**.  
 
-Typography rules include:
-
-- **Primary sans-serif font** for readability
-- **Bold weights** for product titles and prices
-- **Regular weights** for descriptions and secondary information
-
-This hierarchy allows users to **scan product listings quickly and understand key information immediately.**
+This structure improves **clarity and fast information scanning** when browsing marketplace listings.
 
 ---
 
 ## 🔘 (iii) Icons
 
+Icons are used throughout the interface to support **quick visual recognition of actions and navigation**.  
+The icon set follows a minimal and consistent outline style to maintain clarity across the application.
 
+Examples of interface icons include navigation icons, action icons, and messaging interaction icons.
+
+![Icons](https://drive.google.com/uc?export=view&id=1D3QW5tdZwj6BByAsxoVsw7_5iTz3OxHe)
+
+![Icons](https://drive.google.com/uc?export=view&id=1_z_palekgJgHrLMymxx9l84ouCadqkzH)
 
 ---
 
 ## 🖼 (iv) Images and Illustrations
+
+The images used in the interface correspond to **the products being traded in the marketplace**, such as textbooks, electronics, and study materials.  
+These images help users quickly understand what is being sold and improve the browsing experience by providing clear visual previews of each listing.
+
+![Marketplace Images](https://drive.google.com/uc?export=view&id=1s4GU6XgJa66qwS9lb_xIomFr_9AiJLO0)
+
+![Marketplace Images](https://drive.google.com/uc?export=view&id=1Y2jjYRLTUeWspPbXb9mipWtbinThdTWm)
 
 ---
 
