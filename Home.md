@@ -14,3 +14,4 @@
 * [MS3](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS3)
 * [MS4](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS4)
 ## Sprint 2:
+* [MS7](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS7)
