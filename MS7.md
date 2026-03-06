@@ -11,63 +11,33 @@ All **design decisions, UI definitions, and feature descriptions were created an
 
 ---
 
-# 💡 1. Value Proposition
+## 🧠 How Smart Features and CAS Features Generate Value
 
-The **University Marketplace** generates value by providing a **secure and centralized platform for buying and selling within the university community**.
+The **University Marketplace** generates value through the use of **smart features and context-aware system (CAS) capabilities**, which improve product discovery, trust, and transaction efficiency within the campus community.
 
-Currently, students rely on **fragmented and informal channels** such as WhatsApp groups, Instagram stories, or word of mouth. These channels create problems including:
+### 🤖 Smart Features
 
-- Low visibility of listings  
-- Lack of seller verification  
-- Difficult product search  
-- Limited trust between buyers and sellers  
-
-Our application solves these problems by creating a **verified campus marketplace**, accessible only to authenticated university students.
-
----
-
-## 🧠 Smart Features that Generate Value
-
-Smart features improve how users **discover, evaluate, and interact with listings**.
-
-Key smart features include:
-
-- **Smart search and filtering**  
-  Users can quickly find products by category, course, price, or keywords.
-
-- **Recommendation system**  
-  The platform suggests items based on browsing activity and interests.
-
-- **Seller reputation system**  
-  Buyers can rate sellers after transactions, improving trust in the marketplace.
-
-- **Automatic listing management**  
-  The system can detect inactive listings and suggest marking them as sold.
-
-These features **reduce search friction, increase trust, and improve marketplace efficiency.**
-
----
-
-## 📍 CAS (Context-Aware System) Features that Generate Value
-
-Context-Aware System (CAS) features allow the application to adapt to the user's environment.
+Smart features leverage user data and platform activity to improve how listings are discovered and evaluated.
 
 Examples include:
 
-- **Location awareness**  
-  The system can suggest safe pickup locations within campus.
+- **Smart listing ranking:** the system prioritizes the most relevant or trusted listings, improving visibility for sellers and enabling monetization through **featured listings (paid promotion)**.
+- **Seller reputation system:** users can rate sellers after transactions, increasing trust and encouraging more successful exchanges.
+- **Product recommendations:** the system suggests relevant items based on user searches or browsing behavior, increasing engagement and transaction probability.
 
-- **Time awareness**  
-  Listings can be prioritized depending on peak student activity periods.
+These features increase **platform activity and successful transactions**, supporting revenue streams such as **featured listings, transaction commissions, and advertising partnerships**.
 
-- **Connectivity awareness**  
-  The app adapts image loading and uploads depending on network quality.
+### 📍 CAS Features
 
-- **Campus relevance awareness**  
-  The system prioritizes items relevant to university life such as textbooks, electronics, and dorm items.
+CAS (Context-Aware System) features adapt the application based on the user's environment.
 
-These contextual capabilities **improve safety, convenience, and relevance for students.**
+Examples include:
 
+- **Location-aware pickup suggestions:** the system recommends safe meeting points within campus, making transactions easier and safer.
+- **Time-aware listing prioritization:** listings such as textbooks or academic materials are prioritized during key periods like the beginning of the semester.
+- **Campus-context recommendations:** the platform highlights items that are relevant to student life when users are detected on campus.
+
+These contextual adaptations improve **convenience, relevance, and transaction success**, increasing the overall value of the marketplace for both buyers and sellers.
 ---
 
 # 🎨 2. UI / UX Design
