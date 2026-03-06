@@ -38,6 +38,8 @@ Examples include:
 - **Campus-context recommendations:** the platform highlights items that are relevant to student life when users are detected on campus.
 
 These contextual adaptations improve **convenience, relevance, and transaction success**, increasing the overall value of the marketplace for both buyers and sellers.
+
+
 ---
 
 # 🎨 2. UI / UX Design
