@@ -41,7 +41,6 @@ These contextual adaptations improve **convenience, relevance, and transaction s
 
 
 ---
-
 # 🎨 2. UI / UX Design
 
 The UI/UX design prioritizes:
@@ -54,6 +53,8 @@ The UI/UX design prioritizes:
 The interface was designed to help users **browse, publish, and contact sellers quickly with minimal friction.**
 
 ---
+
+# 📱 Flutter Prototype
 
 ## 🎨 (i) Colour palette and its rationale
 
@@ -113,71 +114,119 @@ Using recognizable icons helps users **navigate the application quickly without 
 
 ## 🖼 (iv) Images and Illustrations
 
-Images are essential for a marketplace platform.
+---
 
-Each listing includes:
+## 🧭 (v) Navigational Patterns
 
-- Product images uploaded by sellers  
-- Thumbnail previews in the marketplace feed  
-- Larger images in the product detail page  
+---
 
-Visual content helps users **evaluate products quickly and increases trust in listings.**
 
-Illustrations may also be used in **empty states or onboarding screens** to improve the user experience.
+## 📱 (vi) UI Prototype
+
+
+---
+# 📱 Views
+
+To demonstrate the application of the UI/UX design principles, we implemented multiple native views in both **Flutter** and **Android Kotlin** prototypes.
+
+Each view applies the previously defined design system including **color palette, typography, icons, and navigation patterns**.
+
+---
+
+## 🏠 View 1 — Marketplace Home Feed
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+## 📦 View 2 — Product Detail
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+## ➕ View 3 — Create Listing
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+## 🔍 View 4 — Search and Filters
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+## 💬 View 5 — Messaging / Chat
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+## 👤 View 6 — User Profile
+
+### Flutter Prototype
+*(Insert Flutter screenshot)*
+
+### Android Kotlin Prototype
+*(Insert Android screenshot)*
+
+---
+
+# 📱 Android Kotlin Prototype
+
+## 🎨 (i) Colour palette and its rationale
+
+![Colour Palette](https://github.com/user-attachments/assets/58c58321-e0b5-4584-8d1e-aed907961165)
+
+---
+
+## 🔤 (ii) Fonts
+
+---
+
+## 🔘 (iii) Icons
+
+![Icons](https://github.com/user-attachments/assets/78f69402-59e3-4f8f-a64b-f3aea6f19d0c)
+
+![Icons](https://github.com/user-attachments/assets/68b7c5e7-158a-4930-b062-4bedfd04f0a1)
+
+![Icons](https://github.com/user-attachments/assets/e9819343-07c9-4137-a591-1ab969f3f4b2)
+
+![Icons](https://github.com/user-attachments/assets/2c0fde57-9512-4767-af26-7faedb915cc2)
+
+---
+
+## 🖼 (iv) Images and Illustrations
 
 ---
 
 ## 📱 (v) UI Prototype
 
-The UI prototype represents the **native mobile interface of the University Marketplace application**.
-
-Key screens implemented include:
-
-- Marketplace home feed
-- Product detail view
-- Create listing screen
-- User profile
-- In-app messaging interface
-
-The prototype demonstrates how the **color palette, typography, icons, and layout system** are applied consistently across the application.
-
 ---
 
 ## 🧭 (vi) Navigational Patterns
 
-The application follows **modern mobile navigation principles**.
-
-Navigation components include:
-
-- **Bottom navigation bar**  
-  Provides quick access to Home, Search, Sell, Messages, and Profile.
-
-- **Card-based listing interface**  
-  Allows users to browse products efficiently.
-
-- **Search and filtering tools**  
-  Help users refine results quickly.
-
-- **Progressive disclosure**  
-  Detailed product information appears when selecting an item.
-
-These patterns reduce **cognitive load and interaction time**, improving usability.
-
 ---
 
 # 📱 Views
-
-To demonstrate the UI/UX design, multiple **native prototype views were implemented.**
-
-Each team member contributed to the development of screens representing key user interactions.
-
-Example implemented views include:
-
-- 🏠 Marketplace home feed  
-- 📦 Product detail screen  
-- ➕ Create listing screen  
-- 🔍 Search and filtering screen  
-- 👤 User profile  
-- 💬 Messaging interface  
-
-These views show how the **design system (colors, typography, icons, and navigation)** is consistently applied throughout the application.
