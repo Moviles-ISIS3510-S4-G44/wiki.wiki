@@ -117,9 +117,7 @@ Each view applies the previously defined design system including **color palette
 ## 🏠 View 1 — Marketplace Home Feed
 
 ### Flutter Prototype
-![alt](https://drive.google.com/file/d/1zgATucqUqd3I9b54GDTFxbKTs-Bv9Y8M/view?usp=sharing)
-
-
+![Flutter Prototype](https://drive.google.com/uc?export=view&id=1zgATucqUqd3I9b54GDTFxbKTs-Bv9Y8M)
 
 ---
 
