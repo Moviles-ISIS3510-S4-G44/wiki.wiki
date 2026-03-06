@@ -89,26 +89,7 @@ This hierarchy allows users to **scan product listings quickly and understand ke
 
 ## 🔘 (iii) Icons
 
-![Icons](https://github.com/user-attachments/assets/78f69402-59e3-4f8f-a64b-f3aea6f19d0c)
 
-![Icons](https://github.com/user-attachments/assets/68b7c5e7-158a-4930-b062-4bedfd04f0a1)
-
-![Icons](https://github.com/user-attachments/assets/e9819343-07c9-4137-a591-1ab969f3f4b2)
-
-![Icons](https://github.com/user-attachments/assets/2c0fde57-9512-4767-af26-7faedb915cc2)
-
-Icons support **fast visual recognition of common actions** in the interface.
-
-Examples include:
-
-- Search  
-- Messaging  
-- Favorites  
-- Posting a listing  
-- Profile access  
-- Notifications  
-
-Using recognizable icons helps users **navigate the application quickly without relying heavily on text.**
 
 ---
 
@@ -136,10 +117,9 @@ Each view applies the previously defined design system including **color palette
 ## 🏠 View 1 — Marketplace Home Feed
 
 ### Flutter Prototype
-*(Insert Flutter screenshot)*
+![alt](https://drive.google.com/file/d/1zgATucqUqd3I9b54GDTFxbKTs-Bv9Y8M/view?usp=sharing)
 
-### Android Kotlin Prototype
-*(Insert Android screenshot)*
+
 
 ---
 
