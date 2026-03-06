@@ -113,7 +113,12 @@ These images help users quickly understand what is being sold and improve the br
 
 ## 🧭 (vi) Navigational Patterns
 
+The application uses a **bottom navigation bar** as the main navigation structure, allowing users to quickly access the core sections of the marketplace.
 
+The navigation includes five main sections: **Home, Search, Sell, Messages, and Profile**.  
+Each section is represented by an icon and label, while the active section is highlighted using a **rounded background indicator**.
+
+This navigation pattern provides **fast access to the main marketplace functions** and maintains a consistent navigation experience across all screens.
 ---
 # 📱 Views
 
