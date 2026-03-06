@@ -1,155 +1,211 @@
-# Value Proposition
-
-The **University Marketplace** creates value by providing a **trusted and centralized platform for buying and selling within the university community**. Unlike informal channels such as WhatsApp groups or Instagram stories, the platform ensures that all users are **verified university students**, increasing trust, safety, and reliability in transactions.
-
-The application generates value through two main mechanisms: **smart features** and **CAS (Context-Aware System) features**.
-
-## Smart Features
-
-Smart features improve efficiency and usability by helping users discover, evaluate, and manage listings more easily.
-
-Examples include:
-
-- **Smart search and filtering:** users can quickly find products by category, price, course, or relevance.
-- **Recommendation system:** the platform suggests relevant items based on user behavior and previous searches.
-- **Reputation system:** buyers can evaluate sellers after transactions, helping future users identify trustworthy sellers.
-- **Automated listing management:** the system can detect inactive listings and suggest marking them as sold.
-
-These features **reduce search time, improve trust between users, and increase marketplace efficiency**.
-
-## CAS (Context-Aware System) Features
-
-CAS features allow the system to adapt its behavior based on the user’s context.
-
-Examples include:
-
-- **Location awareness:** the app can suggest nearby pickup points within the campus.
-- **Time awareness:** listings can be prioritized depending on student activity periods (e.g., beginning of the semester).
-- **Connectivity awareness:** the system adapts uploads and image loading depending on network conditions.
-- **Campus context awareness:** the system prioritizes items relevant to university life such as textbooks, electronics, and study materials.
-
-These contextual capabilities **increase convenience, safety, and relevance for students**, making the platform more useful than generic marketplaces.
+# 📦 Micro Sprint 5 (MS5)
 
 ---
 
-# UI/UX
+## 🤖 Use of AI Support
 
-The UI/UX design focuses on **simplicity, trust, and fast product discovery**, which are essential for a campus marketplace where students want to quickly find or publish items.
+To improve clarity, structure, and visual presentation, AI tools were used during the writing process.  
+The AI helped organize the document in Markdown format, refine explanations, and improve readability.  
+
+All **design decisions, UI definitions, and feature descriptions were created and validated by the team.**
 
 ---
 
-## (i) Colour palette and its rationale
+# 💡 1. Value Proposition
+
+The **University Marketplace** generates value by providing a **secure and centralized platform for buying and selling within the university community**.
+
+Currently, students rely on **fragmented and informal channels** such as WhatsApp groups, Instagram stories, or word of mouth. These channels create problems including:
+
+- Low visibility of listings  
+- Lack of seller verification  
+- Difficult product search  
+- Limited trust between buyers and sellers  
+
+Our application solves these problems by creating a **verified campus marketplace**, accessible only to authenticated university students.
+
+---
+
+## 🧠 Smart Features that Generate Value
+
+Smart features improve how users **discover, evaluate, and interact with listings**.
+
+Key smart features include:
+
+- **Smart search and filtering**  
+  Users can quickly find products by category, course, price, or keywords.
+
+- **Recommendation system**  
+  The platform suggests items based on browsing activity and interests.
+
+- **Seller reputation system**  
+  Buyers can rate sellers after transactions, improving trust in the marketplace.
+
+- **Automatic listing management**  
+  The system can detect inactive listings and suggest marking them as sold.
+
+These features **reduce search friction, increase trust, and improve marketplace efficiency.**
+
+---
+
+## 📍 CAS (Context-Aware System) Features that Generate Value
+
+Context-Aware System (CAS) features allow the application to adapt to the user's environment.
+
+Examples include:
+
+- **Location awareness**  
+  The system can suggest safe pickup locations within campus.
+
+- **Time awareness**  
+  Listings can be prioritized depending on peak student activity periods.
+
+- **Connectivity awareness**  
+  The app adapts image loading and uploads depending on network quality.
+
+- **Campus relevance awareness**  
+  The system prioritizes items relevant to university life such as textbooks, electronics, and dorm items.
+
+These contextual capabilities **improve safety, convenience, and relevance for students.**
+
+---
+
+# 🎨 2. UI / UX Design
+
+The UI/UX design prioritizes:
+
+- Simplicity
+- Trust
+- Fast product discovery
+- Mobile usability
+
+The interface was designed to help users **browse, publish, and contact sellers quickly with minimal friction.**
+
+---
+
+## 🎨 (i) Colour palette and its rationale
 
 ![Colour Palette](https://github.com/user-attachments/assets/58c58321-e0b5-4584-8d1e-aed907961165)
 
-The color palette was designed to support **clarity, trust, and usability**.
+The color palette was designed to support **clarity, accessibility, and visual hierarchy**.
 
-- **Primary color:** used for key actions such as posting listings or contacting sellers.
-- **Secondary color:** supports the primary interface elements and visual balance.
-- **Neutral colors:** used for backgrounds and cards to maintain readability.
-- **Accent colors:** highlight prices, notifications, and interactive elements.
+Design decisions include:
 
-This palette ensures **good contrast, accessibility, and clear visual hierarchy**.
+- **Primary color:** highlights main actions such as posting listings or contacting sellers.
+- **Secondary colors:** support interface components and visual structure.
+- **Neutral tones:** used for backgrounds and cards to maintain readability.
+- **Accent colors:** highlight prices, notifications, and important UI elements.
 
----
-
-## (ii) Fonts
-
-The typography follows a **clean mobile-first design**.
-
-- **Primary font:** a sans-serif typeface optimized for readability on mobile devices.
-- **Bold weight:** used for product titles and prices.
-- **Regular weight:** used for descriptions and secondary information.
-
-This improves **readability and scanning speed**, allowing users to quickly understand listings.
+This palette improves **contrast, usability, and visual consistency across the application.**
 
 ---
 
-## (iii) Icons
+## 🔤 (ii) Fonts
 
-![Icons 1](https://github.com/user-attachments/assets/78f69402-59e3-4f8f-a64b-f3aea6f19d0c)
+The application uses **clean and modern typography optimized for mobile interfaces**.
 
-![Icons 2](https://github.com/user-attachments/assets/68b7c5e7-158a-4930-b062-4bedfd04f0a1)
+Typography rules include:
 
-![Icons 3](https://github.com/user-attachments/assets/e9819343-07c9-4137-a591-1ab969f3f4b2)
+- **Primary sans-serif font** for readability
+- **Bold weights** for product titles and prices
+- **Regular weights** for descriptions and secondary information
 
-![Icons 4](https://github.com/user-attachments/assets/2c0fde57-9512-4767-af26-7faedb915cc2)
+This hierarchy allows users to **scan product listings quickly and understand key information immediately.**
 
-Icons are used to support **fast visual recognition of actions**.
+---
+
+## 🔘 (iii) Icons
+
+![Icons](https://github.com/user-attachments/assets/78f69402-59e3-4f8f-a64b-f3aea6f19d0c)
+
+![Icons](https://github.com/user-attachments/assets/68b7c5e7-158a-4930-b062-4bedfd04f0a1)
+
+![Icons](https://github.com/user-attachments/assets/e9819343-07c9-4137-a591-1ab969f3f4b2)
+
+![Icons](https://github.com/user-attachments/assets/2c0fde57-9512-4767-af26-7faedb915cc2)
+
+Icons support **fast visual recognition of common actions** in the interface.
 
 Examples include:
 
-- Search
-- Messaging
-- Favorites
-- Publish listing
-- User profile
-- Notifications
+- Search  
+- Messaging  
+- Favorites  
+- Posting a listing  
+- Profile access  
+- Notifications  
 
-Using familiar iconography helps users **navigate quickly without relying heavily on text**, improving the mobile experience.
+Using recognizable icons helps users **navigate the application quickly without relying heavily on text.**
 
 ---
 
-## (iv) Images and illustrations
+## 🖼 (iv) Images and Illustrations
 
-Images are central to the marketplace experience.
+Images are essential for a marketplace platform.
 
 Each listing includes:
 
-- Product photos uploaded by the seller
-- Thumbnail previews in the feed
-- Larger images in the product detail page
+- Product images uploaded by sellers  
+- Thumbnail previews in the marketplace feed  
+- Larger images in the product detail page  
 
-Images help users **evaluate items quickly**, increasing trust and engagement.
+Visual content helps users **evaluate products quickly and increases trust in listings.**
 
-Illustrations may also be used in empty states to improve the overall user experience.
+Illustrations may also be used in **empty states or onboarding screens** to improve the user experience.
 
 ---
 
-## (v) UI Prototype
+## 📱 (v) UI Prototype
 
-The UI prototype represents the **native mobile interface of the marketplace application**.
+The UI prototype represents the **native mobile interface of the University Marketplace application**.
 
-The prototype includes key screens such as:
+Key screens implemented include:
 
-- Home marketplace feed
+- Marketplace home feed
 - Product detail view
-- Listing creation interface
+- Create listing screen
 - User profile
-- Chat between buyers and sellers
+- In-app messaging interface
 
-These screens demonstrate how the **design system (colors, typography, icons, and layout)** is consistently applied across the application.
-
----
-
-## (vi) Navigational patterns
-
-The application follows common **mobile navigation patterns** to reduce user effort.
-
-Main navigation elements include:
-
-- **Bottom navigation bar** for primary sections (Home, Search, Sell, Messages, Profile)
-- **Card-based layouts** for product browsing
-- **Progressive disclosure**, where detailed information appears after selecting an item
-- **Search and filtering interfaces** for faster discovery
-
-These patterns allow users to **navigate efficiently between browsing, searching, and contacting sellers**.
+The prototype demonstrates how the **color palette, typography, icons, and layout system** are applied consistently across the application.
 
 ---
 
-# Views
+## 🧭 (vi) Navigational Patterns
 
-To demonstrate the application of the UI/UX design principles, multiple **native views were implemented in the prototype**.
+The application follows **modern mobile navigation principles**.
 
-Each team member contributed to the development of screens showing different interactions within the marketplace.
+Navigation components include:
 
-Examples of implemented views include:
+- **Bottom navigation bar**  
+  Provides quick access to Home, Search, Sell, Messages, and Profile.
 
-- **Home marketplace feed**
-- **Product detail page**
-- **Create listing screen**
-- **Search and filters screen**
-- **User profile**
-- **Messaging interface**
+- **Card-based listing interface**  
+  Allows users to browse products efficiently.
 
-These views illustrate how the **design system is applied consistently across the application interface**.
+- **Search and filtering tools**  
+  Help users refine results quickly.
+
+- **Progressive disclosure**  
+  Detailed product information appears when selecting an item.
+
+These patterns reduce **cognitive load and interaction time**, improving usability.
+
+---
+
+# 📱 Views
+
+To demonstrate the UI/UX design, multiple **native prototype views were implemented.**
+
+Each team member contributed to the development of screens representing key user interactions.
+
+Example implemented views include:
+
+- 🏠 Marketplace home feed  
+- 📦 Product detail screen  
+- ➕ Create listing screen  
+- 🔍 Search and filtering screen  
+- 👤 User profile  
+- 💬 Messaging interface  
+
+These views show how the **design system (colors, typography, icons, and navigation)** is consistently applied throughout the application.
