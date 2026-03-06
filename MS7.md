@@ -117,7 +117,7 @@ Using recognizable icons helps users **navigate the application quickly without 
 ---
 
 ## 📱 (v) UI Prototype
-[Click here to see the Final Prototype](https://www.figma.com/proto/zgH2xdcChZBVJJehqQjUlA/Untitled?node-id=1-2&t=PsNGxGGnM6B06edb-1)
+[Click here to see the Final Prototype](https://sled-swear-19732333.figma.site/)
 
 ---
 
