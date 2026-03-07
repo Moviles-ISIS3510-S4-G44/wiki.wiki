@@ -75,7 +75,7 @@ This palette improves **contrast, usability, and visual consistency across the a
 
 ## 🔤 (ii) Fonts
 
-The interface uses a **clean sans-serif font optimized for mobile readability**.  
+The interface uses a **clean sans-serif font optimized for mobile readability in adition to Jakarta Sa**.  
 A clear hierarchy is applied with **bold titles for sections and product names**, **highlighted prices**, and **regular text for descriptions and secondary information**.  
 
 This structure improves **clarity and fast information scanning** when browsing marketplace listings.
@@ -123,9 +123,47 @@ This navigation pattern provides **fast access to the main marketplace functions
 ---
 # 📱 Views
 
-To demonstrate the application of the UI/UX design principles, we implemented multiple native views in both **Flutter** and **Android Kotlin** prototypes.
+## ⚙️ View 7 — Configuration (Dark Mode)
 
-Each view applies the previously defined design system including **color palette, typography, icons, and navigation patterns**.
+### Kotlin Prototype
+<img width="312" height="780" alt="image" src="https://github.com/user-attachments/assets/a8a0ac25-61b7-4edc-ae85-13d85cb08266" />
+
+---
+
+## 💬 View 8 — Chat List (Dark Mode)
+
+### Kotlin Prototype
+<img width="342" height="775" alt="image" src="https://github.com/user-attachments/assets/002506b4-c5c9-4cd4-afa3-9cfbf5e120aa" />
+
+---
+
+## 💬 View 9 — Home Feed (Dark Mode)
+
+### Kotlin Prototype
+<img width="247" height="624" alt="image" src="https://github.com/user-attachments/assets/57743a42-81d6-442c-8b65-6e0ea4e489cf" />
+
+---
+
+## 🏠 View 10 — Chat View (Dark Mode)
+
+### Kotlin Prototype
+<img width="270" height="660" alt="image" src="https://github.com/user-attachments/assets/955d587b-b115-45f8-8af2-e01537d95d69" />
+
+---
+## 🏠 View 11 — Search And Filter (Dark Mode)
+
+### Kotlin Prototype
+<img width="251" height="600" alt="image" src="https://github.com/user-attachments/assets/9a1108e6-faa8-4129-908f-2a7e11e935ad" />
+
+---
+## 🏠 View 12 — Create Listing (Dark Mode)
+
+### Kotlin Prototype
+<img width="267" height="726" alt="image" src="https://github.com/user-attachments/assets/8e332dcc-3e2c-4ba4-9196-fe10ef518fb3" />
+
+---
+
+
 
 ---
 
@@ -171,46 +209,6 @@ Each view applies the previously defined design system including **color palette
 
 ---
 
-## ⚙️ View 7 — Configuration (Dark Mode)
-
-### Kotlin Prototype
-<img width="312" height="780" alt="image" src="https://github.com/user-attachments/assets/a8a0ac25-61b7-4edc-ae85-13d85cb08266" />
-
----
-
-## 💬 View 8 — Chat List (Dark Mode)
-
-### Kotlin Prototype
-<img width="342" height="775" alt="image" src="https://github.com/user-attachments/assets/002506b4-c5c9-4cd4-afa3-9cfbf5e120aa" />
-
----
-
-## 💬 View 9 — Home Feed (Dark Mode)
-
-### Kotlin Prototype
-<img width="247" height="624" alt="image" src="https://github.com/user-attachments/assets/57743a42-81d6-442c-8b65-6e0ea4e489cf" />
-
----
-
-## 🏠 View 10 — Chat View (Dark Mode)
-
-### Kotlin Prototype
-<img width="270" height="660" alt="image" src="https://github.com/user-attachments/assets/955d587b-b115-45f8-8af2-e01537d95d69" />
-
----
-## 🏠 View 11 — Search And Filter (Dark Mode)
-
-### Kotlin Prototype
-<img width="251" height="600" alt="image" src="https://github.com/user-attachments/assets/9a1108e6-faa8-4129-908f-2a7e11e935ad" />
-
----
-## 🏠 View 12 — Create Listing (Dark Mode)
-
-### Kotlin Prototype
-<img width="267" height="726" alt="image" src="https://github.com/user-attachments/assets/8e332dcc-3e2c-4ba4-9196-fe10ef518fb3" />
-
----
-
 # 📱 Android Kotlin Prototype
 
 ## 🎨 (i) Colour palette and its rationale
@@ -220,6 +218,8 @@ Each view applies the previously defined design system including **color palette
 ---
 
 ## 🔤 (ii) Fonts
+
+Plus Jakarta Sans was chosen for our Kotlin app because it offers a balance of modern aesthetics and practical functionality. As a sans-serif typeface, it provides excellent readability across different screen sizes. Its open-source license eliminates licensing costs, while the comprehensive character set ensures proper internationalization support. The font's clean, professional appearance strengthens our brand identity and ensure all users have a positive experience with the app.
 
 ---
 
