@@ -173,6 +173,16 @@ This navigation pattern provides **fast access to the main marketplace functions
 
 ![Colour Palette](https://github.com/user-attachments/assets/58c58321-e0b5-4584-8d1e-aed907961165)
 
+The color palette was designed to support **clarity, accessibility, and visual hierarchy**.
+
+Design decisions include:
+
+- **Primary color:** highlights main actions such as posting listings or contacting sellers.
+- **Secondary colors:** support interface components and visual structure.
+- **Neutral tones:** used for backgrounds and cards to maintain readability.
+- **Accent colors:** highlight prices, notifications, and important UI elements.
+
+This palette improves **contrast, usability, and visual consistency across the application.**
 ---
 
 ## 🔤 (ii) Fonts
