@@ -122,14 +122,6 @@ This navigation pattern provides **fast access to the main marketplace functions
 
 ---
 # 📱 Views
-## 🏠 View 12 — Create Listing (Dark Mode)
-
-### Kotlin Prototype
-<img width="267" height="726" alt="image" src="https://github.com/user-attachments/assets/8e332dcc-3e2c-4ba4-9196-fe10ef518fb3" />
-
----
-
-
 
 ---
 
