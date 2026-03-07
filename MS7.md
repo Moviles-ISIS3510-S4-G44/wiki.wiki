@@ -205,6 +205,14 @@ Plus Jakarta Sans was chosen for our Kotlin app because it offers a balance of m
 
 ## 🖼 (iv) Images and Illustrations
 
+The images used in the interface correspond to **the products being traded in the marketplace**, such as textbooks, electronics, and study materials.  
+These images help users quickly understand what is being sold and improve the browsing experience by providing clear visual previews of each listing.
+
+![Marketplace Images](https://drive.google.com/uc?export=view&id=1s4GU6XgJa66qwS9lb_xIomFr_9AiJLO0)
+
+![Marketplace Images](https://drive.google.com/uc?export=view&id=1Y2jjYRLTUeWspPbXb9mipWtbinThdTWm)
+
+
 ---
 
 ## 📱 (v) UI Prototype
@@ -213,6 +221,14 @@ Plus Jakarta Sans was chosen for our Kotlin app because it offers a balance of m
 ---
 
 ## 🧭 (vi) Navigational Patterns
+
+The application uses a **bottom navigation bar** as the main navigation structure, allowing users to quickly access the core sections of the marketplace.
+
+The navigation includes five main sections: **Home, Search, Sell, Messages, and Profile**.  
+Each section is represented by an icon and label, while the active section is highlighted using a **rounded background indicator**.
+
+This navigation pattern provides **fast access to the main marketplace functions** and maintains a consistent navigation experience across all screens.
+
 
 ---
 
