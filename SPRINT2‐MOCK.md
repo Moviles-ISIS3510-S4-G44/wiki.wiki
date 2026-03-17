@@ -252,3 +252,52 @@ We implement **six design patterns** (one per teammate).
 - **External Service (Firestore)**: NoSQL document storage for all persistent application data.
 
 
+
+
+---
+
+# Individual Reflection – Analytics Pipeline Team Member
+
+**Member:** Yesid Steven Piñeros Piñeros (Flutter / Analytics Pipeline)
+**Sprint:** Sprint 2 – App Implementation
+**Date:** March 2026
+
+## 🤖 Use of AI Support
+To improve clarity, structure, and completeness of the analytics pipeline documentation, AI tools were used as writing support. The AI helped:
+- Organize and standardize the event taxonomy table.
+- Improve grammar and readability of the pipeline rationale.
+- Structure the data flow diagram and processing logic examples.
+
+All core analytical decisions — event schema design, BQ mapping, Firestore storage model, and privacy strategy — were defined, discussed, and validated by me as the analytics pipeline owner.
+
+The AI did not generate the pipeline design, the BQ logic, or the architectural decisions.
+
+## What I did in Sprint 2
+
+My role this sprint was **Analytics Pipeline (AP) owner** for the Flutter team. My specific contributions were:
+
+- **Designed the full event taxonomy**: Defined all events (`login`, `signup`, `session_start`, `session_end`, `view_enter`, `view_exit`, `portfolio_update`, `notification_open`), their trigger conditions, key fields, and which BQs each event supports.
+- **Defined the event document schema**: Established the standardized JSON structure for Firestore event documents, including `uid`, `event`, `ts`, and `meta` fields with typed sub-fields (`sessionId`, `viewName`, `dwell`, `duration`, `cohort`).
+- **Implemented the `logEvent()` function in Flutter**: Wrote the function that writes events to the Firestore `events` collection with server-side timestamps.
+- **Mapped all 6 BQs to measurable metrics**: Linked each business question to required events, aggregation logic, time windows, and visualization types.
+- **Documented the dual-storage model**: Explained the design decision to use both raw `events` (for historical analysis) and derived `users/{uid}` fields (for fast queries).
+- **Wrote the processing logic examples**: Provided concrete Firestore query logic for BQ1 (inactive users), BQ2 (average session), and BQ3 (80% usage).
+- **Coordinated privacy compliance**: Ensured no PII is stored in events — only `uid` is used as the identity reference.
+
+## What went well
+
+- The event schema was designed upfront and adopted consistently across both Flutter and Kotlin apps, which made integration straightforward.
+- The dual-storage model (raw events + derived fields) significantly simplified BQ query complexity — fast snapshot reads from `users/{uid}` and historical queries from `events`.
+- Having clear BQ-to-event mappings from the start prevented ambiguity during implementation.
+
+## What was challenging
+
+- Defining session boundaries was the hardest part. A "session" has no explicit start/end in a mobile app by default — I had to define session rules (foreground/background events, 30-minute inactivity threshold) and make sure both platforms respected them.
+- The 80% usage-time BQ (Type 3) required tracking `dwell` time per view, which meant adding `view_enter` and `view_exit` events that weren't in the original design. This required coordination with the architecture team to instrument all screen transitions.
+
+## What I would improve for Sprint 3
+
+- Add real-time dashboard visualizations directly in the app instead of just the Firebase console.
+- Add Firestore composite indexes for the most frequent BQ queries to reduce latency.
+- Define a formal event versioning strategy so future schema changes don't break historical queries.
+- Implement a data validation layer that rejects malformed events before they are stored.
