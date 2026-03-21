@@ -770,4 +770,9 @@ This diagram shows the app’s layered MVVM architecture and end-to-end data flo
 - **Reliability**: validation, fallback behavior, controlled failure modes.
 - **Usability**: context-aware behavior and relevance-ranked search.
 ---
-Puedes ver el [Backlog](https://github.com/orgs/Moviles-ISIS3510-S4-G44/projects/1/views/1) aquí.
+
+# Ethics Video
+
+Link of [Sprint 2 ethics video](https://) here.
+
+You can check the [Backlog](https://github.com/orgs/Moviles-ISIS3510-S4-G44/projects/1/views/1) here.
