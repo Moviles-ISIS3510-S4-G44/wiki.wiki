@@ -1,7 +1,41 @@
 # Business questions
 
-> List all the business questions that you will implement with their
-respective type (and rationale). (WIKI)
+1. **What are the students with the best reputation?**  
+
+   **Type:** Type 2  
+
+   **Rationale:** Helps users identify trustworthy peers, improving safety and reliability in day-to-day marketplace interactions.
+
+2. **What are the most viewed products of the week?**  
+
+   **Type:** Type 2, Type 4, Type *  
+
+   **Rationale:** Surfaces trending items quickly, improving discovery and increasing user engagement. In addition, information can be sold to manufacturers
+
+3. **What categories does this user visit the most?**  
+
+   **Type:** Type 2
+
+   **Rationale:** Enables personalized recommendations (e.g., “Based on your interests”), improving relevance of the home feed.
+
+4. **How many listings were created per day in the last week?**  
+
+   **Type:** Type 1  
+
+   **Rationale:** Tracks platform activity trends and helps detect growth patterns, peaks, or drops in usage.
+
+5. **What is the average time required for a seller to create and publish a listing?**  
+
+   **Type:** Type 1 and 3 (type *)
+
+   **Rationale:** Measures internal workflow efficiency and helps identify bottlenecks in the listing creation process using that specific feature.
+
+6. **What percentage of listing creation attempts fail due to system errors?**  
+
+   **Type:** Type 1  
+
+   **Rationale:** Monitors platform reliability and internal process quality to detect technical issues early.
+
 
 # Features
 
@@ -51,7 +85,7 @@ This location context helps users make better purchasing decisions.
 
 
 # Analytics stack design
-
+Todavia no le se aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
 # Solution Architecture and rationale
 
