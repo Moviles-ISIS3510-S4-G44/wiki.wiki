@@ -76,6 +76,7 @@ The app records user interactions with listings, specifically tracking which pub
 This interaction data is then used to generate a personalized “Based on your activity” section on the Home screen, where the top 4 most visited listings are displayed.
 
 This feature enhances UX by leveraging user behavior to provide more relevant and personalized content.
+
 ---
 
 ## 6) External Service Integration (Google Maps)
