@@ -773,6 +773,6 @@ This diagram shows the app’s layered MVVM architecture and end-to-end data flo
 
 # Ethics Video
 
-Link of [Sprint 2 ethics video](https://www.youtube.com/watch?v=0_vUydHCjOk) here.
+Link of [Sprint 2 ethics video](https://youtu.be/XCaaVICGnwg) here.
 
 You can check the [Backlog](https://github.com/orgs/Moviles-ISIS3510-S4-G44/projects/1/views/1) here.
