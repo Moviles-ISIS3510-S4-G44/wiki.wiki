@@ -70,7 +70,7 @@ This avoids unnecessary failures and improves usability.
 
 ---
 
-5) Type-2 Analytics (User Activity Tracking)
+## 5) Type-2 Analytics (User Activity Tracking)
 
 The app records user interactions with listings, specifically tracking which publications each user has visited and how often.
 This interaction data is then used to generate a personalized “Based on your activity” section on the Home screen, where the top 4 most visited listings are displayed.
