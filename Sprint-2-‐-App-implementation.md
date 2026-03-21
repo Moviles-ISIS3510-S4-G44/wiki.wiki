@@ -769,3 +769,5 @@ This diagram shows the app’s layered MVVM architecture and end-to-end data flo
 - **Scalability**: feature growth without major structural rewrites.
 - **Reliability**: validation, fallback behavior, controlled failure modes.
 - **Usability**: context-aware behavior and relevance-ranked search.
+---
+[Backlog](https://github.com/orgs/Moviles-ISIS3510-S4-G44/projects/1/views/1)
