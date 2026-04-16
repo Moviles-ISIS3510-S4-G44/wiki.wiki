@@ -2,11 +2,10 @@
 ## Jetpack Compose
 * Isaac David Bermudez.
 * Santiago Tenjo.
-* Diego Rodriguez.
 ## Flutter
 * Yesid Piñeros.
-* Louise Fussien.
 * Maria Camila Martinez.
+* Diego Rodriguez.
 # Deliverables>
 ## Sprint 1:
 * [MS2](https://github.com/Moviles-ISIS3510-S4-G44/wiki/wiki/MS2)
