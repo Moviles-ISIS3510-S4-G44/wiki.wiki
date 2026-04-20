@@ -8,7 +8,7 @@
 
 2. **What are the most viewed products of the week?**  
 
-   **Type:** Type 2, Type 4, Type *  
+   **Type:** Type 2  
 
    **Rationale:** Surfaces trending items quickly, improving discovery and increasing user engagement. In addition, information can be sold to manufacturers
 
