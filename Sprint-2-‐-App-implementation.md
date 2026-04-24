@@ -18,7 +18,7 @@
 
    **Rationale:** Enables personalized recommendations (e.g., “Based on your interests”), improving relevance of the home feed.
 
-4. **How many listings were created per day in the last week?**  
+4. **How has listing creation evolved over time, and how does the trend change by daily, weekly, or monthly aggregation? (Yesid Piñeros)**  
 
    **Type:** Type 1  
 
