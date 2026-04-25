@@ -537,27 +537,86 @@ It improves the app by reducing repeated backend calls, allowing previously load
 
 Implemented by **Maria Camila Martínez**.
 
-The Flutter app is also incorporating a **Least Recently Used (LRU)** caching strategy for recently accessed listings.
+This strategy stores the most recently viewed listings using a **Least Recently Used (LRU)** approach. The list is persisted with `SharedPreferences` and has a maximum size of 8 listings.
 
-This strategy focuses on listings that the user has recently opened or interacted with. Instead of treating all cached listings equally, the LRU cache prioritizes items that are more likely to be accessed again soon.
+When a user opens a listing detail, that listing is added to the front of the recently viewed list. If the listing was already stored, it is removed from its previous position and moved to the front. If the list exceeds the maximum size, the oldest listing is removed.
 
 #### Main responsibilities
 
-- Keep recently viewed listings easily available.
-- Limit memory usage with a fixed cache size.
-- Evict the least recently used listing when the cache reaches capacity.
-- Improve access time for high-frequency navigation flows.
+- Store recently viewed listings locally.
+- Keep the most recent listing at the front of the list.
+- Avoid duplicated listings.
+- Limit the list to a maximum of 8 items.
+- Display the recently viewed listings in the Home screen.
+
+#### Technical decisions
+
+The LRU cache is implemented across the following files:
+
+| File | Responsibility |
+|---|---|
+| `recently_viewed_storage.dart` | Persists the LRU list in `SharedPreferences` |
+| `recently_viewed_repository.dart` | Provides a repository layer for recently viewed listings |
+| `listing_detail_viewmodel.dart` | Adds a listing to the LRU list when it is opened |
+| `home_viewmodel.dart` | Exposes the `recentlyViewed` list to the UI |
+| `recently_viewed_section.dart` | Displays the section in the Home screen |
+| `home_view.dart` | Inserts the section and refreshes it after returning from detail |
+| `main.dart` | Registers the required providers |
+
+The storage class defines a fixed maximum size:
+
+```dart
+static const int maxSize = 8;
+```
+
+When adding a listing, the implementation first removes any previous occurrence of the same listing id. This avoids duplicates.
+
+```dart
+current.removeWhere((l) => l.id == listing.id);
+```
+
+Then, the listing is inserted at the beginning of the list.
+
+```dart
+current.insert(0, listing);
+```
+
+Finally, the list is trimmed to keep only the most recent 8 listings.
+
+```dart
+final trimmed = current.take(maxSize).toList();
+```
 
 #### Why this strategy was used
 
-A marketplace app usually has repeated navigation patterns. Users often open a product, go back, compare it with another one, and return to previous listings. An LRU cache is useful for this because it favors the most recently accessed data.
+This strategy was selected because users often revisit listings they recently opened. In a marketplace app, users commonly compare products, go back to previous items, and reopen listings before making a decision.
 
-This strategy improves:
+The LRU cache improves the app by making recently viewed listings easy to access from the Home screen.
 
-- Product detail navigation.
-- Back-and-forth browsing.
-- Perceived speed when revisiting listings.
-- Memory control, because the cache has a bounded size.
+It also keeps storage controlled because the list has a fixed maximum size instead of growing indefinitely.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| LRU strategy | Prioritizes listings the user recently viewed | Older listings are removed automatically |
+| Maximum size of 8 | Keeps storage small and controlled | Only a limited browsing history is kept |
+| `SharedPreferences` | Simple persistence for a small list | Not suitable for large browsing histories |
+| Remove duplicates by id | Keeps the list clean | Requires stable listing ids |
+| Home section integration | Improves navigation and discovery | Adds one more UI section to maintain |
+
+#### Current behavior
+
+The LRU flow works as follows:
+
+1. The user opens a listing detail.
+2. `listing_detail_viewmodel.dart` adds the listing to the recently viewed cache.
+3. `recently_viewed_storage.dart` stores the updated list.
+4. `home_viewmodel.dart` loads the recently viewed listings.
+5. `recently_viewed_section.dart` displays them in the Home screen.
+6. When the user returns from a listing detail, `home_view.dart` refreshes the section.
+
+This creates a persistent recently viewed section that remains available even after closing and reopening the app.
 
 ---
 
