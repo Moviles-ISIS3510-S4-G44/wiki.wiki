@@ -289,16 +289,190 @@ These strategies improve responsiveness by preventing network calls, storage ope
 
 ## 5. Local Storage Strategy
 
-### 5.1 Strategy
+### 5.1 Overview
 
-Implemented in the **smart search feature** using **Room**, with two tables:
+The Flutter app implements local storage using three different mechanisms, depending on the type of data that needs to be persisted.
 
-- **`listings` (`ListingEntity`)** — stores each product's data along with its precomputed **embedding vector** (generated when the listing is published). This makes semantic search fully offline.
-- **`search_cache` (`SearchCacheEntity`)** — stores results per normalized query string: serialized result IDs, the parsed Groq intent filters, and a timestamp.
+The local storage strategies implemented are:
 
-### 5.2 Justification
+| Strategy | Responsibility | Implemented by |
+|---|---|---|
+| `sqflite` | Stores favorite listings in a local SQLite database | Maria Camila Martínez |
+| `SharedPreferences` | Stores cached listing summaries and last update timestamp | Maria Camila Martínez |
+| `flutter_secure_storage` | Stores the authentication access token securely | Maria Camila Martínez |
 
-Storing embedding vectors alongside listings in Room means semantic ranking never requires a network call — all cosine similarity comparisons happen locally. A separate cache table keyed by normalized query avoids recomputing embeddings and re-calling Groq for repeated searches, which is especially valuable given the Groq API has rate limits and introduces latency.
+---
+
+### 5.2 Favorite Listings Storage with sqflite
+
+Implemented by **Maria Camila Martínez**.
+
+This strategy stores the user's favorite listings locally using `sqflite`. A local SQLite database is created with a `favorites` table, where each row represents one favorite listing.
+
+This allows the app to persist favorite listings on the device and retrieve them even after the app is closed.
+
+#### Main responsibilities
+
+- Create and open the local favorites database.
+- Store favorite listings.
+- Retrieve all favorite listings.
+- Check whether a listing is already marked as favorite.
+- Delete listings from favorites.
+
+#### Technical decisions
+
+The database is called `favorites.db` and contains a table named `favorites`.
+
+Each favorite listing stores the main information required to display it again:
+
+| Field | Purpose |
+|---|---|
+| `id` | Identifies the listing and works as the primary key |
+| `title` | Displays the listing name |
+| `price` | Displays the listing price |
+| `imageUrl` | Allows the listing image to be loaded |
+| `category` | Displays the listing category |
+| `location` | Stores the listing location when available |
+
+The listing `id` is defined as the primary key to avoid duplicated favorite listings.
+
+The insert operation uses:
+
+```dart
+conflictAlgorithm: ConflictAlgorithm.replace
+```
+
+This means that if the same listing is inserted again, the existing record is replaced instead of creating a duplicate.
+
+#### Why this strategy was used
+
+This strategy was selected because favorite listings are structured data and need to be queried, inserted, checked, and deleted individually.
+
+`sqflite` is appropriate for this case because it provides a real local database and supports operations such as filtering by listing id.
+
+It improves the app by allowing users to keep their favorite listings locally, making the feature persistent across app sessions.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| `sqflite` | Supports structured local data | Requires database schema management |
+| Local SQLite table | Allows querying favorites by id | More setup than simple key-value storage |
+| `id` as primary key | Prevents duplicated favorites | Requires each listing to have a stable id |
+| `ConflictAlgorithm.replace` | Simplifies repeated inserts | Overwrites previous stored values |
+
+---
+
+### 5.3 Token Storage with flutter_secure_storage
+
+Implemented by **Maria Camila Martínez**.
+
+This strategy stores the authentication access token using `flutter_secure_storage`.
+
+The token is saved under a fixed key and can be retrieved later to restore the user session or authenticate requests.
+
+#### Main responsibilities
+
+- Save the access token after login.
+- Retrieve the stored token when the app needs authentication.
+- Clear the token when the user logs out or the session is removed.
+
+#### Technical decisions
+
+The access token is stored using:
+
+```dart
+static const _keyAccessToken = 'access_token';
+```
+
+The `TokenStorage` class wraps the secure storage dependency, keeping token persistence separated from the authentication repository and services.
+
+#### Why this strategy was used
+
+This strategy was selected because authentication tokens are sensitive data and should not be stored in plain local storage.
+
+`flutter_secure_storage` is more appropriate than `SharedPreferences` for this case because it uses secure platform storage mechanisms.
+
+It improves the app by allowing persistent login while keeping the access token protected.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| `flutter_secure_storage` | More secure for sensitive data | Slightly more complex than `SharedPreferences` |
+| Fixed token key | Simple token retrieval | Only stores one active token |
+| Storage wrapper class | Separates persistence from auth logic | Adds an extra abstraction layer |
+
+---
+
+### 5.4 Listing Cache Storage with SharedPreferences
+
+Implemented by **Maria Camila Martínez**.
+
+This strategy stores cached marketplace listing summaries using `SharedPreferences`. Listings are serialized as JSON and saved locally with a timestamp of the last update.
+
+This local storage mechanism is used to support the caching strategy described in the caching section.
+
+#### Main responsibilities
+
+- Save cached listing summaries.
+- Retrieve cached listings.
+- Store the last cache update timestamp.
+- Clear cached listings when necessary.
+- Decode cached JSON using `compute`.
+
+#### Technical decisions
+
+The cache stores the listings under a fixed key and stores the last update timestamp under a separate key.
+
+The cached fields are all the fields defined in `ListingSummary`.
+
+Manual JSON serialization is used to control how listing summaries are stored and reconstructed.
+
+#### Why this strategy was used
+
+This strategy was selected because listing summaries are lightweight and do not require complex queries.
+
+`SharedPreferences` is appropriate for this case because the data is stored as a simple key-value pair and can be quickly retrieved when the app needs cached listing data.
+
+It improves the app by supporting faster access to previously loaded listings and partial offline behavior.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| `SharedPreferences` | Simple persistent key-value storage | Not ideal for large datasets |
+| JSON serialization | Lightweight and portable | Requires manual mapping |
+| Timestamp storage | Enables freshness validation | Requires defining expiration rules |
+| `compute` for decoding | Avoids blocking the UI | Adds isolate creation overhead |
+
+---
+
+### 5.5 Storage Selection Analysis
+
+Each local storage mechanism was selected according to the type of data being persisted.
+
+| Data type | Storage mechanism | Reason |
+|---|---|---|
+| Favorite listings | `sqflite` | Structured data that requires insert, delete, query, and lookup operations |
+| Access token | `flutter_secure_storage` | Sensitive data that requires secure storage |
+| Cached listings | `SharedPreferences` | Lightweight key-value cached data |
+
+The app does not use a single storage solution for all cases because each type of data has different requirements.
+
+Favorites need database-like operations, tokens need secure storage, and cached listing summaries only need simple persistent key-value storage.
+
+---
+
+### 5.6 Summary
+
+The Flutter local storage strategy combines:
+
+1. `sqflite` for favorite listings.
+2. `flutter_secure_storage` for authentication tokens.
+3. `SharedPreferences` for cached listings.
+
+Together, these strategies allow the app to persist user data, maintain authentication state, and reuse previously loaded marketplace data while keeping each storage decision aligned with the type and sensitivity of the stored information.
 
 ---
 
