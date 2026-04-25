@@ -29,10 +29,9 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
  
 ### New in Sprint 3
  
-| # | Feature | Description | Status |
-|---|---------|-------------|--------|
-| 7 | | | ✅ |
-| 8 | | | ✅ |
+# | Feature | Description | Status
+-- | -- | -- | --
+7 | Context Awareness (Proximity) | The app uses the device GPS to compute real-time distances from the user to every listing. On the home screen, a dedicated "Near You" section surfaces listings within a 2 km radius, sorted closest-first, with zero extra GPS calls — distances are calculated once and reused across all home sections (Featured, Top Interactions, Near You, listing cards). In listing detail, the exact distance is shown inline. The map view renders the listing pin alongside the user's live position. | ✅
  
 ---
  
