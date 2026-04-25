@@ -790,7 +790,11 @@ Since both the Groq API call and the TFLite embedding computation add latency, r
 | Jetpack Compose | Smart search results | Cache-first + background refresh (Room) | Low latency + freshness for smart search |
  
 ---
+
+## Ethics Video
+
+Link: https://youtu.be/2gl4Gi24q-Q
  
 ## App Distribution
  
-APK
+APK: 
