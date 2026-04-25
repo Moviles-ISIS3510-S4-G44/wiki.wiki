@@ -166,7 +166,8 @@ This approach ensures that the app maintains usability, reduces perceived failur
 
 ### 3.8 Evidence (screenshots / GIFs)
 
-> Insert images or GIFs showing offline/online transitions per feature.
+Offline Map Response:
+<img width="782" height="1600" alt="mapNoInternet" src="https://github.com/user-attachments/assets/12755c1f-c761-4526-bd56-7373ddee6557" />
 
 ---
 
