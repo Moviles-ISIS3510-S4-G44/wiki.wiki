@@ -49,35 +49,122 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 5 | What times of day are listing visits most concentrated? | | Type 3 |
 
 ---
-
 ## 3. Eventual Connectivity
 
 ### 3.1 Strategy
 
-The app applies **graceful degradation** instead of hard failures across all major features. The core principle is: when offline, keep the user informed and unblocked; when back online, resume seamlessly without requiring manual intervention. Some features allow caching strategies to allow being used (ej, opening a listing) when connection drops.
+The app applies **graceful degradation** instead of hard failures across all major features. The core principle is: when offline, keep the user informed and unblocked; when back online, resume seamlessly without requiring manual intervention.
+
+Across both Flutter and Kotlin implementations, the app avoids breaking the user experience when connectivity is lost. Instead of relying entirely on real-time network access, the system leverages local storage and caching to preserve usability.
+
+---
 
 ### 3.2 Coverage per Feature
 
 | Feature | Applied Strategy |
 |---------|------------------|
-| Authentication | **Online-gated + persistent local session**: login/signup only when connected (`runWhenOnline` + `OfflineBanner`), but the session is saved in `SharedPreferences` so the app reopens without re-auth. Token is refreshed automatically via `TokenAuthenticator` on 401. |
-| Camera / Listings | **Graceful UI degradation**: listing creation is allowed from the UI even without connection, with a message indicating it will sync. Image is held in memory locally. No persistent queue (WorkManager) yet, so this is currently UX-level eventual connectivity. |
-| Search + Ranking | **Offline-first with Room + query cache + hybrid local ranking**: listings and embeddings stored in Room, query results cached in `search_cache` (TTL 10 min), immediate emission from cache/local data and background recomputation. If Groq intent parsing fails, local search continues unaffected. |
-| Google Maps | **Controlled offline degradation**: if no internet, map tiles are not rendered and an informative in-app message is shown. When online, the map displays the listing marker, the user's location, and auto-adjusts the camera to frame both points. |
-| Activity Tracking | **Best-effort non-blocking**: interaction events are recorded locally and synced when connection is available. Network failures do not interrupt the main browsing flow. |
+| Authentication | **Online-gated + persistent local session**: login/signup only when connected, but the session is stored locally (Flutter: `flutter_secure_storage`, Kotlin: `SharedPreferences`) so the app can reopen without requiring re-authentication. |
+| Camera / Listings | **Graceful UI degradation**: listing creation is allowed from the UI even without connection, with user feedback indicating that the action depends on connectivity. |
+| Listings (Browsing) | **Cache-based fallback**: previously loaded listings are stored locally (Flutter: `SharedPreferences`, Kotlin: `Room`) and displayed when offline. |
+| Images | **Local image caching**: images are cached and reused, avoiding repeated downloads and allowing previously loaded content to be displayed offline. |
+| Search + Ranking | **Offline-capable behavior**: Kotlin uses Room + query cache + hybrid local ranking. Flutter relies on cached listings and avoids blocking navigation when network-dependent features fail. |
+| Google Maps | **Controlled offline degradation**: if no internet, map tiles are not rendered and an informative message is shown instead of a blank screen. |
+| Activity Tracking | **Best-effort non-blocking**: interactions are recorded without blocking the UI. Failures do not interrupt the user flow. |
 
-### 3.3 Justification
+---
+
+### 3.3 Connectivity Detection and Monitoring (Flutter)
+
+The Flutter app actively monitors connectivity using:
+
+- `connectivity_plus` to detect network type.
+- `internet_connection_checker_plus` to verify real internet access.
+- A `Stream` to listen to connectivity changes in real time.
+
+This allows the app to:
+
+- Detect when the user goes offline or comes back online.
+- Update the UI accordingly (e.g., showing an offline banner).
+- Prevent network-dependent actions when there is no connection.
+
+---
+
+### 3.4 Behavior by Scenario
+
+#### Scenario 1: User opens the app without internet
+
+- The app shows an offline indicator.
+- Network requests are not executed.
+- Cached listings and images are displayed (if available).
+- The user can still navigate previously loaded content.
+
+#### Scenario 2: User loses connection during usage
+
+- The app detects the change through connectivity monitoring.
+- The UI updates to reflect the offline state.
+- Ongoing or future network calls fail gracefully or are prevented.
+- The user can continue interacting with already loaded data.
+
+#### Scenario 3: User regains connection
+
+- The app detects reconnection automatically.
+- Network operations are enabled again.
+- Fresh data is fetched from the backend.
+- Local caches are updated.
+
+---
+
+### 3.5 Integration with Caching and Local Storage
+
+The connectivity strategy is tightly integrated with caching and local storage mechanisms.
+
+When the device is offline:
+
+- Cached listings stored locally (Flutter: `SharedPreferences`, Kotlin: `Room`) are used to display data.
+- Cached images are reused instead of being downloaded again.
+- The user can still view listing cards and previously visited content.
+
+When the device reconnects:
+
+- The app resumes network requests.
+- Fresh listings are fetched.
+- The local cache is updated.
+
+This integration ensures that the app does not depend entirely on real-time connectivity and maintains partial functionality in offline scenarios.
+
+---
+
+### 3.6 Justification
 
 These scenarios were prioritized based on their impact on core user journeys:
 
-1. **Authentication** is the app entry point — a hard failure here causes immediate churn.
-2. **Search + Ranking** is the primary discovery flow — users expect instant results, so a fast local fallback is critical.
-3. **Google Maps** was previously showing a blank screen offline, which reads as a crash and damages trust.
-4. **Camera/Listings** and **Activity Tracking** can degrade gracefully as long as the UI stays responsive and informative.
+1. **Authentication** is the app entry point — a failure here prevents any access.
+2. **Listings and Search** are the main discovery flows — users expect fast and continuous interaction.
+3. **Images and Maps** are critical for user trust — blank or broken views reduce reliability perception.
+4. **Activity Tracking and Listing Creation** can degrade gracefully without affecting navigation.
 
-The strategy focuses on reducing three UX risks: **(a) the app appears broken**, **(b) the user loses context**, and **(c) the user cannot complete basic navigation or discovery**. The app is designed to be usable offline-first where possible, and transparent about online dependencies where they truly exist.
+The strategy focuses on reducing three UX risks:
 
-### 3.4 Evidence (screenshots / GIFs)
+- The app appears broken.
+- The user loses context.
+- The user cannot navigate or explore content.
+
+By combining connectivity detection, caching, and local storage, the app remains usable and predictable even under unstable network conditions.
+
+---
+
+### 3.7 Summary
+
+The app implements a unified eventual connectivity strategy across Flutter and Kotlin based on:
+
+- Graceful degradation of features.
+- Real-time connectivity monitoring.
+- Use of local storage and caching as fallback.
+- Automatic recovery when connection is restored.
+
+This approach ensures that the app maintains usability, reduces perceived failures, and provides a consistent experience across platforms.
+
+### 3.8 Evidence (screenshots / GIFs)
 
 > Insert images or GIFs showing offline/online transitions per feature.
 
