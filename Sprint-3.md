@@ -197,6 +197,7 @@ Both platforms avoid blocking the UI thread by using platform-appropriate concur
 | Flutter | `Isolate` (`compute`) | JSON decoding outside the main thread | Maria Camila Martínez |
 | Jetpack Compose | Parallel Coroutines (`async/await` + `Dispatchers.IO`) | Concurrent Groq API call and TFLite embedding generation in smart search | Diego Rodriguez |
 | Jetpack Compose | `debounce` + `collectLatest` | Search input backpressure and cancellation of stale jobs | Diego Rodriguez |
+||||
  
 ---
  
@@ -379,8 +380,20 @@ Both run on `Dispatchers.IO` and are awaited together before ranking is computed
 Intent parsing (network) and embedding generation (CPU) are independent, so running them sequentially would unnecessarily add their latencies. Parallelizing them bounds total latency to the slower of the two. The debounce + `collectLatest` pattern prevents stale results from overwriting newer ones and avoids redundant API calls while the user is still typing.
  
 ---
+
+###  4.8 Parallel execution strategy during the authentication process
+
+Implemented by **Santiago Tenjo**
+
+In the AuthViewModel, we use async with Dispatchers.IO to trigger both tasks. The total waiting time for the user is reduced to the duration of the slowest task, rather than the sum of both. 
+
+
+
+#### Why this strategy was used
+
+Authentication and location retrieval involve external hardware (GPS) and network latency. Executing them sequentially would create a poor user experience. By using async/await, the app remains responsive, and the "Login" process feels significantly faster
  
-### 4.8 Summary
+### 4.9 Summary
  
 | Platform | Operation | Strategy |
 |----------|-----------|----------|
