@@ -158,8 +158,20 @@ This approach ensures that the app maintains usability, reduces perceived failur
 ### 3.8 Evidence (screenshots / GIFs)
  
 Offline Map Response:
- 
+Flutter: 
 <img width="20%" alt="mapNoInternet" src="https://github.com/user-attachments/assets/12755c1f-c761-4526-bd56-7373ddee6557" />
+
+Kotlin:
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/8781e969-d1ad-48aa-8736-fa03e3cdd0d4" />
+
+Profile Tab response:
+<img width="1080" height="2340" alt="image" src="https://github.com/user-attachments/assets/13d10ea5-c7b3-4eb1-9ac8-bd527f72785a" />
+
+Create Listing response:
+<img width="738" height="1600" alt="image" src="https://github.com/user-attachments/assets/fbcfc0c9-2eef-4bd5-8ed9-cb60af4b9465" />
+
+
+
 ---
  
 ## 4. Multi-threading / Concurrency Strategy
