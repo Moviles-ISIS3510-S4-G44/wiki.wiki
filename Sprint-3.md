@@ -85,18 +85,203 @@ The strategy focuses on reducing three UX risks: **(a) the app appears broken**,
 
 ## 4. Multi-threading / Concurrency Strategy
 
-### 4.1 Strategy
+### 4.1 Overview
 
-Implemented in the **smart search feature**. When the user types a query, two independent operations are launched in parallel using `coroutineScope`:
+The Flutter app uses different concurrency strategies to avoid blocking the UI thread while executing asynchronous operations such as authentication, location retrieval, connectivity monitoring, caching, category loading, image upload, and user interaction tracking.
 
-- `async { parseSearchIntent(query) }` — calls the Groq API (Gemma) to extract structured filters from the natural language query.
-- `async { semanticSearchEngine.getEmbedding(query) }` — runs the on-device TFLite model (all-MiniLM-L6-v2) to generate the query embedding.
+The main strategies used in the Flutter subteam are:
 
-Both run on `Dispatchers.IO` and are awaited together before ranking is computed. In the UI layer, the search input uses `debounce(500ms)` + `distinctUntilChanged()` + `collectLatest` to cancel in-flight searches when the user keeps typing.
+| Strategy | Responsibility | Implemented by |
+|---|---|---|
+| `Future` | Represents asynchronous operations that return a value later | Maria Camila Martínez / Yesid Piñeros |
+| `async/await` | Handles asynchronous service and repository calls in a readable way | Maria Camila Martínez / Yesid Piñeros |
+| `Future handler` | Handles success, error, and completion callbacks without blocking the UI | Yesid Piñeros |
+| `Stream` | Listens continuously to connectivity changes | Maria Camila Martínez |
+| `Isolate` | Moves JSON decoding work outside the main UI thread | Maria Camila Martínez |
 
-### 4.2 Justification
+---
 
-Intent parsing (network) and embedding generation (CPU) are independent, so running them sequentially would unnecessarily add their latencies. Parallelizing them bounds total latency to the slower of the two. The debounce + `collectLatest` pattern prevents stale results from overwriting newer ones and avoids redundant API calls while the user is still typing.
+### 4.2 Future and async/await in Auth and Location
+
+Implemented by **Maria Camila Martínez**.
+
+The app uses `Future` and `async/await` in authentication and location-related operations. These operations depend on external resources such as secure token storage, backend services, and device location services, so they cannot be executed synchronously.
+
+In the authentication repository, `async/await` is used to retrieve the stored token and then request the current user profile from the backend.
+
+```dart
+Future<AppUser> getMyProfile() async {
+  final token = await tokenStorage.getToken();
+  if (token == null) throw Exception('No hay sesión activa');
+
+  final userDto = await authService.getCurrentUser(token);
+  return AppUser(
+    id: userDto.id,
+    name: userDto.name,
+    email: userDto.email,
+    rating: userDto.rating,
+  );
+}
+```
+
+In the location repository, a `Future` is returned because the current position is obtained asynchronously from the device location service.
+
+```dart
+Future<Position?> getCurrentPosition() {
+  return _locationService.getCurrentPosition();
+}
+```
+
+#### Why this strategy was used
+
+This strategy was used because authentication and location operations may take time and should not block the UI. Using `Future` and `async/await` allows the app to wait for the result while keeping the interface responsive.
+
+It also keeps the code readable, especially when multiple asynchronous steps depend on each other, such as reading a token and then calling the backend.
+
+---
+
+### 4.3 Future and async/await in Categories, Images, and Listings
+
+Implemented by **Yesid Piñeros**.
+
+The app also uses `Future` and `async/await` in category, image, and listing-related repositories and services.
+
+For example, categories are requested from the category API service and then mapped from DTOs into domain objects.
+
+```dart
+Future<List<Category>> getCategories() async {
+  final categoryDtos = await _categoryApiService.getCategories();
+  return categoryDtos.map(_toCategory).toList();
+}
+```
+
+Image uploads also return a `Future`, because uploading files is an asynchronous operation that depends on network availability and backend response time.
+
+```dart
+Future<List<String>> uploadListingImages(List<XFile> images) {
+  return _imageUploadService.uploadListingImages(images);
+}
+```
+
+#### Why this strategy was used
+
+These operations depend on external services and may take time to complete. Using `Future` allows the app to continue running while waiting for the backend response.
+
+This prevents blocking the main thread during API requests, image uploads, or category loading.
+
+---
+
+### 4.4 Future Handler for Interaction Tracking
+
+Implemented by **Yesid Piñeros**.
+
+The app uses a `Future handler` in the listing detail flow to register user interactions without interrupting navigation.
+
+```dart
+void _registerInteraction(String listingId) {
+  _interactionRepository
+      .registerInteraction(listingId: listingId)
+      .then((_) {
+        debugPrint('Interaction registered for listing $listingId');
+      })
+      .catchError((error) {
+        debugPrint('Failed to register interaction: $error');
+      })
+      .whenComplete(() {
+        debugPrint('_registerInteraction complete');
+      });
+}
+```
+
+This implementation uses:
+
+- `.then()` to handle the successful completion of the operation.
+- `.catchError()` to handle failures.
+- `.whenComplete()` to execute logic after the operation finishes, regardless of success or failure.
+
+#### Why this strategy was used
+
+This strategy was used because interaction tracking should not block the user flow. When a user opens a listing, the app can register the interaction in the background while the user continues browsing.
+
+If the registration fails, the error is logged, but the main functionality of viewing the listing is not affected.
+
+---
+
+### 4.5 Stream for Connectivity Monitoring
+
+Implemented by **Maria Camila Martínez**.
+
+The app uses a `Stream` in the connectivity service to continuously listen to changes in the device connection status.
+
+This is used as part of the eventual connectivity strategy with:
+
+- `connectivity_plus`
+- `internet_connection_checker_plus`
+
+The stream allows the app to react when the user goes online or offline, instead of checking connectivity only once.
+
+#### Why this strategy was used
+
+Connectivity is not a one-time value. It can change while the app is running. A `Stream` is appropriate because it emits multiple values over time.
+
+This allows the app to update UI elements such as offline banners and to prevent network-dependent actions when the device has no real internet access.
+
+---
+
+### 4.6 Isolate for Cache Decoding
+
+Implemented by **Maria Camila Martínez**.
+
+The app uses an isolate through Flutter’s `compute` function when decoding cached listings from JSON.
+
+```dart
+Future<List<ListingSummary>> getListings() async {
+  try {
+    final prefs = await SharedPreferences.getInstance();
+    final raw = prefs.getString(_keyListings);
+    if (raw == null || raw.isEmpty) return [];
+    return await compute(_decodeListings, raw);
+  } catch (e) {
+    debugPrint('ListingCacheStorage.getListings error: $e');
+    return [];
+  }
+}
+```
+
+The decoding function is separated so it can be executed outside the main isolate.
+
+```dart
+static List<ListingSummary> _decodeListings(String raw) {
+  final decoded = jsonDecode(raw) as List<dynamic>;
+  return decoded
+      .map((item) => _summaryFromJson(item as Map<String, dynamic>))
+      .toList();
+}
+```
+
+#### Why this strategy was used
+
+JSON decoding can become expensive when the cached list of products grows. If this work is done directly on the main isolate, it could affect UI responsiveness.
+
+Using `compute` moves the parsing work to a background isolate, allowing the UI to remain smooth while cached data is being processed.
+
+---
+
+### 4.7 Summary
+
+The Flutter app uses concurrency strategies according to the type of operation being executed.
+
+| Operation | Strategy used |
+|---|---|
+| Authentication requests | `Future` + `async/await` |
+| Location retrieval | `Future` |
+| Category loading | `Future` + `async/await` |
+| Image upload | `Future` |
+| Interaction tracking | `Future handler` |
+| Connectivity monitoring | `Stream` |
+| Cache decoding | `Isolate` with `compute` |
+
+These strategies improve responsiveness by preventing network calls, storage operations, location access, and data processing from blocking the main UI thread.
 
 
 
@@ -119,21 +304,155 @@ Storing embedding vectors alongside listings in Room means semantic ranking neve
 
 ## 6. Caching Strategy
 
-### 6.1 Strategy
+## 6. Caching Strategy
 
-Implemented in the **AI-powered search feature** using a **cache-first + background refresh** pattern. On every search:
+### 6.1 Overview
 
-1. The query is normalized.
-2. `search_cache` is checked for an entry matching that exact normalized query.
-3. If a valid entry exists (< 10 min old), cached results are emitted to the UI immediately.
-4. Ranking is recomputed in the background (fresh embedding + Groq call).
-5. The UI is updated with fresh results and the cache entry is overwritten.
+The Flutter app implements caching strategies to improve performance, reduce unnecessary network usage, and provide a smoother user experience when data has already been loaded before.
 
-Entries older than 10 minutes are evicted automatically on each `refreshListings()` call.
+The caching strategies implemented in the Flutter subteam are:
 
-### 6.2 Justification
+| Strategy | Responsibility | Implemented by |
+|---|---|---|
+| Persistent listings cache with `SharedPreferences` | Stores listing summaries locally as JSON | Maria Camila Martínez |
+| Recent listings LRU cache | Keeps recently accessed listings available with bounded memory usage | Maria Camila Martínez |
+| Image caching | Reduces repeated image downloads and improves image loading performance | Yesid Piñeros |
 
-Since both the Groq API call and the TFLite embedding computation add latency, returning cached results first gives the user an instant response on repeated queries. Recomputing in the background ensures results don't go stale. The 10-minute TTL is short enough to reflect new listings appearing in the marketplace while still providing a meaningful performance benefit for frequent searches.
+---
+
+### 6.2 Persistent Listings Cache with SharedPreferences
+
+Implemented by **Maria Camila Martínez**.
+
+This strategy stores marketplace listing summaries locally using `SharedPreferences`. Listings are serialized as JSON and saved under a fixed cache key. The cache also stores the timestamp of the last update, which allows the app to know when the cached data was last refreshed.
+
+This cache is used to keep a local copy of listing data that has already been loaded from the backend. As a result, the app can reuse previously fetched listings instead of depending only on a new network request every time.
+
+#### Main responsibilities
+
+- Save listing summaries locally.
+- Retrieve cached listings when needed.
+- Store the last cache update timestamp.
+- Clear cached listings when necessary.
+- Decode cached JSON in a background isolate using `compute`.
+
+#### Technical decisions
+
+The cache uses manual JSON serialization instead of storing full model objects directly. This gives more control over which fields are persisted and keeps the cached data lightweight.
+
+The cached fields are all the fields defined in `listings_summary`
+
+#### Why this strategy was used
+
+This strategy was selected because listing summaries are small, structured, and frequently reused. `SharedPreferences` is enough for this use case because the cached data is lightweight and does not require complex relational queries.
+
+It improves the app by reducing repeated backend calls, allowing previously loaded listings to be shown faster, and supporting offline behavior.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| `SharedPreferences` | Simple persistent storage | Not ideal for very large datasets |
+| JSON serialization | Lightweight and portable | Requires manual mapping |
+| Timestamp storage | Enables future freshness validation | Requires defining expiration rules |
+| `compute` for decoding | Avoids blocking the UI | Adds isolate creation overhead |
+
+---
+
+### 6.3 Recent Listings LRU Cache
+
+Implemented by **Maria Camila Martínez**.
+
+The Flutter app is also incorporating a **Least Recently Used (LRU)** caching strategy for recently accessed listings.
+
+This strategy focuses on listings that the user has recently opened or interacted with. Instead of treating all cached listings equally, the LRU cache prioritizes items that are more likely to be accessed again soon.
+
+#### Main responsibilities
+
+- Keep recently viewed listings easily available.
+- Limit memory usage with a fixed cache size.
+- Evict the least recently used listing when the cache reaches capacity.
+- Improve access time for high-frequency navigation flows.
+
+#### Why this strategy was used
+
+A marketplace app usually has repeated navigation patterns. Users often open a product, go back, compare it with another one, and return to previous listings. An LRU cache is useful for this because it favors the most recently accessed data.
+
+This strategy improves:
+
+- Product detail navigation.
+- Back-and-forth browsing.
+- Perceived speed when revisiting listings.
+- Memory control, because the cache has a bounded size.
+
+---
+
+### 6.4 Image Caching
+
+Implemented by **Yesid Piñeros**.
+
+This strategy focuses on caching listing images to avoid downloading the same images repeatedly. Since marketplace listings rely heavily on product photos, image caching improves both performance and user experience.
+
+#### Main responsibilities
+
+- Cache product images after they are loaded.
+- Reuse previously loaded images.
+- Reduce repeated network image requests.
+- Improve visual loading time in listing cards and detail views.
+
+#### Why this strategy was used
+
+Images are usually heavier than text-based listing data. Without image caching, the app would repeatedly request the same images when users scroll through listings or reopen product details.
+
+This strategy improves:
+
+- Scroll performance.
+- Product card loading.
+- Product detail loading.
+- Network efficiency.
+- User experience in repeated browsing sessions.
+
+#### Implementation details
+
+> To be completed by Yesid Piñeros.
+
+Suggested information to include:
+
+- Library or package used.
+- Where the strategy is applied.
+- Cache expiration policy.
+- Whether images are cached in memory, disk, or both.
+- How the app behaves when an image cannot be loaded.
+
+---
+
+### 6.5 Storage and Performance Analysis
+
+The caching strategies were selected according to the type of data being stored.
+
+| Data type | Cache strategy | Reason |
+|---|---|---|
+| Listing summaries | `SharedPreferences` JSON cache | Lightweight structured data |
+| Recently accessed listings | LRU cache | Fast repeated access with bounded memory |
+| Listing images | Image cache | Images are heavier and expensive to reload |
+
+The persistent listings cache has a low storage cost because each listing is saved as a compact JSON object. The expected size per listing is small compared to image files, making `SharedPreferences` acceptable for this specific use case.
+
+The LRU cache prioritizes speed and memory control. Since it only stores recently accessed listings, it avoids keeping unnecessary objects in memory.
+
+The image cache has the largest storage impact, but it also provides one of the biggest performance benefits because images are more expensive to download and render than text fields.
+
+---
+
+### 6.6 Summary
+
+The Flutter caching strategy combines three complementary approaches:
+
+1. A persistent listing cache using `SharedPreferences`.
+2. An LRU cache for recently accessed listings.
+3. Image caching for product photos.
+
+Together, these strategies improve performance, reduce network dependency, and create a smoother marketplace browsing experience.
 
 
 ---
