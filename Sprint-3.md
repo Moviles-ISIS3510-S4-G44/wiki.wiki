@@ -32,6 +32,8 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | # | Feature | Description | Status |
 |---|---------|-------------|--------|
 | 7 | Context Awareness (Proximity) | The app uses the device GPS to compute real-time distances from the user to every listing. On the home screen, a dedicated "Near You" section surfaces listings within a 10 km radius, sorted closest-first, with zero extra GPS calls — distances are calculated once and reused across all home sections (Featured, Top Interactions, Near You, listing cards). In listing detail, the exact distance is shown inline. The map view renders the listing pin alongside the user's live position. | ✅ |
+| 8 | Recently Viewed Listings (LRU Cache) | Displays last viewed listings using LRU strategy stored locally | ✅ |
+| 9 | Favorites (Local Storage) | Allows users to save listings locally using SQLite | ✅ |
  
 ---
  
@@ -41,11 +43,11 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
  
 | # | Business Question | Team Member | Type |
 |---|-------------------|-------------|------|
-| 1 | What was the least used feature in the last month? | | Type 3 |
-| 2 | What percentage of created listings receive at least 1 visit? | | Type 3 |
-| 3 | What is the average time between creating a listing and its first visit? | | Type 3 |
-| 4 | What is the average number of visits per listing created in the first 3 days? | | Type 3 |
-| 5 | What times of day are listing visits most concentrated? | | Type 3 |
+| 1 | How has the relationship between listing price and the number of visits it receives evolved over the past months? | María Camila Martínez | Type 3 |
+| 2 | What percentage of created listings receive at least 1 visit? | Diego Rodríguez | Type 3 |
+| 3 | What is the average time between creating a listing and its first visit? | Isaac Bermudez | Type 3 |
+| 4 | What is the average number of visits per listing created in the first 3 days? | Santiago Tenjo | Type 3 |
+| 5 | What times of day are listing visits most concentrated? | Yesid Piñeros | Type 3 |
  
 ---
  
