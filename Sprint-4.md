@@ -8,6 +8,6 @@ General Milestones: https://github.com/Moviles-ISIS3510-S4-G44/wiki/milestone/3
  
 Backend Milestones: https://github.com/Moviles-ISIS3510-S4-G44/backend/milestone/3
  
-Flutter Milestones: https://github.com/Moviles-ISIS3510-S4-G44/Flutter-app/milestone/2
+Flutter Milestones: https://github.com/Moviles-ISIS3510-S4-G44/Flutter-app/milestone/3
  
 Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCompose-app/milestone/3
