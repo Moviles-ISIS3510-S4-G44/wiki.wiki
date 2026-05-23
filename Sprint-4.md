@@ -39,11 +39,11 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 
 | # | Business Question | Team Member | Type |
 |---|-------------------|-------------|------|
-| 1 | [TO BE COMPLETED] | María Camila Martínez | — |
-| 2 | [TO BE COMPLETED] | Diego Rodríguez | — |
-| 3 | [TO BE COMPLETED] | Isaac Bermudez | — |
-| 4 | [TO BE COMPLETED] | Santiago Tenjo | — |
-| 5 | [TO BE COMPLETED] | Yesid Piñeros | — |
+| 1 | How does a seller's average rating correlate with the number of visits their listings receive? | María Camila Martínez | type 3 |
+| 2 | What percentage of buyers rate the seller after completing a purchase?| Diego Rodríguez | type 3 |
+| 3 | What is the average rating score per product category? | Isaac Bermudez | type 2 |
+| 4 | How many listings are created per faculty or academic program? | Santiago Tenjo | type 4|
+| 5 | What is the average number of messages exchanged before a purchase is completed?| Yesid Piñeros | type 1 |
 
 ---
 
