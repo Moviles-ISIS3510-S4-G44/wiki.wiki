@@ -382,7 +382,7 @@ Performance was evaluated using **Flutter DevTools** (v2.54.1) on a physical And
 
 The following screenshot was captured in Flutter DevTools while navigating to the Home screen after login. Frame #415 was selected as it represents the worst janky frame in the recording.
 
-![Profiling Before] (https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937)
+![Profiling Before](https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937)
 
 **Frame #415 — UI Jank Detected**
 
