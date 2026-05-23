@@ -30,6 +30,8 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 4 | Chat with Sellers | Users can start and continue conversations with sellers directly from the app, enabling buyer-seller communication before or after a purchase. | Flutter / Backend | Yesid Piñeros |
 | 5 | Shopping Cart | Users can add listings to a shopping cart, review selected items, update quantities or remove products before checkout. | Flutter / Backend | Yesid Piñeros |
 | 6 | Purchase Flow | Users can complete the buying process from the cart, generating a purchase record and enabling post-purchase actions such as seller rating. | Flutter / Backend | Yesid Piñeros |
+| 7 | Semantic Search | On-device search combining TFLite embeddings with Groq intent parsing running in parallel. Results are filtered by price, category, and condition extracted from the query, then ranked by semantic similarity. Falls back to plain text search when no semantic matches are found. | Flutter | Diego Rodríguez |
+| 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodríguez |
 
 ---
 
@@ -125,6 +127,33 @@ static UserRatingsDto _decode(String raw) {
 
 As a user accumulates more ratings over time, the JSON payload grows. Parsing it on the main isolate would risk jank during scrolling or navigation. `compute` ensures the UI thread stays unblocked regardless of payload size.
 
+### 4.3 Parallel embeddings + intent parsing for semantic search (Flutter)
+
+Implemented by **Diego Rodríguez**.
+
+When the user types a search query, `HomeViewModel` debounces input for 350 ms and then calls `_performSemanticSearch`, which fires two operations simultaneously using `Future.wait`:
+
+```dart
+final results = await Future.wait([
+  _semanticSearchService.semanticSearch(query, listings),
+  _semanticSearchService.parseIntent(query), // only when online
+]);
+```
+
+The first branch runs the TFLite embedding model on the query and scores it against the in-memory listing index; the second branch calls the Groq API to extract structured intent filters (price range, category, condition). Because the two operations are independent, the total latency is bounded by whichever takes longer rather than their sum.
+
+#### Isolate for similarity scoring
+
+Cosine similarity scoring over the full listing index runs in a dedicated isolate via `compute(scoreEmbeddingsIsolate, ...)` in `semantic_similarity.dart`. This keeps the main isolate — and therefore the UI — unblocked while potentially hundreds of dot-product operations are evaluated.
+
+#### TFLite multi-thread inference
+
+The TFLite interpreter in `tflite_embedding_service.dart` is configured to use multiple threads (default: 2), reducing per-query embedding latency on multi-core devices.
+
+#### Why this strategy was used
+
+Embedding inference and LLM-based intent parsing have non-trivial latency. Running them sequentially would make search feel sluggish. Offloading scoring to an isolate and inference to TFLite threads ensures the 350 ms debounce window is used as productively as possible and the UI never drops frames during a search.
+
 ---
 
 ## 5. Local Storage Strategy – Sprint 4 additions
@@ -160,6 +189,36 @@ Ratings change infrequently relative to other marketplace data. A 10-minute TTL 
 | Per-user keying | Supports viewing other sellers' profiles | Requires cache invalidation per userId |
 | TTL of 10 minutes | Reduces API calls for stable data | May briefly show outdated scores |
 | Separate `getStale()` method | Enables offline fallback without TTL restrictions | Caller must decide when stale data is acceptable |
+
+### 5.2 Listing cache with semantic search fields (Flutter)
+
+Implemented by **Diego Rodríguez**.
+
+The existing listing cache in `listing_cache_storage.dart` (SharedPreferences + JSON) was extended to persist the `description` and `condition` fields required by the semantic search pipeline. This means that on first load the embedding index can be reconstructed from cached listings without a network round-trip.
+
+| Field added | Purpose |
+|---|---|
+| `description` | Full-text content embedded by the TFLite model |
+| `condition` | Structured filter applied after intent parsing |
+
+The embedding index itself (a map of listing id → `List<double>`) is **not** persisted; it is rebuilt in memory on every `loadListings()` call. This avoids storing potentially large float arrays in SharedPreferences and keeps the serialization logic simple, at the cost of a brief reconstruction pass on app resume.
+
+#### Recently-viewed history
+
+Search interactions are complemented by an LRU history of recently viewed listings persisted in SharedPreferences via `recently_viewed_storage.dart`. This list survives app restarts and is used by the home feed to surface relevant content independent of the search index.
+
+#### Why this strategy was used
+
+SharedPreferences is sufficient for the listing snapshot because it is a flat JSON document that is read once at startup. Persisting the embedding index would require a custom binary format or a dedicated on-device vector store, adding complexity without a clear user-facing benefit given that index reconstruction is fast enough to complete before the user types their first query.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| Persist `description` + `condition` | Semantic search works immediately from cache | Slightly larger cache payload per listing |
+| Do not persist embedding index | Simple storage, no binary serialization | Short reconstruction delay on each app launch |
+| In-memory LRU for query embeddings | Avoids re-running TFLite for repeated queries | Cache is lost on app restart |
+| In-memory LRU for intent results | Avoids redundant Groq API calls for identical queries | Cache is lost on app restart |
 
 ---
 
@@ -209,6 +268,34 @@ Users expect the profile tab to open instantly. Waiting for a network round-trip
 | Stale offline fallback | App remains usable without connectivity | Stale data could be significantly outdated after extended offline use |
 | TTL of 10 minutes | Meaningful cache benefit for typical sessions | Cache is bypassed for users who check their profile infrequently |
 
+### 6.2 Two-tier LRU cache for semantic search (Flutter)
+
+Implemented by **Diego Rodríguez**.
+
+`SemanticSearchService` maintains two in-memory LRU caches to avoid redundant computation within a session:
+
+| Cache | Key | Value | Purpose |
+|---|---|---|---|
+| Query embedding cache | Raw query string | `List<double>` (embedding vector) | Skips TFLite inference for repeated or near-identical queries |
+| Intent cache | Raw query string | `IntentFilters` (price/category/condition) | Skips Groq API call for repeated queries |
+
+On every `_performSemanticSearch` call, both caches are checked before any computation or network call is made. A cache hit on the embedding skips the TFLite inference step entirely; a cache hit on intent skips the Groq round-trip. Both caches are bounded by their LRU capacity, so memory usage stays predictable even over long sessions.
+
+The listing embedding index (id → vector map) is a third in-memory structure that is rebuilt on each `loadListings()` rather than cached with an expiry. It always reflects the current set of listings without requiring explicit invalidation.
+
+#### Why this strategy was used
+
+TFLite inference and Groq API calls are the two most expensive operations in the search pipeline. Users frequently refine queries incrementally (e.g., "guitar" → "guitar fender" → "guitar fender used"), and many of those partial queries repeat across a session. The LRU caches absorb this repetition cheaply, keeping search feel instantaneous for queries the user has already tried.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| In-memory LRU (not persisted) | No serialization overhead; always fresh on launch | Cache does not survive app restarts |
+| Separate caches for embeddings and intent | Each can be sized and evicted independently | Two cache structures to maintain |
+| Rebuild listing index on `loadListings()` | Always consistent with current data | Short delay on each reload |
+| No vector index persistence | Simple implementation | Reconstruction cost on every cold start |
+
 ---
 
 ## 7. New Views – Sprint 4
@@ -216,7 +303,8 @@ Users expect the profile tab to open instantly. Waiting for a network round-trip
 | # | View | Description | Platform | Implemented by |
 |---|------|-------------|----------|----------------|
 | 1 | `ProfileView` (updated) | Full redesign with ratings card, stale banner, pull-to-refresh, and 4 loading states | Flutter | Maria Camila Martinez |
-| 2 | `RatePurchasesView` | Post-checkout screen with tappable star ratings per purchased item, individual submission with error handling, and skip option | Flutter | Maria Camila Martinez|
+| 2 | `RatePurchasesView` | Post-checkout screen with tappable star ratings per purchased item, individual submission with error handling, and skip option | Flutter | Maria Camila Martinez |
+| 3 | `PurchaseHistoryView` | Lists all past purchases for the current user, showing item thumbnails, seller name, purchase date, and price. Tapping an entry navigates to the order detail and allows initiating a seller rating if not yet submitted. | Flutter | Diego Rodríguez |
 
 ---
 
