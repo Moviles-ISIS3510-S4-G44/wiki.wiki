@@ -32,6 +32,7 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 6 | Purchase Flow | Users can complete the buying process from the cart, generating a purchase record and enabling post-purchase actions such as seller rating. | Flutter / Backend | Yesid Piñeros |
 | 7 | Semantic Search | On-device search combining TFLite embeddings with Groq intent parsing running in parallel. Results are filtered by price, category, and condition extracted from the query, then ranked by semantic similarity. Falls back to plain text search when no semantic matches are found. | Flutter | Diego Rodríguez |
 | 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodríguez |
+| 9 | Real-time Notifications Hub | Local notification panel that displays system alerts (favorites, purchases, reviews). It reactively updates via an asynchronous stream and supports full offline reading and status updates. | Android (Jetpack Compose) / Backend | Santiago Tenjo |
 
 ---
 
@@ -80,6 +81,22 @@ void startConnectivityListener() {
 ```
 
 When the device reconnects, `_refreshInBackground()` fetches fresh profile and ratings data, updates the UI, and clears the stale state — all without user intervention.
+
+
+### 3.2 Notification Hub Offline Resilience
+
+Implemented by **Santiago Tenjo**.
+
+#### Behavior by scenario
+
+Online: The device receives notifications via background sync/polling, pushes them directly into the database, and the UI streams them instantly.
+
+Offline: The application remains fully operational. The user can navigate to the Notifications screen and read the complete historical log fetched from the local disk.
+
+State Mutation Sync (Offline): If a user interacts with a notification while offline (e.g., triggering markAsRead), the application updates the local database immediately so the visual UI changes instantly. The synchronization flag is queued locally in SQLite and is eventually pushed to the remote backend server once network health is re-established.
+
+
+
 
 ---
 
@@ -154,6 +171,25 @@ The TFLite interpreter in `tflite_embedding_service.dart` is configured to use m
 
 Embedding inference and LLM-based intent parsing have non-trivial latency. Running them sequentially would make search feel sluggish. Offloading scoring to an isolate and inference to TFLite threads ensures the 350 ms debounce window is used as productively as possible and the UI never drops frames during a search.
 
+### 4.4 Non-blocking Database Streams via Kotlin Coroutines & Flow
+
+Implemented by **Santiago Tenjo**.
+
+Disk I/O interactions on Android are strictly prohibited on the main thread to prevent UI freezing. The notification architecture completely offloads processing onto dedicated thread pools using Kotlin Coroutines and asynchronous Data Streams
+
+```
+x    fun markAsRead(id: Int) {
+
+        viewModelScope.launch(Dispatchers.IO) {
+            notificationRepository.markAsRead(id)
+        }
+    }
+```
+
+
+Dispatchers.IO: Write operations (insertNotification, markAsRead) are explicitly executed using suspend functions inside the Dispatchers.IO thread pool. This pool is optimized by the JVM to handle blocking I/O tasks, ensuring that the Main Thread remains entirely dedicated to frame rendering (avoiding Jank Frames).
+
+
 ---
 
 ## 5. Local Storage Strategy – Sprint 4 additions
@@ -219,6 +255,25 @@ SharedPreferences is sufficient for the listing snapshot because it is a flat JS
 | Do not persist embedding index | Simple storage, no binary serialization | Short reconstruction delay on each app launch |
 | In-memory LRU for query embeddings | Avoids re-running TFLite for repeated queries | Cache is lost on app restart |
 | In-memory LRU for intent results | Avoids redundant Groq API calls for identical queries | Cache is lost on app restart |
+
+### 5.3 Notifications Persistency using Room SQLite
+Implemented by **Santiago Tenjo**
+
+Notification logs are persisted locally using a structured relational schema managed by Room Database
+
+
+
+#### Why this strategy was used:
+
+Unlike standard key-value storage (SharedPreferences), notification tracking requires structural management, conditional updates (like updating a specific item flag via its ID), and automated chronologic ordering. Room delivers ACID compliance on-device, preventing dataset corruption even if the application process is unexpectedly terminated or the phone restarts.
+
+#### Trade-Offs
+
+Decision: Room Database over raw SharedPreferences.
+
+Benefit: Enables structured querying, relational properties, type-safety, and reactive streams out of the box.
+
+Trade-off: High boilerplate setup overhead compared to a primitive key-value pair map.
 
 ---
 
@@ -305,7 +360,7 @@ TFLite inference and Groq API calls are the two most expensive operations in the
 | 1 | `ProfileView` (updated) | Full redesign with ratings card, stale banner, pull-to-refresh, and 4 loading states | Flutter | Maria Camila Martinez |
 | 2 | `RatePurchasesView` | Post-checkout screen with tappable star ratings per purchased item, individual submission with error handling, and skip option | Flutter | Maria Camila Martinez |
 | 3 | `PurchaseHistoryView` | Lists all past purchases for the current user, showing item thumbnails, seller name, purchase date, and price. Tapping an entry navigates to the order detail and allows initiating a seller rating if not yet submitted. | Flutter | Diego Rodríguez |
-
+| 4 |  `Notifications Hub` | Real-time alerts panel displaying system interactions (favorites, purchases, reviews). | Android (Jetpack Compose) |  Santiago Tenjo |
 ---
 
 ## Ethics Video
