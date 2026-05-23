@@ -382,7 +382,7 @@ Performance was evaluated using **Flutter DevTools** (v2.54.1) on a physical And
 
 The following screenshot was captured in Flutter DevTools while navigating to the Home screen after login. Frame #415 was selected as it represents the worst janky frame in the recording.
 
-![Profiling Before] <img width="1326" height="569" alt="Captura de pantalla 2026-05-23 085910" src="https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937" />
+![Profiling Before] (https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937)
 
 **Frame #415 — UI Jank Detected**
 
@@ -494,7 +494,7 @@ Widget build(BuildContext context) {
 
 ## Profiling Results — After Optimization
 
-![Profiling After] <img width="1412" height="433" alt="Captura de pantalla 2026-05-23 085943" src="https://github.com/user-attachments/assets/50ddb6e0-aabf-4e81-9c77-c713b82cd790" />
+![Profiling After](https://github.com/user-attachments/assets/50ddb6e0-aabf-4e81-9c77-c713b82cd790)
 
 **Frame #872**
 
@@ -506,6 +506,15 @@ Widget build(BuildContext context) {
 | Raster | 6.8 ms -|
 
 Build dropped from 18.7 ms to 6.1 ms, a **67% reduction**. The bottleneck shifted to the Paint phase (GPU rendering), confirming the widget-level optimizations were successful.
+
+## Summary
+
+| Optimization | Technique | Impact |
+|---|---|---|
+| Static widget subtrees | `const` constructors on `TextStyle`, `BoxDecoration`, `EdgeInsets`, `Icon`, `SizedBox` | Eliminated redundant object allocations on every `build()` call |
+| Favorite button rebuild scope | `Consumer<FavoritesViewModel>` wrapping only the star icon | Build phase reduced 18.7 ms to 6.1 ms (~67%) |
+| Opaque color values | Replaced `.withOpacity()` with hex literals | Enabled `const` on container decorations |
+| Lighter layout widgets | `Container` → `DecoratedBox` + `Padding` | Reduced widget tree depth and layout cost |
 
 
 ## Ethics Video
