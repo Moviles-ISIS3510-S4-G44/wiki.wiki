@@ -137,7 +137,7 @@ Seller ratings are persisted locally using `SharedPreferences` via the `RatingsC
 | Key pattern | Content |
 |---|---|
 | `ratings_data_{userId}` | Full `UserRatingsDto` serialized as JSON |
-| `ratings_ts_{userId}` | ISO 8601 timestamp of last successful fetch |
+| `ratings_ts_{userId}` | Timestamp of last successful fetch |
 
 #### Main responsibilities
 
