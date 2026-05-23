@@ -27,6 +27,9 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 1 | User Profile Information | Full profile screen showing user info (name, email) with stale-while-revalidate loading, offline banner, pull-to-refresh, and 4 data states (loading, stale, refreshing, fresh). | Flutter | Maria Camila Martinez |
 | 2 | User Ratings | Displays a seller's reputation card in the profile: average score, star row, total count, and a per-star histogram. Ratings are fetched in parallel with the profile, cached locally, and served from cache when offline. | Flutter | Maria Camila Martinez |
 | 3 | Rate a Seller after Purchase | After completing checkout, users are taken to a dedicated screen where they can rate each seller (1–5 stars) for every item purchased. | Flutter | Maria Camila Martinez |
+| 4 | Chat with Sellers | Users can start and continue conversations with sellers directly from the app, enabling buyer-seller communication before or after a purchase. | Flutter / Backend | Yesid Piñeros |
+| 5 | Shopping Cart | Users can add listings to a shopping cart, review selected items, update quantities or remove products before checkout. | Flutter / Backend | Yesid Piñeros |
+| 6 | Purchase Flow | Users can complete the buying process from the cart, generating a purchase record and enabling post-purchase actions such as seller rating. | Flutter / Backend | Yesid Piñeros |
 
 ---
 
