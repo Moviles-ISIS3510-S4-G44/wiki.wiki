@@ -363,6 +363,153 @@ TFLite inference and Groq API calls are the two most expensive operations in the
 | 4 |  `Notifications Hub` | Real-time alerts panel displaying system interactions (favorites, purchases, reviews). | Android (Jetpack Compose) |  Santiago Tenjo |
 ---
 
+## 8. Micro-Optimizations
+
+## Overview
+
+Performance was evaluated using **Flutter DevTools** (v2.54.1) on a physical Android device (Samsung A36/SM-A366E) running the app in `--profile` mode. The profiling was done before and after implementing the optimizations to measure their real impact.
+
+| Metric | Before | After | Improvement |
+|--------|--------|-------|-------------|
+| Build phase (worst janky frame) | 18.7 ms | 6.1 ms | ~67% faster |
+| Primary bottleneck | Build | Paint | Shifted away from widget tree |
+| Average FPS | 59 fps | 60 fps | Stable at target |
+| Jank cause | Excessive widget rebuilds | GPU paint operations | Build no longer the bottleneck |
+
+---
+
+## Profiling Results — Before Optimization
+
+The following screenshot was captured in Flutter DevTools while navigating to the Home screen after login. Frame #415 was selected as it represents the worst janky frame in the recording.
+
+![Profiling Before]
+<img width="1326" height="569" alt="Captura de pantalla 2026-05-23 085910" src="https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937" />
+
+**Frame #415 — UI Jank Detected**
+
+| Phase | Duration |
+|-------|----------|
+| Build | **18.7 ms** X |
+| Layout | 15.2 ms X |
+| Raster | 2.1 ms - |
+
+DevTools diagnosis: *"Build was the longest UI phase in this frame."* The Build phase alone exceeded the 16.6 ms budget for 60 fps, causing visible jank. The root cause was the entire `ListingCard` widget tree rebuilding on every `notifyListeners()` call from `FavoritesViewModel`, since `context.watch<FavoritesViewModel>()` was placed at the top of the `build()` method.
+
+---
+
+## Optimization Strategy — `const` Constructors + Scoped Rebuilds
+
+### 1. `const` Constructors
+
+Widgets with fixed literal values were marked as `const` so Flutter can skip them entirely during the rebuild pass.
+
+**Before:**
+```dart
+decoration: BoxDecoration(
+  color: Color(0xFFF4D21F),
+  borderRadius: BorderRadius.circular(999),
+),
+child: Text(
+  'Featured',
+  style: TextStyle(
+    fontSize: 10,
+    fontWeight: FontWeight.w700,
+    color: Color(0xFF1F1F1F),
+  ),
+),
+` `` `
+
+**After:**
+` ``dart
+const DecoratedBox(
+  decoration: BoxDecoration(
+    color: Color(0xFFF4D21F),
+    borderRadius: BorderRadius.all(Radius.circular(999)),
+  ),
+  child: Padding(
+    padding: EdgeInsets.symmetric(horizontal: 10, vertical: 5),
+    child: Text(
+      'Featured',
+      style: TextStyle(
+        fontSize: 10,
+        fontWeight: FontWeight.w700,
+        color: Color(0xFF1F1F1F),
+      ),
+    ),
+  ),
+),
+```
+
+`Colors.white.withOpacity(0.92)` and `Colors.black.withOpacity(0.55)` were replaced with `Color(0xEBFFFFFF)` and `Color(0x8C000000)` to allow `const` usage. `dart fix --apply` was run after adding `prefer_const_constructors` to `analysis_options.yaml`, applying fixes across multiple files.
+
+### 2. Scoped Rebuilds with `Consumer`
+
+**Before:**
+```dart
+@override
+Widget build(BuildContext context) {
+  final favVm = context.watch<FavoritesViewModel>();
+  final isFav = favVm.isFavorite(listing.id);
+  return Material(
+    // entire card rebuilt on every favorite toggle
+  );
+}
+```
+
+**After:**
+```dart
+@override
+Widget build(BuildContext context) {
+  return Material(
+    child: InkWell(
+      child: Column(children: [
+        Expanded(
+          child: Stack(children: [
+            CachedNetworkImage(...),
+            Positioned(
+              top: 8, left: 8,
+              child: Consumer<FavoritesViewModel>(
+                builder: (context, favVm, _) {
+                  final isFav = favVm.isFavorite(listing.id);
+                  return GestureDetector(
+                    onTap: () => favVm.toggle(...),
+                    child: Icon(
+                      isFav ? Icons.star : Icons.star_border,
+                      color: isFav
+                          ? const Color(0xFFFFD700)
+                          : const Color(0xFF9E9E9E),
+                    ),
+                  );
+                },
+              ),
+            ),
+          ]),
+        ),
+      ]),
+    ),
+  );
+}
+```
+
+---
+
+## Profiling Results — After Optimization
+
+![Profiling After]
+<img width="1412" height="433" alt="Captura de pantalla 2026-05-23 085943" src="https://github.com/user-attachments/assets/50ddb6e0-aabf-4e81-9c77-c713b82cd790" />
+
+**Frame #872**
+
+| Phase | Duration |
+|-------|----------|
+| Build | **6.1 ms** -|
+| Layout | < 1 ms  -|
+| Paint | 13.8 ms X |
+| Raster | 6.8 ms -|
+
+Build dropped from 18.7 ms to 6.1 ms — a **67% reduction**. The bottleneck shifted to the Paint phase (GPU rendering), confirming the widget-level optimizations were successful.
+
+
 ## Ethics Video
 
 Link: https://youtu.be/2gl4Gi24q-Q
