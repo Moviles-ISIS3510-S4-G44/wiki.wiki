@@ -24,7 +24,7 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 
 | # | Feature | Description | Platform | Implemented by |
 |---|---------|-------------|----------|----------------|
-| 1 | User Profile View | Full profile screen showing user info (name, email) with stale-while-revalidate loading, offline banner, pull-to-refresh, and 4 data states (loading, stale, refreshing, fresh). | Flutter | Maria Camila Martinez |
+| 1 | User Profile Information | Full profile screen showing user info (name, email) with stale-while-revalidate loading, offline banner, pull-to-refresh, and 4 data states (loading, stale, refreshing, fresh). | Flutter | Maria Camila Martinez |
 | 2 | User Ratings | Displays a seller's reputation card in the profile: average score, star row, total count, and a per-star histogram. Ratings are fetched in parallel with the profile, cached locally, and served from cache when offline. | Flutter | Maria Camila Martinez |
 | 3 | Rate a Seller after Purchase | After completing checkout, users are taken to a dedicated screen where they can rate each seller (1–5 stars) for every item purchased. Ratings are submitted via `PATCH /purchases/{id}/rate-seller`. | Flutter | Maria Camila Martinez |
 
