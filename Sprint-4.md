@@ -32,8 +32,6 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 
 ## 2. Business Questions (BQs) – Sprint 4
 
-> 5 BQs (one per team member), different from Sprint 2 and Sprint 3 BQs.
-
 | # | Business Question | Team Member | Type |
 |---|-------------------|-------------|------|
 | 1 | [TO BE COMPLETED] | María Camila Martínez | — |
