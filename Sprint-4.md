@@ -1,13 +1,228 @@
 # Sprint 4 – Wiki
- 
+
 ## Kanban
- 
+
 Project Dashboard: https://github.com/orgs/Moviles-ISIS3510-S4-G44/projects/1
- 
+
 General Milestones: https://github.com/Moviles-ISIS3510-S4-G44/wiki/milestone/3
- 
+
 Backend Milestones: https://github.com/Moviles-ISIS3510-S4-G44/backend/milestone/3
- 
+
 Flutter Milestones: https://github.com/Moviles-ISIS3510-S4-G44/Flutter-app/milestone/3
- 
+
 Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCompose-app/milestone/3
+
+---
+
+## 1. Implemented Features
+
+### Carried over from Sprint 2 and Sprint 3
+
+> See Sprint 2 and Sprint 3 wiki entries for the full list of previously implemented features.
+
+### New in Sprint 4
+
+| # | Feature | Description | Platform | Implemented by |
+|---|---------|-------------|----------|----------------|
+| 1 | User Profile View | Full profile screen showing user info (name, email) with stale-while-revalidate loading, offline banner, pull-to-refresh, and 4 data states (loading, stale, refreshing, fresh). | Flutter | Maria Camila Martinez |
+| 2 | User Ratings | Displays a seller's reputation card in the profile: average score, star row, total count, and a per-star histogram. Ratings are fetched in parallel with the profile, cached locally, and served from cache when offline. | Flutter | Maria Camila Martinez |
+| 3 | Rate a Seller after Purchase | After completing checkout, users are taken to a dedicated screen where they can rate each seller (1–5 stars) for every item purchased. Ratings are submitted via `PATCH /purchases/{id}/rate-seller`. | Flutter | Maria Camila Martinez |
+
+---
+
+## 2. Business Questions (BQs) – Sprint 4
+
+> 5 BQs (one per team member), different from Sprint 2 and Sprint 3 BQs.
+
+| # | Business Question | Team Member | Type |
+|---|-------------------|-------------|------|
+| 1 | [TO BE COMPLETED] | María Camila Martínez | — |
+| 2 | [TO BE COMPLETED] | Diego Rodríguez | — |
+| 3 | [TO BE COMPLETED] | Isaac Bermudez | — |
+| 4 | [TO BE COMPLETED] | Santiago Tenjo | — |
+| 5 | [TO BE COMPLETED] | Yesid Piñeros | — |
+
+---
+
+## 3. Eventual Connectivity Strategy – Sprint 4 additions
+
+### 3.1 New coverage: User Profile and Ratings
+
+Implemented by **Maria Camila Martinez**.
+
+The Profile tab implements a full eventual connectivity strategy on top of the existing connectivity infrastructure (`ConnectivityService`, `ConnectivityModel`).
+
+#### Behavior by scenario
+
+| Scenario | Behavior |
+|----------|----------|
+| Online, cache fresh (< 5 min) | Cache served immediately, no network call made |
+| Online, cache stale | Cached data shown instantly; network refresh runs in background (stale-while-revalidate) |
+| Offline | Stale cache served with a banner: *"Sin conexión — datos del HH:MM"* |
+| Back online (was stale) | `StreamSubscription` in `ProfileViewModel` detects reconnection and triggers a silent background refresh automatically |
+
+#### Implementation
+
+The `ProfileViewModel` subscribes to the connectivity stream at startup:
+
+```dart
+void startConnectivityListener() {
+  _connectivitySub = _connectivity.statusStream.listen((status) {
+    if (status == ConnectivityStatus.online &&
+        dataState == ProfileDataState.stale) {
+      _refreshInBackground();
+    }
+  });
+}
+```
+
+When the device reconnects, `_refreshInBackground()` fetches fresh profile and ratings data, updates the UI, and clears the stale state — all without user intervention.
+
+---
+
+## 4. Multi-threading / Concurrency Strategy – Sprint 4 additions
+
+### 4.1 Parallel profile and ratings fetch (Flutter)
+
+Implemented by **Maria Camila Martinez**.
+
+When the profile tab is opened, the profile data and the seller ratings are fetched simultaneously using `Future.wait`:
+
+```dart
+final results = await Future.wait([
+  _authRepository.getMyProfile(),
+  _ratingsRepository.getRatings(currentUser!.id),
+]);
+```
+
+This means the total load time is bounded by the slower of the two calls instead of their sum.
+
+#### Why this strategy was used
+
+Profile and ratings are independent endpoints. Fetching them sequentially would add unnecessary latency for the user. `Future.wait` lets both calls run concurrently on separate event loop turns without spawning additional threads.
+
+### 4.2 Isolate for ratings cache decoding (Flutter)
+
+Implemented by **Maria Camila Martinez**.
+
+When ratings are read from `SharedPreferences`, the JSON decoding is moved off the main isolate using `compute`:
+
+```dart
+Future<UserRatingsDto?> get(String userId) async {
+  final prefs = await SharedPreferences.getInstance();
+  final raw = prefs.getString(_dataKey(userId));
+  if (raw == null) return null;
+  return await compute(_decode, raw);
+}
+
+static UserRatingsDto _decode(String raw) {
+  return UserRatingsDto.fromJson(jsonDecode(raw) as Map<String, dynamic>);
+}
+```
+
+#### Why this strategy was used
+
+As a user accumulates more ratings over time, the JSON payload grows. Parsing it on the main isolate would risk jank during scrolling or navigation. `compute` ensures the UI thread stays unblocked regardless of payload size.
+
+---
+
+## 5. Local Storage Strategy – Sprint 4 additions
+
+### 5.1 Ratings cache storage with SharedPreferences (Flutter)
+
+Implemented by **Maria Camila Martinez**.
+
+Seller ratings are persisted locally using `SharedPreferences` via the `RatingsCacheStorage` class. Each user's ratings are stored under a keyed pair: the serialized JSON payload and the timestamp of the last write.
+
+| Key pattern | Content |
+|---|---|
+| `ratings_data_{userId}` | Full `UserRatingsDto` serialized as JSON |
+| `ratings_ts_{userId}` | ISO 8601 timestamp of last successful fetch |
+
+#### Main responsibilities
+
+- Save ratings after a successful network fetch.
+- Return cached ratings if within the TTL (10 minutes).
+- Return stale ratings (expired TTL) as an offline fallback via `getStale()`.
+- Expose `lastUpdated()` so the UI can show the age of the cached data.
+- Clear the cache on logout via `clear()`.
+
+#### Why this strategy was used
+
+Ratings change infrequently relative to other marketplace data. A 10-minute TTL avoids redundant network calls in typical browsing sessions while ensuring the data does not become excessively stale. `SharedPreferences` is sufficient because ratings are a single JSON document per user, not relational data requiring queries.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| `SharedPreferences` | Simple, fast key-value persistence | Not suitable for relational or large datasets |
+| Per-user keying | Supports viewing other sellers' profiles | Requires cache invalidation per userId |
+| TTL of 10 minutes | Reduces API calls for stable data | May briefly show outdated scores |
+| Separate `getStale()` method | Enables offline fallback without TTL restrictions | Caller must decide when stale data is acceptable |
+
+---
+
+## 6. Caching Strategy – Sprint 4 additions
+
+### 6.1 Stale-while-revalidate for profile and ratings (Flutter)
+
+Implemented by **Maria Camila Martinez**.
+
+The `RatingsRepository` implements a three-tier resolution strategy on every `getRatings(userId)` call:
+
+1. **Cache hit (fresh):** If cached data exists and is within the 10-minute TTL, it is returned immediately. No network call is made.
+2. **Cache miss + online:** A network fetch is performed. The result is saved to `RatingsCacheStorage` and returned.
+3. **Cache miss + offline (stale fallback):** The expired cache entry is returned as-is, and the UI shows an offline banner with the timestamp of the last successful fetch.
+
+In parallel, the `ProfileViewModel` implements **stale-while-revalidate**: when the profile tab is opened and the device is online, the cached data is shown immediately while a background refresh runs silently. If the refresh succeeds, the UI updates without any loading indicator.
+
+```dart
+// Stale-while-revalidate: serve cache first, refresh in background
+Future<void> _refreshInBackground() async {
+  dataState = ProfileDataState.refreshing;
+  notifyListeners();
+
+  final results = await Future.wait([
+    _authRepository.getMyProfile(),
+    _ratingsRepository.refreshInBackground(currentUser!.id),
+  ]);
+
+  currentUser = results[0] as AppUser;
+  if (results[1] != null) ratings = results[1] as UserRatings;
+  cachedAt = null;
+  dataState = ProfileDataState.fresh;
+  notifyListeners();
+}
+```
+
+#### Why this strategy was used
+
+Users expect the profile tab to open instantly. Waiting for a network round-trip before showing any content degrades the experience. By serving cached data first and refreshing in the background, the app feels responsive even on slow connections, while still keeping data up to date.
+
+#### Trade-offs
+
+| Decision | Benefit | Trade-off |
+|---|---|---|
+| Serve cache first | Instant UI response | User may briefly see slightly outdated data |
+| Background refresh | Data stays fresh without blocking the user | Triggers a second render pass when fresh data arrives |
+| Stale offline fallback | App remains usable without connectivity | Stale data could be significantly outdated after extended offline use |
+| TTL of 10 minutes | Meaningful cache benefit for typical sessions | Cache is bypassed for users who check their profile infrequently |
+
+---
+
+## 7. New Views – Sprint 4
+
+| # | View | Description | Platform | Implemented by |
+|---|------|-------------|----------|----------------|
+| 1 | `ProfileView` (updated) | Full redesign with ratings card, stale banner, pull-to-refresh, and 4 loading states | Flutter | Maria Camila Martinez |
+| 2 | `RatePurchasesView` | Post-checkout screen with tappable star ratings per purchased item, individual submission with error handling, and skip option | Flutter | Maria Camila Martinez|
+
+---
+
+## Ethics Video
+
+Link: https://youtu.be/2gl4Gi24q-Q
+
+## App Distribution
+
+APK:
