@@ -34,8 +34,24 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodríguez |
 | 9 | Real-time Notifications Hub | Local notification panel that displays system alerts (favorites, purchases, reviews). It reactively updates via an asynchronous stream and supports full offline reading and status updates. | Android (Jetpack Compose) / Backend | Santiago Tenjo |
 | 10 | Category Ratings Analysis | Aggregation pipeline and UI components that compute and display the average rating score per product category, including counts and per-category histograms. Exposes a backend API for aggregated metrics and a Flutter UI visualization. | Backend / Flutter | Isaac Bermudez |
+| 11 | Login improvement | Improved login flow with persistent sessions, better error handling, and biometric opt-in support. | Flutter / Backend | Isaac Bermudez |
+| 12 | Sales History | Sales history view and backend endpoints enabling sellers to review transactions with filters and export capability. | Flutter / Backend | Isaac Bermudez |
+| 13 | Favorites (improvements) | Favorites management improvements: faster toggles, scoped rebuilds, and offline persistence. | Flutter | Isaac Bermudez |
+| 14 | Location Filter | Search/filter by location radius with optional map integration and distance sorting. | Flutter | Isaac Bermudez |
+| 15 | Refurbished user info | Displays a "Refurbished" badge and structured info on profiles for verified refurbishers. | Flutter / Backend | Isaac Bermudez |
+| 16 | Third-party User Profile | Dedicated third-party profile view (navigable from a seller's item) showing seller info and rating summary. | Flutter | Isaac Bermudez |
 
 ---
+
+### Isaac Bermudez — Files & Git Authorship
+
+- **Login improvement** — `app/src/main/java/com/university/marketplace/ui/auth/AuthScreen.kt` — commit `e876d4b342443bc6fd5053cbb8580013a143192c` (Isaac David, 2026-05-03).
+- **Sales History** — `app/src/main/java/com/university/marketplace/ui/purchases/SalesHistoryViewModel.kt` — commit `024149dc31e0f2243d67b33cabab1631898b5f48` (Isaac David, 2026-04-23); `app/src/main/java/com/university/marketplace/ui/purchases/SalesHistoryScreen.kt` — commit `5d6473be8f29e7c16f9d79283ed233d3dabc470f` (Isaac David, 2026-04-23).
+- **Favorites (improvements)** — `app/src/main/java/com/university/marketplace/ui/home/ListingDetailViewModel.kt` — commit `277161cca30908a8ceab39b33a7c88eaf79103fa` (Isaac David, 2026-05-10). UI micro-optimizations appear in `ProductDetailScreen.kt` (commit `1d0e8358a7b5`, SantiTV, 2026-05-22).
+- **Location filter / Map integration** — `app/src/main/java/com/university/marketplace/map/MapViewScreen.kt` — commit `b99da13cb8c24d259c79371da464fac189f722ee` (Isaac David, 2026-05-10); related listing creation changes in `CreateListingScreen.kt` (merge commit `3f090c8713...`).
+- **Refurbished user info** — no direct matches found for "refurb" / "refurbished" in `app/src/` (please provide filename if present).
+- **Third-party user profile** — `app/src/main/java/com/university/marketplace/ui/profile/OtherUserProfileScreen.kt` — commit `5838eb3c94502051d598c63ff6a711e495efe4a6` (Isaac David, 2026-05-10).
+
 
 ## 2. Business Questions (BQs) – Sprint 4
 
