@@ -191,9 +191,7 @@ x    fun markAsRead(id: Int) {
 Dispatchers.IO: Write operations (insertNotification, markAsRead) are explicitly executed using suspend functions inside the Dispatchers.IO thread pool. This pool is optimized by the JVM to handle blocking I/O tasks, ensuring that the Main Thread remains entirely dedicated to frame rendering (avoiding Jank Frames).
 
 
-### 4.5 Isaac Bermudez
-
-Implemented by **Isaac Bermudez**.
+### Implemented by **Isaac Bermudez**.
 
 - **Implemented features:** Built a category-level ratings aggregation pipeline and frontend visualizations. The backend job processes individual rating records to produce per-category averages, counts, and a per-star histogram; the Flutter client consumes the aggregated endpoint and renders compact charts and tables inside the Profile and Analytics views.
 - **Concurrency / multithreading details:** Aggregation on the backend uses Kotlin Coroutines with `Dispatchers.Default` to parallelize processing over partitioned rating batches (map-reduce style). On the client side, JSON decoding and histogram calculations are moved off the main isolate using `compute()` so UI rendering remains smooth even with large payloads.
@@ -360,17 +358,13 @@ TFLite inference and Groq API calls are the two most expensive operations in the
 | Rebuild listing index on `loadListings()` | Always consistent with current data | Short delay on each reload |
 | No vector index persistence | Simple implementation | Reconstruction cost on every cold start |
 
-### 5.4 Isaac Bermudez
-
-Implemented by **Isaac Bermudez**.
+### 5.4 Implemented by **Isaac Bermudez**.
 
 - **Storage choices:** Per-category aggregates are cached in a lightweight local store: `Room` on Android for structured querying and `SharedPreferences` (compact JSON) on the Flutter client when Room is not available. Each cached entry stores `categoryId`, `average`, `count`, `histogram`, and `lastUpdated`.
 - **Key patterns / TTLs:** Cache entries use keys like `cat_aggregates_{categoryId}` with a TTL of 30 minutes. `lastUpdated` timestamps are stored to support stale fallbacks and UI age indicators.
 - **Rationale / trade-offs:** Room provides efficient queries and ACID guarantees for the aggregated dataset, while SharedPreferences keeps the Flutter client implementation simple and fast. The 30-minute TTL balances freshness with reduced query load on the backend.
 
-### 6.3 Isaac Bermudez
-
-Implemented by **Isaac Bermudez**.
+### 6.3 Implemented by **Isaac Bermudez**.
 
 - **What to cache:** Per-category aggregated metrics (average, total count, per-star histogram) and a small summary for the top-N categories to accelerate home-screen analytics.
 - **Cache structure (LRU/TTL/etc):** Two-tier cache: in-memory LRU for hot categories (fast access, capacity ~200 categories) and persistent TTL-backed cache (30-minute TTL) on disk (Room/SharedPreferences) for cold entries.
