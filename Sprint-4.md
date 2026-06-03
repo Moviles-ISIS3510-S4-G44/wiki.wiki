@@ -33,6 +33,7 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 7 | Semantic Search | On-device search combining TFLite embeddings with Groq intent parsing running in parallel. Results are filtered by price, category, and condition extracted from the query, then ranked by semantic similarity. Falls back to plain text search when no semantic matches are found. | Flutter | Diego Rodríguez |
 | 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodríguez |
 | 9 | Real-time Notifications Hub | Local notification panel that displays system alerts (favorites, purchases, reviews). It reactively updates via an asynchronous stream and supports full offline reading and status updates. | Android (Jetpack Compose) / Backend | Santiago Tenjo |
+| 10 | Category Ratings Analysis | Aggregation pipeline and UI components that compute and display the average rating score per product category, including counts and per-category histograms. Exposes a backend API for aggregated metrics and a Flutter UI visualization. | Backend / Flutter | Isaac Bermudez |
 
 ---
 
@@ -188,6 +189,14 @@ x    fun markAsRead(id: Int) {
 
 
 Dispatchers.IO: Write operations (insertNotification, markAsRead) are explicitly executed using suspend functions inside the Dispatchers.IO thread pool. This pool is optimized by the JVM to handle blocking I/O tasks, ensuring that the Main Thread remains entirely dedicated to frame rendering (avoiding Jank Frames).
+
+
+### 4.5 Isaac Bermudez
+
+Implemented by **Isaac Bermudez**.
+
+- **Implemented features:** Built a category-level ratings aggregation pipeline and frontend visualizations. The backend job processes individual rating records to produce per-category averages, counts, and a per-star histogram; the Flutter client consumes the aggregated endpoint and renders compact charts and tables inside the Profile and Analytics views.
+- **Concurrency / multithreading details:** Aggregation on the backend uses Kotlin Coroutines with `Dispatchers.Default` to parallelize processing over partitioned rating batches (map-reduce style). On the client side, JSON decoding and histogram calculations are moved off the main isolate using `compute()` so UI rendering remains smooth even with large payloads.
 
 
 ---
@@ -350,6 +359,22 @@ TFLite inference and Groq API calls are the two most expensive operations in the
 | Separate caches for embeddings and intent | Each can be sized and evicted independently | Two cache structures to maintain |
 | Rebuild listing index on `loadListings()` | Always consistent with current data | Short delay on each reload |
 | No vector index persistence | Simple implementation | Reconstruction cost on every cold start |
+
+### 5.4 Isaac Bermudez
+
+Implemented by **Isaac Bermudez**.
+
+- **Storage choices:** Per-category aggregates are cached in a lightweight local store: `Room` on Android for structured querying and `SharedPreferences` (compact JSON) on the Flutter client when Room is not available. Each cached entry stores `categoryId`, `average`, `count`, `histogram`, and `lastUpdated`.
+- **Key patterns / TTLs:** Cache entries use keys like `cat_aggregates_{categoryId}` with a TTL of 30 minutes. `lastUpdated` timestamps are stored to support stale fallbacks and UI age indicators.
+- **Rationale / trade-offs:** Room provides efficient queries and ACID guarantees for the aggregated dataset, while SharedPreferences keeps the Flutter client implementation simple and fast. The 30-minute TTL balances freshness with reduced query load on the backend.
+
+### 6.3 Isaac Bermudez
+
+Implemented by **Isaac Bermudez**.
+
+- **What to cache:** Per-category aggregated metrics (average, total count, per-star histogram) and a small summary for the top-N categories to accelerate home-screen analytics.
+- **Cache structure (LRU/TTL/etc):** Two-tier cache: in-memory LRU for hot categories (fast access, capacity ~200 categories) and persistent TTL-backed cache (30-minute TTL) on disk (Room/SharedPreferences) for cold entries.
+- **Staleness / eviction policy:** Serve cached aggregates immediately (stale-while-revalidate). Background refreshes update both in-memory and persistent caches when online. Eviction is LRU for the in-memory tier; persistent cache entries are overwritten on refresh and pruned if they haven't been updated in 7 days.
 
 ---
 
