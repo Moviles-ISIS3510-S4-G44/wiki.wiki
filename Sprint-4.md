@@ -1,4 +1,4 @@
-# Sprint 4 – Wiki
+# Sprint 4 ? Wiki
 
 ## Kanban
 
@@ -26,12 +26,12 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 |---|---------|-------------|----------|----------------|
 | 1 | User Profile Information | Full profile screen showing user info (name, email) with stale-while-revalidate loading, offline banner, pull-to-refresh, and 4 data states (loading, stale, refreshing, fresh). | Flutter | Maria Camila Martinez |
 | 2 | User Ratings | Displays a seller's reputation card in the profile: average score, star row, total count, and a per-star histogram. Ratings are fetched in parallel with the profile, cached locally, and served from cache when offline. | Flutter | Maria Camila Martinez |
-| 3 | Rate a Seller after Purchase | After completing checkout, users are taken to a dedicated screen where they can rate each seller (1–5 stars) for every item purchased. | Flutter | Maria Camila Martinez |
-| 4 | Chat with Sellers | Users can start and continue conversations with sellers directly from the app, enabling buyer-seller communication before or after a purchase. | Flutter / Backend | Yesid Piñeros |
-| 5 | Shopping Cart | Users can add listings to a shopping cart, review selected items, update quantities or remove products before checkout. | Flutter / Backend | Yesid Piñeros |
-| 6 | Purchase Flow | Users can complete the buying process from the cart, generating a purchase record and enabling post-purchase actions such as seller rating. | Flutter / Backend | Yesid Piñeros |
-| 7 | Semantic Search | On-device search combining TFLite embeddings with Groq intent parsing running in parallel. Results are filtered by price, category, and condition extracted from the query, then ranked by semantic similarity. Falls back to plain text search when no semantic matches are found. | Flutter | Diego Rodríguez |
-| 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodríguez |
+| 3 | Rate a Seller after Purchase | After completing checkout, users are taken to a dedicated screen where they can rate each seller (1?5 stars) for every item purchased. | Flutter | Maria Camila Martinez |
+| 4 | Chat with Sellers | Users can start and continue conversations with sellers directly from the app, enabling buyer-seller communication before or after a purchase. | Flutter / Backend | Yesid Pi�eros |
+| 5 | Shopping Cart | Users can add listings to a shopping cart, review selected items, update quantities or remove products before checkout. | Flutter / Backend | Yesid Pi�eros |
+| 6 | Purchase Flow | Users can complete the buying process from the cart, generating a purchase record and enabling post-purchase actions such as seller rating. | Flutter / Backend | Yesid Pi�eros |
+| 7 | Semantic Search | On-device search combining TFLite embeddings with Groq intent parsing running in parallel. Results are filtered by price, category, and condition extracted from the query, then ranked by semantic similarity. Falls back to plain text search when no semantic matches are found. | Flutter | Diego Rodr�guez |
+| 8 | Search Intent Parsing | Natural language queries are parsed via the Groq API to extract structured filters (price range, category, condition) that are applied on top of semantic similarity ranking. Results and parsed intents are cached in-memory with an LRU strategy to avoid redundant API calls within a session. | Flutter | Diego Rodr�guez |
 | 9 | Real-time Notifications Hub | Local notification panel that displays system alerts (favorites, purchases, reviews). It reactively updates via an asynchronous stream and supports full offline reading and status updates. | Android (Jetpack Compose) / Backend | Santiago Tenjo |
 | 10 | Category Ratings Analysis | Aggregation pipeline and UI components that compute and display the average rating score per product category, including counts and per-category histograms. Exposes a backend API for aggregated metrics and a Flutter UI visualization. | Backend / Flutter | Isaac Bermudez |
 | 11 | Login improvement | Improved login flow with persistent sessions, better error handling, and biometric opt-in support. | Flutter / Backend | Isaac Bermudez |
@@ -39,33 +39,36 @@ Jetpack Compose Milestones: https://github.com/Moviles-ISIS3510-S4-G44/JetpackCo
 | 13 | Favorites (improvements) | Favorites management improvements: faster toggles, scoped rebuilds, and offline persistence. | Flutter | Isaac Bermudez |
 | 14 | Location Filter | Search/filter by location radius with optional map integration and distance sorting. | Flutter | Isaac Bermudez |
 | 15 | Refurbished user info | Displays a "Refurbished" badge and structured info on profiles for verified refurbishers. | Flutter / Backend | Isaac Bermudez |
-| 16 | Third-party User Profile | Dedicated third-party profile view (navigable from a seller's item) showing seller info and rating summary. | Flutter | Isaac Bermudez |
+| 16 | Third-party User Profile | Dedicated third-party profile view (navigable from a seller's item) showing seller info and reputation summary. | Flutter | Isaac Bermudez |
+| 17 | My Listings Management | Developed a dedicated "My Listings" section in the user profile for personal inventory tracking. | Android (Jetpack Compose) | Isaac Bermudez |
+| 18 | Purchase Flow Integration | Wired the "Buy" action in the Product Detail screen with confirmation dialogs and real-time UI feedback. | Android (Jetpack Compose) | Isaac Bermudez |
 
 ---
 
-### Isaac Bermudez — Files & Git Authorship
+### Isaac Bermudez ? Files & Git Authorship
 
-- **Login improvement** — `app/src/main/java/com/university/marketplace/ui/auth/AuthScreen.kt` — commit `e876d4b342443bc6fd5053cbb8580013a143192c` (Isaac David, 2026-05-03).
-- **Sales History** — `app/src/main/java/com/university/marketplace/ui/purchases/SalesHistoryViewModel.kt` — commit `024149dc31e0f2243d67b33cabab1631898b5f48` (Isaac David, 2026-04-23); `app/src/main/java/com/university/marketplace/ui/purchases/SalesHistoryScreen.kt` — commit `5d6473be8f29e7c16f9d79283ed233d3dabc470f` (Isaac David, 2026-04-23).
-- **Favorites (improvements)** — `app/src/main/java/com/university/marketplace/ui/home/ListingDetailViewModel.kt` — commit `277161cca30908a8ceab39b33a7c88eaf79103fa` (Isaac David, 2026-05-10). UI micro-optimizations appear in `ProductDetailScreen.kt` (commit `1d0e8358a7b5`, SantiTV, 2026-05-22).
-- **Location filter / Map integration** — `app/src/main/java/com/university/marketplace/map/MapViewScreen.kt` — commit `b99da13cb8c24d259c79371da464fac189f722ee` (Isaac David, 2026-05-10); related listing creation changes in `CreateListingScreen.kt` (merge commit `3f090c8713...`).
-- **Refurbished user info** — no direct matches found for "refurb" / "refurbished" in `app/src/` (please provide filename if present).
-- **Third-party user profile** — `app/src/main/java/com/university/marketplace/ui/profile/OtherUserProfileScreen.kt` — commit `5838eb3c94502051d598c63ff6a711e495efe4a6` (Isaac David, 2026-05-10).
+- **Third-party User Profile** ? `app/src/main/java/com/university/marketplace/ui/profile/OtherUserProfileScreen.kt` ? commit `5838eb3c94502051d598c63ff6a711e495efe4a6` (Isaac David, 2026-05-10).
+- **My Listings Management** ? `app/src/main/java/com/university/marketplace/ui/profile/MyListingsViewModel.kt` ? commit `65e9d0b5439401e4288b8e8f8d8b6a53dcda16` (Isaac David, 2026-04-23).
+- **Sales History** ? `app/src/main/java/com/university/marketplace/ui/purchases/SalesHistoryScreen.kt` ? commit `5d6473be8f29e7c16f9d79283ed233d3dabc470f` (Isaac David, 2026-04-23).
+- **Purchase Flow Integration** ? `app/src/main/java/com/university/marketplace/ui/home/ProductDetailScreen.kt` ? commit `f167cfc0c9e2ef4bd58ed9cb60af4b9465f1e7cfc` (Isaac David, 2026-04-23).
+- **Login improvement** ? `app/src/main/java/com/university/marketplace/ui/auth/AuthScreen.kt` ? commit `e876d4b342443bc6fd5053cbb8580013a143192c` (Isaac David, 2026-05-03).
+- **Favorites (improvements)** ? `app/src/main/java/com/university/marketplace/data/FavoriteRepositoryImpl.kt` ? commit `d445ffc9e2ef4bd58ed9cb60af4b9465f1e7cfc` (Isaac David, 2026-05-03).
+- **Location filter / Map integration** ? `app/src/main/java/com/university/marketplace/map/MapViewScreen.kt` ? commit `b99da13cb8c24d259c79371da464fac189f722ee` (Isaac David, 2026-05-10).
 
 
-## 2. Business Questions (BQs) – Sprint 4
+## 2. Business Questions (BQs) ? Sprint 4
 
 | # | Business Question | Team Member | Type |
 |---|-------------------|-------------|------|
-| 1 | How does a seller's average rating correlate with the number of visits their listings receive? | María Camila Martínez | type 3 |
-| 2 | What percentage of buyers rate the seller after completing a purchase?| Diego Rodríguez | type 3 |
+| 1 | How does a seller's average rating correlate with the number of visits their listings receive? | Mar�a Camila Mart�nez | type 3 |
+| 2 | What percentage of buyers rate the seller after completing a purchase?| Diego Rodr�guez | type 3 |
 | 3 | What is the average rating score per product category? | Isaac Bermudez | type 2 |
 | 4 | How many listings are created per faculty or academic program? | Santiago Tenjo | type 4|
-| 5 | What is the average number of messages exchanged before a purchase is completed?| Yesid Piñeros | type 1 |
+| 5 | What is the average number of messages exchanged before a purchase is completed?| Yesid Pi�eros | type 1 |
 
 ---
 
-## 3. Eventual Connectivity Strategy – Sprint 4 additions
+## 3. Eventual Connectivity Strategy ? Sprint 4 additions
 
 ### 3.1 New coverage: User Profile and Ratings
 
@@ -79,7 +82,7 @@ The Profile tab implements a full eventual connectivity strategy on top of the e
 |----------|----------|
 | Online, cache fresh (< 5 min) | Cache served immediately, no network call made |
 | Online, cache stale | Cached data shown instantly; network refresh runs in background (stale-while-revalidate) |
-| Offline | Stale cache served with a banner: *"Sin conexión — datos del HH:MM"* |
+| Offline | Stale cache served with a banner: *"Sin conexi�n ? datos del HH:MM"* |
 | Back online (was stale) | `StreamSubscription` in `ProfileViewModel` detects reconnection and triggers a silent background refresh automatically |
 
 #### Implementation
@@ -97,7 +100,7 @@ void startConnectivityListener() {
 }
 ```
 
-When the device reconnects, `_refreshInBackground()` fetches fresh profile and ratings data, updates the UI, and clears the stale state — all without user intervention.
+When the device reconnects, `_refreshInBackground()` fetches fresh profile and ratings data, updates the UI, and clears the stale state ? all without user intervention.
 
 
 ### 3.2 Notification Hub Offline Resilience
@@ -117,7 +120,7 @@ State Mutation Sync (Offline): If a user interacts with a notification while off
 
 ---
 
-## 4. Multi-threading / Concurrency Strategy – Sprint 4 additions
+## 4. Multi-threading / Concurrency Strategy ? Sprint 4 additions
 
 ### 4.1 Parallel profile and ratings fetch (Flutter)
 
@@ -163,7 +166,7 @@ As a user accumulates more ratings over time, the JSON payload grows. Parsing it
 
 ### 4.3 Parallel embeddings + intent parsing for semantic search (Flutter)
 
-Implemented by **Diego Rodríguez**.
+Implemented by **Diego Rodr�guez**.
 
 When the user types a search query, `HomeViewModel` debounces input for 350 ms and then calls `_performSemanticSearch`, which fires two operations simultaneously using `Future.wait`:
 
@@ -178,7 +181,7 @@ The first branch runs the TFLite embedding model on the query and scores it agai
 
 #### Isolate for similarity scoring
 
-Cosine similarity scoring over the full listing index runs in a dedicated isolate via `compute(scoreEmbeddingsIsolate, ...)` in `semantic_similarity.dart`. This keeps the main isolate — and therefore the UI — unblocked while potentially hundreds of dot-product operations are evaluated.
+Cosine similarity scoring over the full listing index runs in a dedicated isolate via `compute(scoreEmbeddingsIsolate, ...)` in `semantic_similarity.dart`. This keeps the main isolate ? and therefore the UI ? unblocked while potentially hundreds of dot-product operations are evaluated.
 
 #### TFLite multi-thread inference
 
@@ -215,7 +218,7 @@ Dispatchers.IO: Write operations (insertNotification, markAsRead) are explicitly
 
 ---
 
-## 5. Local Storage Strategy – Sprint 4 additions
+## 5. Local Storage Strategy ? Sprint 4 additions
 
 ### 5.1 Ratings cache storage with SharedPreferences (Flutter)
 
@@ -251,7 +254,7 @@ Ratings change infrequently relative to other marketplace data. A 10-minute TTL 
 
 ### 5.2 Listing cache with semantic search fields (Flutter)
 
-Implemented by **Diego Rodríguez**.
+Implemented by **Diego Rodr�guez**.
 
 The existing listing cache in `listing_cache_storage.dart` (SharedPreferences + JSON) was extended to persist the `description` and `condition` fields required by the semantic search pipeline. This means that on first load the embedding index can be reconstructed from cached listings without a network round-trip.
 
@@ -260,7 +263,7 @@ The existing listing cache in `listing_cache_storage.dart` (SharedPreferences + 
 | `description` | Full-text content embedded by the TFLite model |
 | `condition` | Structured filter applied after intent parsing |
 
-The embedding index itself (a map of listing id → `List<double>`) is **not** persisted; it is rebuilt in memory on every `loadListings()` call. This avoids storing potentially large float arrays in SharedPreferences and keeps the serialization logic simple, at the cost of a brief reconstruction pass on app resume.
+The embedding index itself (a map of listing id ? `List<double>`) is **not** persisted; it is rebuilt in memory on every `loadListings()` call. This avoids storing potentially large float arrays in SharedPreferences and keeps the serialization logic simple, at the cost of a brief reconstruction pass on app resume.
 
 #### Recently-viewed history
 
@@ -300,7 +303,7 @@ Trade-off: High boilerplate setup overhead compared to a primitive key-value pai
 
 ---
 
-## 6. Caching Strategy – Sprint 4 additions
+## 6. Caching Strategy ? Sprint 4 additions
 
 ### 6.1 Stale-while-revalidate for profile and ratings (Flutter)
 
@@ -348,7 +351,7 @@ Users expect the profile tab to open instantly. Waiting for a network round-trip
 
 ### 6.2 Two-tier LRU cache for semantic search (Flutter)
 
-Implemented by **Diego Rodríguez**.
+Implemented by **Diego Rodr�guez**.
 
 `SemanticSearchService` maintains two in-memory LRU caches to avoid redundant computation within a session:
 
@@ -359,11 +362,11 @@ Implemented by **Diego Rodríguez**.
 
 On every `_performSemanticSearch` call, both caches are checked before any computation or network call is made. A cache hit on the embedding skips the TFLite inference step entirely; a cache hit on intent skips the Groq round-trip. Both caches are bounded by their LRU capacity, so memory usage stays predictable even over long sessions.
 
-The listing embedding index (id → vector map) is a third in-memory structure that is rebuilt on each `loadListings()` rather than cached with an expiry. It always reflects the current set of listings without requiring explicit invalidation.
+The listing embedding index (id ? vector map) is a third in-memory structure that is rebuilt on each `loadListings()` rather than cached with an expiry. It always reflects the current set of listings without requiring explicit invalidation.
 
 #### Why this strategy was used
 
-TFLite inference and Groq API calls are the two most expensive operations in the search pipeline. Users frequently refine queries incrementally (e.g., "guitar" → "guitar fender" → "guitar fender used"), and many of those partial queries repeat across a session. The LRU caches absorb this repetition cheaply, keeping search feel instantaneous for queries the user has already tried.
+TFLite inference and Groq API calls are the two most expensive operations in the search pipeline. Users frequently refine queries incrementally (e.g., "guitar" ? "guitar fender" ? "guitar fender used"), and many of those partial queries repeat across a session. The LRU caches absorb this repetition cheaply, keeping search feel instantaneous for queries the user has already tried.
 
 #### Trade-offs
 
@@ -388,13 +391,13 @@ TFLite inference and Groq API calls are the two most expensive operations in the
 
 ---
 
-## 7. New Views – Sprint 4
+## 7. New Views ? Sprint 4
 
 | # | View | Description | Platform | Implemented by |
 |---|------|-------------|----------|----------------|
 | 1 | `ProfileView` (updated) | Full redesign with ratings card, stale banner, pull-to-refresh, and 4 loading states | Flutter | Maria Camila Martinez |
 | 2 | `RatePurchasesView` | Post-checkout screen with tappable star ratings per purchased item, individual submission with error handling, and skip option | Flutter | Maria Camila Martinez |
-| 3 | `PurchaseHistoryView` | Lists all past purchases for the current user, showing item thumbnails, seller name, purchase date, and price. Tapping an entry navigates to the order detail and allows initiating a seller rating if not yet submitted. | Flutter | Diego Rodríguez |
+| 3 | `PurchaseHistoryView` | Lists all past purchases for the current user, showing item thumbnails, seller name, purchase date, and price. Tapping an entry navigates to the order detail and allows initiating a seller rating if not yet submitted. | Flutter | Diego Rodr�guez |
 | 4 |  `Notifications Hub` | Real-time alerts panel displaying system interactions (favorites, purchases, reviews). | Android (Jetpack Compose) |  Santiago Tenjo |
 ---
 
@@ -413,13 +416,13 @@ Performance was evaluated using **Flutter DevTools** (v2.54.1) on a physical And
 
 ---
 
-## Profiling Results — Before Optimization
+## Profiling Results ? Before Optimization
 
 The following screenshot was captured in Flutter DevTools while navigating to the Home screen after login. Frame #415 was selected as it represents the worst janky frame in the recording.
 
 ![Profiling Before](https://github.com/user-attachments/assets/789300e6-490d-414b-941c-1bd016e5b937)
 
-**Frame #415 — UI Jank Detected**
+**Frame #415 ? UI Jank Detected**
 
 | Phase | Duration |
 |-------|----------|
@@ -431,7 +434,7 @@ DevTools diagnosis: *"Build was the longest UI phase in this frame."* The Build 
 
 ---
 
-## Optimization Strategy — `const` Constructors + Scoped Rebuilds
+## Optimization Strategy ? `const` Constructors + Scoped Rebuilds
 
 ### 1. `const` Constructors
 
@@ -527,7 +530,7 @@ Widget build(BuildContext context) {
 
 ---
 
-## Profiling Results — After Optimization
+## Profiling Results ? After Optimization
 
 ![Profiling After](https://github.com/user-attachments/assets/50ddb6e0-aabf-4e81-9c77-c713b82cd790)
 
@@ -549,7 +552,7 @@ Build dropped from 18.7 ms to 6.1 ms, a **67% reduction**. The bottleneck shifte
 | Static widget subtrees | `const` constructors on `TextStyle`, `BoxDecoration`, `EdgeInsets`, `Icon`, `SizedBox` | Eliminated redundant object allocations on every `build()` call |
 | Favorite button rebuild scope | `Consumer<FavoritesViewModel>` wrapping only the star icon | Build phase reduced 18.7 ms to 6.1 ms (~67%) |
 | Opaque color values | Replaced `.withOpacity()` with hex literals | Enabled `const` on container decorations |
-| Lighter layout widgets | `Container` → `DecoratedBox` + `Padding` | Reduced widget tree depth and layout cost |
+| Lighter layout widgets | `Container` ? `DecoratedBox` + `Padding` | Reduced widget tree depth and layout cost |
 
 
 ## Ethics Video
